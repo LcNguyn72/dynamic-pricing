@@ -1,0 +1,14 @@
+{
+  "pages": 131,
+  "raw_hashes_match": true,
+  "histograms_cover_all_raw_values": true,
+  "six_raw_figures": true,
+  "nine_tables_added": true,
+  "model_selection_evidence_checked": true,
+  "section21_preserved_after_word_refresh": true,
+  "captions_sequential": true,
+  "bibliography_items": 13,
+  "no_blank_final_page": true,
+  "final_docx_sha256": "6cf9945b40ed732ac5a64914f2c83a8d0b1be1c5b2ff600396a32f6288e210c0",
+  "original_docx_sha256": "d021ff4551011c7ec144730f17140e86bd7e1855fb5c5ffe50c7f7f8353dc147"
+}

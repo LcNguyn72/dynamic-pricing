@@ -1,0 +1,17 @@
+{
+  "source_sha256": "05bea528e63ed8b4731f730adec1a946df51e910e39094ae816452a3711e031d",
+  "output_sha256": "afd894d3d6f4c9c5cd34e032ad4deb17f7d8c94f2215b32b09d12d09a5c8c613",
+  "pages": 131,
+  "diagram_pages": [
+    108,
+    111
+  ],
+  "old_diagrams_removed": 4,
+  "new_diagrams": 2,
+  "old_diagram_media_removed": true,
+  "all_other_images_binary_identical": true,
+  "all_tables_unchanged": true,
+  "section21_preserved": true,
+  "total_figure_captions": 22,
+  "no_old_captions_or_field_errors": true
+}

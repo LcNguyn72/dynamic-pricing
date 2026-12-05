@@ -1,0 +1,13 @@
+{
+  "version": "lazada_daily_v2",
+  "lookback_days": 7,
+  "min_train_observations": 14,
+  "train_fraction": 0.7,
+  "train_validation_fraction": 0.85,
+  "seeds": [42, 123, 456, 789, 1024],
+  "spike_capping": false,
+  "sanity_analysis": "always-zero reference added after v1 inspection; not used to tune models",
+  "target_price": "observed_target_day_price_conditional_forecast",
+  "xgboost": {"depths": [2, 3], "trees": [100, 300], "learning_rate": 0.05},
+  "neural": {"learning_rates": [0.001, 0.0003], "batch_size": 256, "max_epochs": 80, "min_epochs": 10, "patience": 10, "hidden_dim": 32, "transformer_dim": 32, "transformer_layers": 2, "transformer_heads": 4, "dropout": 0.1, "sku_embedding_dim": 8}
+}

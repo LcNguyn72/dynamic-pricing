@@ -1,0 +1,391 @@
+0	Normal	ĐẠI HỌC CẦN THƠ
+1	Normal	TRƯỜNG CÔNG NGHỆ THÔNG TIN - TRUYỀN THÔNG
+4	Normal	BÀI BÁO CÁO 
+5	Normal	CT255 – NGHIỆP VỤ THÔNG MINH
+7	Normal	ĐỀ TÀI: NỀN TẢNG TỐI ƯU
+8	Normal	 GIÁ BÁN ĐỘNG
+23	Normal	Cần Thơ, tháng 11 năm 2026
+25	Heading 1	MỤC LỤC
+26	toc 1	MỤC LỤC	1
+27	toc 1	DANH MỤC HÌNH	3
+28	toc 1	DANH MỤC BẢNG	4
+29	toc 1	LỜI CẢM ƠN	5
+30	toc 1	DANH MỤC TỪ VIẾT TẮT VÀ DIỄN GIẢI	6
+31	toc 1	TÓM TẮT	7
+32	toc 1	CHƯƠNG 1: GIỚI THIỆU ĐỀ TÀI	8
+33	toc 2	1.1 Bối cảnh và vấn đề nghiên cứu	8
+34	toc 2	1.2 Mục tiêu và sản phẩm của đề tài	8
+35	toc 2	1.3 Phạm vi và giả định	8
+36	toc 2	1.4 Câu hỏi nghiên cứu	9
+37	toc 2	1.5 Đóng góp của đề tài	9
+38	toc 1	CHƯƠNG 2: PHÂN TÍCH TÌNH HÌNH NGHIÊN CỨU VÀ BỘ DỮ LIỆU	10
+39	toc 2	2.1 Các nghiên cứu liên quan	10
+40	toc 2	2.2 Dữ liệu sử dụng trong thực nghiệm	70
+41	toc 3	2.2.1 UCI Online Retail một năm	70
+42	toc 3	2.2.2 M5 Forecasting Accuracy	70
+43	toc 3	2.2.3 Thuộc tính và ý nghĩa của nhãn	71
+44	toc 2	2.3 Phân tích khám phá và trực quan hóa	71
+45	toc 2	2.4 Các nghiên cứu được chọn để đối chiếu trực tiếp	73
+46	toc 2	2.5 Dữ liệu thu thập từ Lazada	74
+47	toc 1	CHƯƠNG 3: PHƯƠNG PHÁP VÀ THIẾT KẾ THỰC NGHIỆM	76
+48	toc 2	3.1 Phát biểu bài toán	76
+49	toc 2	3.2 Đối chiếu kiến trúc và luồng xử lý với bài mẫu	76
+50	toc 3	3.2.1 Kiến trúc và vòng phối hợp trong bài mẫu	76
+51	toc 3	3.2.2 Luồng khảo sát ban đầu	77
+52	toc 3	3.2.3 Kiến trúc suy luận và phản hồi của hệ thống cuối	78
+53	toc 3	3.2.4 So sánh các quyết định thiết kế	79
+54	toc 2	3.3 Quy trình tiền xử lý và bảo vệ tập kiểm thử	81
+55	toc 3	3.3.1 Xử lý UCI	81
+56	toc 3	3.3.2 Xử lý M5	81
+57	toc 3	3.3.3 Chia tập và cố định phạm vi đánh giá	81
+58	toc 2	3.4 Các mô hình dự báo khảo sát	82
+59	toc 3	3.4.1 Mốc tuần trước và quy tắc làm trơn	82
+60	toc 3	3.4.2 ARIMA và ARIMAX	82
+61	toc 3	3.4.3 XGBoost	82
+62	toc 3	3.4.4 LSTM và Transformer	83
+63	toc 2	3.5 Môi trường và các chính sách giá	83
+64	toc 3	3.5.1 Simulator và chính sách đối chứng	83
+65	toc 3	3.5.2 PPO và các biến thể khảo sát	83
+66	toc 3	3.5.3 Lưới giá và phản hồi trong hệ thống cuối	84
+67	toc 2	3.6 Các độ đo và cách tính	84
+68	toc 2	3.7 Siêu tham số và quy trình lựa chọn	85
+69	toc 3	3.7.1 Transformer và dữ liệu đầu vào	86
+70	toc 3	3.7.2 PPO và vòng phản hồi trong nhánh nghiên cứu	86
+71	toc 3	3.7.3 Tham số của hệ thống phục vụ	87
+72	toc 3	3.7.4 Các baseline và ưu tiên tinh chỉnh	88
+73	toc 2	3.8 Phân tích độ phức tạp	90
+74	toc 1	CHƯƠNG 4: XÂY DỰNG NỀN TẢNG TỐI ƯU GIÁ BÁN ĐỘNG	91
+75	toc 2	4.1 Kiến trúc tổng thể và phân tách trách nhiệm	91
+76	toc 2	4.2 Lưu trữ dữ liệu và phản hồi	92
+77	toc 2	4.3 Luồng xử lý một yêu cầu đề xuất giá	93
+78	toc 2	4.4 Chức năng hỗ trợ người dùng	93
+79	toc 2	4.5 Kiểm tra tính đúng của chức năng	94
+80	toc 1	CHƯƠNG 5: THỰC NGHIỆM VÀ ĐÁNH GIÁ	95
+81	toc 2	5.1 Nguồn kết quả và điều kiện đánh giá	95
+82	toc 2	5.2 Kết quả dự báo khảo sát ban đầu	95
+83	toc 3	5.2.1 Kết quả trên UCI	95
+84	toc 3	5.2.2 Kết quả trên M5	96
+85	toc 3	5.2.3 Sai số theo nhóm giá và chuỗi minh họa	97
+86	toc 2	5.3 Thực nghiệm bổ sung với mô hình đơn giản	98
+87	toc 2	5.4 Kết quả định giá mô phỏng	99
+88	toc 3	5.4.1 Phân tích ablation và hành vi chọn giá	102
+89	toc 2	5.5 Đối chiếu nghiên cứu và thảo luận	103
+90	toc 2	5.6 Đối sánh phương án định giá trên phạm vi mở rộng	103
+91	toc 3	5.6.1 Thiết lập đối sánh và kiểm soát tính công bằng	104
+92	toc 3	5.6.2 Kết quả dự báo trên cùng tập kiểm thử	105
+93	toc 3	5.6.3 Kết quả doanh thu và đối chiếu với giá cố định	106
+94	toc 3	5.6.4 Kết quả theo cửa hàng và phạm vi kết luận	109
+95	toc 2	5.7 Khảo sát dự báo trên dữ liệu Lazada	110
+96	toc 2	5.8 Giới hạn của bằng chứng thực nghiệm	110
+97	toc 1	CHƯƠNG 6: KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN	112
+98	toc 2	6.1 Kết quả đạt được	112
+99	toc 2	6.2 Những hạn chế còn tồn tại	112
+100	toc 2	6.3 Hướng phát triển	112
+101	toc 1	TÀI LIỆU THAM KHẢO	114
+104	Heading 1	DANH MỤC HÌNH
+105	toc 1	Hình 2.1 Histogram lượng bán và giá tuần trên các hàng quan sát hợp lệ	72
+106	toc 1	Hình 2.2 Phân bố số mức giá khác nhau theo chuỗi trong tập train	72
+107	toc 1	Hình 2.3 Tổng lượng bán quan sát theo tuần và ranh giới chia tập	73
+108	toc 1	Hình 2.4 Phân bố lượng bán và giá của panel Lazada trên thang biến đổi log	75
+109	toc 1	Hình 3.1 Luồng dự báo và định giá theo mô tả của Song 2026	77
+110	toc 1	Hình 3.2 Luồng khảo sát ban đầu với dự báo và định giá	78
+111	toc 1	Hình 3.3 Luồng yêu cầu M5 trong hệ thống phục vụ cuối	79
+112	toc 1	Hình 4.1 Kiến trúc dữ liệu và dịch vụ của nền tảng M5	91
+113	toc 1	Hình 5.1 RMSE trên tập kiểm thử trong khảo sát ban đầu với trục log cho UCI	97
+114	toc 1	Hình 5.2 Sai số theo ba nhóm giá với ngưỡng phân vị học từ train	97
+115	toc 1	Hình 5.3 Dự báo tại giá lịch sử của FOODS_3_090@CA_1, seed 42	98
+116	toc 1	Hình 5.4 RMSE test của baseline bổ sung; màu xanh đậm đánh dấu lựa chọn bằng validation	99
+117	toc 1	Hình 5.5 Doanh thu mô phỏng tích lũy gộp 10 chuỗi M5; vùng tô là min–max của DDPG qua seed	101
+118	toc 1	Hình 5.6 Chênh lệch doanh thu ghép seed so với giữ giá cận trên train	101
+119	toc 1	Hình 5.7 Giá mô phỏng FOODS_3_090@CA_1, seed 123, trong miền train	102
+120	toc 1	Hình 5.8 So sánh RMSE trên tập kiểm thử UCI và M5 của lượt mở rộng	106
+121	toc 1	Hình 5.9 Khoảng bootstrap 95 phần trăm của doanh thu so với Song trên năm seed	108
+122	toc 1	Hình 5.10 Mức tăng doanh thu trung bình của lưới ARIMAX theo mười cửa hàng	109
+126	Heading 1	DANH MỤC BẢNG
+127	toc 1	Bảng 2.1: Phân tích các nghiên cứu	10
+128	toc 1	Bảng 2.2: Phân tích điểm chung của các nghiên cứu	68
+129	toc 1	Bảng 2.3 Tóm tắt phạm vi dữ liệu và đánh giá	70
+130	toc 1	Bảng 2.4 Các thuộc tính của dữ liệu bán hàng theo tuần	71
+131	toc 1	Bảng 2.5 Vai trò và giới hạn của các nguồn đối chiếu chính	73
+132	toc 1	Bảng 2.6 Đặc điểm nguồn Lazada và phạm vi kiểm tra	74
+133	toc 1	Bảng 3.1 Đối chiếu bài mẫu với nhánh thực nghiệm và hệ thống cuối	79
+134	toc 1	Bảng 3.2 Kiến trúc và siêu tham số Transformer theo Song	86
+135	toc 1	Bảng 3.3 Siêu tham số PPO nghiên cứu và phạm vi khớp bài mẫu	86
+136	toc 1	Bảng 3.4 Siêu tham số và điều kiện sử dụng mô hình trong nền tảng	87
+137	toc 1	Bảng 3.5 Cấu hình baseline và nhóm tham số ảnh hưởng chính	88
+138	toc 1	Bảng 3.6 Độ phức tạp theo các thành phần chính	90
+139	toc 1	Bảng 4.1 Vai trò các thành phần của nền tảng	91
+140	toc 1	Bảng 4.2 Các nhóm dữ liệu phục vụ dự báo và định giá	92
+141	toc 1	Bảng 4.3 Chức năng hỗ trợ người dùng	93
+142	toc 1	Bảng 5.1 Kết quả dự báo trong khảo sát ban đầu trên UCI	95
+143	toc 1	Bảng 5.2 Kết quả dự báo trong khảo sát ban đầu trên M5	96
+144	toc 1	Bảng 5.3 Baseline đơn giản chạy bổ sung trên UCI	98
+145	toc 1	Bảng 5.4 Baseline đơn giản chạy bổ sung trên M5	99
+146	toc 1	Bảng 5.5 Doanh thu mô phỏng trên Gaussian so với mốc cận trên train	100
+147	toc 1	Bảng 5.6 Doanh thu mô phỏng trên Lag-adjusted 0,75 so với mốc cận trên train	100
+148	toc 1	Bảng 5.7 Ablation gradient giá và cập nhật mô hình cầu	102
+149	toc 1	Bảng 5.8 Đối chiếu phương pháp và giới hạn so sánh với nghiên cứu nền tảng	103
+150	toc 1	Bảng 5.9 Thiết kế lượt đối sánh mở rộng trên cùng dữ liệu và ngân sách	104
+151	toc 1	Bảng 5.10 Sai số dự báo trong lượt đối sánh mở rộng	105
+152	toc 1	Bảng 5.11 Doanh thu mô phỏng trung bình và độ lệch chuẩn qua năm seed	106
+153	toc 1	Bảng 5.12 Mức tăng doanh thu của lưới ARIMAX so với các đối chứng	107
+154	toc 1	Bảng 5.13 Chỉ số trên cùng tập dự báo Lazada theo kỳ ba ngày	110
+158	Heading 1	LỜI CẢM ƠN
+159	Normal	Trước hết, nhóm chúng em xin gửi lời cảm ơn chân thành đến Đại học Cần Thơ, Trường Công nghệ Thông tin và Truyền thông đã tạo điều kiện thuận lợi về môi trường học tập và nghiên cứu để chúng em có thể thực hiện đề tài này.
+160	Normal	Chúng em xin được bày tỏ lòng biết ơn sâu sắc đến thầy PGS.TS Nguyễn Thanh Hải – giảng viên hướng dẫn môn CT255 –Nghiệp vụ thông minh, người đã tận tình hướng dẫn, hỗ trợ và định hướng cho chúng em trong suốt quá trình thực hiện đề tài “Nền tảng Tối ưu giá bán động”. Những góp ý chuyên môn quý báu của thầy đã giúp nhóm hoàn thiện đề tài một cách tốt nhất.
+161	Normal	Chúng em cũng xin cảm ơn các thầy cô trong khoa đã truyền đạt kiến thức                  nền tảng và chuyên sâu, giúp chúng em có đủ kiến thức để vận dụng vào thực tiễn               nghiên cứu và xây dựng hệ thống.
+162	Normal	Bên cạnh đó, chúng em xin cảm ơn các bạn bè, người thân đã luôn động viên,            hỗ trợ và đóng góp ý kiến trong quá trình thực hiện đề tài.
+163	Normal	Do kiến thức và kinh nghiệm còn hạn chế, bài báo cáo không thể tránh                       khỏi những thiếu sót. Nhóm chúng em rất mong nhận được sự góp ý từ quý thầy cô                để đề tài được hoàn thiện hơn.
+164	Normal	Chúng em xin chân thành cảm ơn!
+166	Heading 1	DANH MỤC TỪ VIẾT TẮT VÀ DIỄN GIẢI
+169	Heading 1	TÓM TẮT
+170	Normal	Đề tài xây dựng nền tảng hỗ trợ đề xuất giá bán theo tuần thông qua mô hình lượng bán có điều kiện theo giá. Nghiên cứu sử dụng UCI Online Retail một năm và M5, tách quá trình khảo sát mô hình khỏi hệ thống phục vụ. Dữ liệu được chia theo thời gian; các thống kê tiền xử lý được học từ tập huấn luyện, và mỗi bảng so sánh dùng chung khóa kiểm thử đã xác minh.
+171	Normal	Lượt đối sánh mở rộng được thực hiện trên cùng tập kiểm thử với năm hạt giống ngẫu nhiên. Trên M5, ARIMAX kết hợp phương án dự phòng có RMSE 9,407, cao hơn 8,970 của Transformer tái dựng theo Song; trung bình bốn tuần đạt 8,791. Trong định giá trên 18.055 chuỗi đủ điều kiện, lưới ARIMAX có doanh thu mô phỏng cao hơn bản theo Song trung bình 14,86% trên Gaussian và 13,03% trên môi trường có thành phần trễ, thắng cả năm lần chạy. Kết quả phụ thuộc vào ngân sách huấn luyện và giả định mô phỏng đã nêu, chưa xác nhận hiệu quả thị trường.
+172	Normal	Nguồn Lazada được bổ sung để mô tả dữ liệu thu thập và khảo sát dự báo ban đầu. Panel có 142 SKU, 13 kỳ ba ngày; đánh giá đầu ra OLS được cung cấp trên 172 dòng của 58 SKU cho thấy sai số lớn và cần tiếp tục kiểm tra. Nguồn này được trình bày riêng với các thí nghiệm theo tuần trên UCI/M5.
+173	Normal	Hệ thống cuối triển khai ARIMAX dùng chung cho dự báo tại giá ứng viên và đề xuất giá M5, hỗ trợ lưới giá và PPO đã huấn luyện, đồng thời tiếp nhận phản hồi để hiệu chỉnh hệ số giá. Báo cáo phân tích sự khác nhau giữa dự báo tốt, đáp ứng theo giá và hiệu quả chính sách, cùng giới hạn về dữ liệu phản thực tế và chi phí kinh doanh.
+174	Normal	Từ khóa: định giá động, dự báo lượng bán, ARIMAX, PPO, M5, doanh thu mô phỏng.
+176	Heading 1	GIỚI THIỆU ĐỀ TÀI
+177	Heading 2	Bối cảnh và vấn đề nghiên cứu
+178	Normal	Giá bán là một biến quyết định có thể thay đổi lượng hàng tiêu thụ và doanh thu của hoạt động bán lẻ. Một mức giá đem lại lượng bán lớn chưa chắc tạo ra doanh thu cao nhất, trong khi tăng giá có thể làm giảm lượng mua. Để hỗ trợ quyết định, hệ thống cần ước lượng lượng bán tại các mức giá có thể áp dụng và so sánh doanh thu tương ứng trong những ràng buộc đã xác định.
+179	Normal	Dữ liệu giao dịch lịch sử chỉ ghi nhận lượng bán ở mức giá đã áp dụng. Khi đề xuất một giá mới, lượng bán tương ứng chưa được quan sát. Vì vậy, đề tài phân biệt dự báo tại giá lịch sử với dự báo phản ứng khi thử giá ứng viên. Sai số dự báo thấp trên dữ liệu quan sát là một điều kiện hữu ích nhưng chưa đủ để xác nhận giá đề xuất đem lại hiệu quả kinh doanh thực tế.
+180	Normal	Song [1] đề xuất phối hợp mô hình Transformer, gradient theo giá và PPO trong một vòng phản hồi. Đề tài sử dụng hướng nghiên cứu này làm điểm xuất phát, đồng thời khảo sát các mốc đơn giản, mô hình thống kê và cây tăng cường. Hệ thống cuối dùng phương án có thể triển khai và giải thích qua bảng giá ứng viên, lượng bán dự báo và doanh thu dự kiến.
+181	Heading 2	Mục tiêu và sản phẩm của đề tài
+182	Normal	Mục tiêu tổng quát là xây dựng nền tảng hỗ trợ ra quyết định giá bán động dựa trên dữ liệu bán lẻ theo tuần, kèm quy trình thực nghiệm cho phép kiểm tra chất lượng dự báo và hiệu quả chính sách trong môi trường mô phỏng.
+183	Normal	Các mục tiêu cụ thể gồm: chuẩn bị panel UCI/M5 theo một giao thức thời gian nhất quán; khảo sát mô hình dự báo và chính sách giá trên cùng phạm vi đánh giá; triển khai dịch vụ trả dự báo, giá đề xuất và miền giá hợp lệ; trực quan hóa dữ liệu và kết quả; phân tích các giới hạn của việc suy ra lượng bán tại giá chưa áp dụng.
+184	Normal	Sản phẩm của đề tài là nền tảng cho phép xem lịch sử bán hàng, dự báo lượng bán và đề xuất giá trong miền dữ liệu đã quan sát. Phần nghiên cứu gồm quy trình xử lý dữ liệu, thiết kế thực nghiệm, bảng kết quả và biểu đồ so sánh. Các kết quả dự báo và định giá được trình bày cùng điều kiện đánh giá để người đọc xác định phạm vi áp dụng.
+185	Heading 2	Phạm vi và giả định
+186	Normal	Nguồn dữ liệu chính là UCI Online Retail ID 352, gồm giao dịch từ tháng 12 năm 2010 đến tháng 12 năm 2011, và M5 với lượng bán, giá và thông tin lịch. UCI được dùng để khảo sát dự báo lượng bán; M5 được dùng cho cả dự báo và định giá mô phỏng. Dữ liệu thu thập Lazada được bổ sung như một khảo sát riêng do có khung thời gian và kỳ tổng hợp khác.
+187	Normal	Đơn vị ra quyết định là một SKU tại một cửa hàng trong một tuần. M5 có nhiều cửa hàng vật lý; dữ liệu này không được diễn giải thành hệ thống đồng bộ giá giữa nhiều sàn thương mại điện tử. Các yếu tố giá đối thủ, giá vốn, chi phí tồn kho và giới hạn tồn kho chưa được cung cấp đầy đủ, nên mục tiêu đánh giá là doanh thu, chưa phải lợi nhuận hay hiệu quả phối hợp đa kênh.
+188	Normal	Đề tài dự báo cuốn chiếu một tuần. Khi tuần mới đến, lượng bán của các tuần trước có thể được sử dụng làm lịch sử; lượng bán của tuần đang dự báo không được dùng làm đầu vào. Với mô hình có giá, giá của tuần mục tiêu là điều kiện hoặc giá ứng viên cho trước. Thí nghiệm định giá sử dụng simulator và phải ghi rõ các giả định tạo lượng bán.
+189	Heading 2	Đóng góp của đề tài
+190	Normal	Đề tài xây dựng quy trình xử lý dữ liệu nhất quán, đánh giá riêng chất lượng dự báo và hiệu quả chọn giá, đồng thời phân tích mức biến động kết quả qua nhiều lần chạy. Nền tảng sử dụng miền giá hợp lệ và các bảng giá ứng viên để giải thích đề xuất. Các đóng góp tập trung vào việc tổ chức, kiểm chứng và ứng dụng các phương pháp đã có; đề tài không đề xuất một thuật toán PPO hay Transformer mới.
+192	Heading 1	PHÂN TÍCH TÌNH HÌNH NGHIÊN CỨU VÀ BỘ DỮ LIỆU
+193	Heading 2	Các nghiên cứu liên quan
+194	Table2	Phân tích các nghiên cứu
+196	Normal	Dựa vào các nghiên cứu trên ta có Bảng 2.2 về các điểm chung của các đề tài
+197	Table2	Phân tích điểm chung của các nghiên cứu
+199	Heading 2	Dữ liệu sử dụng trong thực nghiệm
+200	Heading 3	UCI Online Retail một năm
+201	Normal	UCI Online Retail ID 352 [2] gồm 541.909 dòng giao dịch từ ngày 01/12/2010 đến 09/12/2011 của một doanh nghiệp bán lẻ trực tuyến tại Vương quốc Anh. Các trường chính gồm mã hóa đơn, mã sản phẩm, mô tả, số lượng, thời điểm giao dịch, đơn giá, khách hàng và quốc gia. Tiền tệ gốc là bảng Anh. Đề tài sử dụng mã sản phẩm, thời gian, số lượng và đơn giá để tổng hợp chuỗi tuần.
+202	Normal	Các giao dịch hủy/hoàn, lượng bán không dương hoặc giá không hợp lệ được loại theo quy tắc cố định. Ngưỡng ngoại lệ 3×IQR được học từ train và chỉ áp dụng lọc train trong. Các giao dịch validation/test hợp lệ vẫn được giữ nếu vượt ngưỡng này. Cách làm giữ nguyên độ khó của nhãn đánh giá, đồng thời tránh lấy thông tin tương lai để học thống kê tiền xử lý.
+203	Normal	Có 3.387 SKU đủ điều kiện từ train; 2.774 SKU có nhãn thuộc 18.542 khóa test sau điều kiện lịch sử. Tuần không giao dịch có thể được biểu diễn bằng 0 để làm ngữ cảnh, nhưng không được coi tự động là nhãn cầu xác nhận. Hai tuần ở ranh giới nguồn không có đủ bảy ngày giao dịch và được giữ, kèm giới hạn này trong diễn giải.
+204	Heading 3	M5 Forecasting Accuracy
+205	Normal	M5 [3] cung cấp lượng bán theo ngày, giá niêm yết và lịch cho 10 cửa hàng tại ba bang của Hoa Kỳ. Nguồn lượng bán bao phủ 1.941 ngày, được kết hợp với giá và lịch theo cùng sản phẩm, cửa hàng và thời gian. Mỗi chuỗi là lượng bán của một sản phẩm tại một cửa hàng; giá sử dụng đơn vị USD.
+206	Normal	Quy trình giữ 29.069 trong 30.490 chuỗi gốc đủ điều kiện. Panel có 8.052.113 hàng SKU–tuần trên 277 tuần lịch; khóa test gồm 1.220.898 hàng, tương ứng 42 tuần cho mỗi chuỗi. Một tuần bán 0 được chấm nếu đủ điều kiện quan sát và có giá đủ bảy ngày. Tuần thiếu giá hoặc không đủ ngày không được tự động coi là lượng cầu bằng 0.
+207	ReportTableCaption	Bảng 2.3 Tóm tắt phạm vi dữ liệu và đánh giá
+208	Heading 3	Thuộc tính và ý nghĩa của nhãn
+209	ReportTableCaption	Bảng 2.4 Các thuộc tính của dữ liệu bán hàng theo tuần
+210	Normal	Giá trung bình tuần không phải lúc nào cũng là giá của mọi đơn vị đã bán. Với UCI, doanh thu quan sát được cộng từ số lượng nhân đơn giá từng dòng, tách khỏi tích của hai đại lượng tổng hợp tuần. Trong bài toán đề xuất giá, một mức giá ứng viên p được giả định áp dụng cho lượng bán dự báo của tuần, nên doanh thu dự kiến được tính bằng p nhân lượng bán đó.
+211	Heading 2	Phân tích khám phá và trực quan hóa
+212	Normal	Phân tích mô tả được thực hiện trên dữ liệu đã kiểm tra tính nhất quán. UCI có 182.898 bản ghi sản phẩm–tuần, trong đó 97.406 bản ghi quan sát hợp lệ. M5 có 6.596.591 quan sát hợp lệ trong tổng số 8.052.113 bản ghi; 1.589.024 quan sát có lượng bán bằng 0, tương đương 24,09% số quan sát hợp lệ. Các thống kê này mô tả toàn bộ dữ liệu, còn các độ đo dự báo được tính riêng trên tập kiểm thử.
+214	ReportFigureCaption	Hình 2.1 Histogram lượng bán và giá tuần trên các hàng quan sát hợp lệ
+215	Normal	Các phân bố lệch phải nên trục ngang biểu diễn log(1+x). Histogram chỉ phục vụ mô tả, không thay nhãn hay thang tính RMSE. Hai dataset được vẽ riêng vì mức lượng bán và tiền tệ khác nhau. Mỗi điểm trên histogram tương ứng một hàng SKU–tuần có quan sát; kiểm tra tổng số đếm bảo đảm không có quan sát bị bỏ ngoài miền bins.
+217	ReportFigureCaption	Hình 2.2 Phân bố số mức giá khác nhau theo chuỗi trong tập train
+218	Normal	Trong train, có 384 SKU UCI và 10.781 chuỗi M5 chỉ có một mức giá tuần. Các chuỗi này có thông tin hạn chế để nhận diện đáp ứng theo giá riêng. Số mức giá được tính từ train để phân tích mức hỗ trợ dữ liệu, chưa khẳng định mô hình cầu có ý nghĩa nhân quả.
+220	ReportFigureCaption	Hình 2.3 Tổng lượng bán quan sát theo tuần và ranh giới chia tập
+221	Normal	Tổng lượng bán được cộng trên các hàng có quan sát và các chuỗi được chọn từ train. Biến động tổng có thể chịu ảnh hưởng của số chuỗi đang có quan sát ở từng tuần; không diễn giải mọi thay đổi của đường tổng là tác động do giá. Các vạch dọc giúp kiểm tra thứ tự thời gian và tách train, validation, test.
+222	Heading 2	Các nghiên cứu được chọn để đối chiếu trực tiếp
+223	Normal	Từ phạm vi khảo sát ở mục 2.1, báo cáo tập trung vào các nguồn có thể đối chiếu rõ phương pháp và thiết kế đánh giá. Song [1] gần nhất với vòng dự báo–định giá: Transformer có đầu vào giá, gradient theo giá, PPO và phản hồi cập nhật mô hình cầu. Nhóm tái dựng các thành phần đó, ghi rõ các quy tắc mà bài chưa cung cấp đầy đủ như cohort, khóa test và chi tiết tiền xử lý.
+224	Normal	Nghiên cứu M5 Accuracy [3] là nguồn tham khảo về dự báo bán lẻ và đánh giá theo phân cấp. Bài toán cuộc thi dự báo 28 ngày và dùng WRMSSE; đề tài hiện tổng hợp theo tuần và dùng RMSE SKU–tuần. Hai kết quả không đủ điều kiện so trực tiếp về điểm số. Bài XGBoost [4], Transformer [5] và PPO [6] cung cấp cơ sở thuật toán, không phải các benchmark có cùng tập kiểm thử với nhóm.
+225	ReportTableCaption	Bảng 2.5 Vai trò và giới hạn của các nguồn đối chiếu chính
+226	Heading 2	Dữ liệu thu thập từ Lazada
+227	Normal	Bộ dữ liệu Lazada bổ sung một nguồn thu thập từ sàn thương mại điện tử. Theo người cung cấp, dữ liệu gốc ghi số sản phẩm bán trong từng ngày và giá tính bằng VNĐ. Dữ liệu được cung cấp cho báo cáo đã tổng hợp theo kỳ ba ngày. Vì vậy, kỳ quan sát Lazada không tương đương với một tuần trong hai bộ dữ liệu UCI/M5.
+228	ReportTableCaption	Bảng 2.6 Đặc điểm nguồn Lazada và phạm vi kiểm tra
+229	Normal	Panel không có khóa SKU–kỳ trùng và không có lượng bán thiếu hoặc giá không dương. Có 69,62% dòng có lượng bán bằng 0; trung vị lượng bán là 0, phân vị 95% là 5 và giá trị lớn nhất là 1.202 sản phẩm mỗi kỳ. Trung vị giá là 103.000 VNĐ, trong khoảng 3.900–349.000 VNĐ. Các thống kê được tính trên toàn bộ panel để mô tả dữ liệu, không được dùng làm tham số huấn luyện.
+231	ReportFigureCaption	Hình 2.4 Phân bố lượng bán và giá của panel Lazada trên thang biến đổi log
+232	Normal	Các trục hình dùng log(1 + lượng bán) và log10(giá VNĐ) để thể hiện đồng thời số lượng lớn quan sát bằng 0 và đuôi phân bố. Giá trị 0 sau phép log(1 + lượng bán) tương ứng với không bán được sản phẩm trong kỳ. Số dòng là tần số các bản ghi SKU–kỳ, không phải số giao dịch hay số khách hàng. Khung thời gian ngắn và nhiều kỳ bằng 0 giới hạn khả năng khảo sát mùa vụ và độ nhạy giá.
+233	Heading 1	PHƯƠNG PHÁP VÀ THIẾT KẾ THỰC NGHIỆM
+234	Heading 2	Phát biểu bài toán
+235	Normal	Tại đầu tuần t, hệ thống biết lịch sử các tuần đã xảy ra, thông tin lịch có sẵn và miền giá hợp lệ của chuỗi. Gọi sₜ là trạng thái đó, p là giá ứng viên và q̂ₜ(p) là lượng bán dự báo. Mô hình dự báo học ánh xạ từ trạng thái và giá sang lượng bán; mô-đun định giá chọn một hành động trong miền giá đã chốt.
+238	Normal	Với lưới, Gₜ là tập giá hữu hạn; kết quả là mức doanh thu dự kiến cao nhất trong tập đã thử. Với chính sách học tăng cường, mục tiêu huấn luyện là tổng reward kỳ vọng trong một episode. Hai mục tiêu không được đồng nhất: tối đa doanh thu dự kiến một bước chưa chứng minh tối ưu tổng doanh thu dài hạn.
+239	Heading 2	Đối chiếu kiến trúc và luồng xử lý với bài mẫu
+240	Normal	Phần này đối chiếu phương pháp của Song [1], thiết kế khảo sát ban đầu và phương án dùng trong nền tảng. Khảo sát ban đầu tái dựng các thành phần của nghiên cứu với các điều kiện dữ liệu được nêu rõ; nền tảng sử dụng ARIMAX để hỗ trợ lựa chọn giá. Lượt đối sánh mở rộng ở mục 5.6 kiểm tra phương án này trên phạm vi lớn hơn. Việc cùng sử dụng UCI và M5 chưa đủ để coi các kết quả là những phép đo tương đương.
+241	Heading 3	Kiến trúc và vòng phối hợp trong bài mẫu
+242	Normal	Theo mục 3.2–3.5 của Song [1], chuỗi 12 tuần gồm lượng bán, giá và đặc trưng thời gian được mã hóa bằng Transformer. Giá ứng viên tham gia đầu vào để mô hình trả lượng bán dự báo và đạo hàm lượng bán theo giá. Gradient được ghép vào trạng thái của PPO; nó không phải hạng thưởng bổ sung và không trực tiếp thay đổi miền hành động. Actor chọn giá liên tục, critic ước lượng giá trị trạng thái.
+244	ReportFigureCaption	Hình 3.1 Luồng dự báo và định giá theo mô tả của Song 2026
+245	Normal	Sau khi đặt giá trong môi trường mô phỏng, hệ thống nhận lượng bán và doanh thu bằng giá nhân lượng bán. Mẫu giá–lượng bán cập nhật mô hình cầu; các chuyển tiếp đi vào rollout để học PPO. Bài mô tả fine-tune mô hình cầu mỗi 10 tương tác, dùng tối đa 200 mẫu gần nhất với batch 32. Simulator M5 được dựng từ các cặp train bằng Gaussian kernel với bandwidth Silverman. Đây là vòng phối hợp trong môi trường mô phỏng; bài không xác nhận tăng doanh thu thực khi áp dụng giá ngoài thị trường.
+246	Heading 3	Luồng khảo sát ban đầu
+247	Normal	Dữ liệu UCI và M5 được làm sạch, tổng hợp thành chuỗi tuần và chuẩn hóa bằng thống kê của tập huấn luyện. Toàn bộ lịch tuần được chia theo thời gian trước khi lựa chọn sản phẩm đủ điều kiện. Tập xác thực dùng để chọn cấu hình, còn các quan sát kiểm thử được giữ cố định để mọi mô hình dự báo cùng chấm trên một tập nhãn. Mỗi dự báo một tuần chỉ sử dụng lịch sử đã xảy ra trước tuần mục tiêu.
+249	ReportFigureCaption	Hình 3.2 Luồng khảo sát ban đầu với dự báo và định giá
+250	Normal	Trong khảo sát ban đầu, sau khi chọn cấu hình, các mô hình dự báo được ước lượng lại trên tập huấn luyện và xác thực rồi đánh giá trên cùng tập kiểm thử. Nhánh định giá dùng mô hình cầu riêng chỉ học từ tập huấn luyện và chọn thời điểm dừng bằng tập xác thực. Các chính sách được đánh giá trên 10 chuỗi M5 trong 20 tuần, tạo 200 quyết định mỗi lần chạy. Gaussian là môi trường mô phỏng chính; bản có thành phần trễ được dùng để kiểm tra độ nhạy. Mỗi chính sách cập nhật lịch sử bằng kết quả do môi trường mô phỏng tạo ra.
+251	Normal	Giới hạn của hình tái dựng là bài không công bố mã nguồn, danh sách SKU, khóa test hoặc công thức chuẩn hóa doanh thu đủ để khớp từng hàng. Dự án bổ sung điều kiện tối thiểu lịch sử, quy tắc tuần đủ giá, cohort chọn từ train, cách sinh nhiễu và các mốc giá đối chứng. Những lựa chọn này làm thực nghiệm có thể kiểm tra, đồng thời là nguyên nhân khiến kết quả không phải bản sao chính xác các bảng của Song.
+252	Heading 3	Kiến trúc suy luận và phản hồi của hệ thống cuối
+253	Normal	Người dùng chọn sản phẩm, cửa hàng, tuần và phương án định giá. Nền tảng lấy lịch sử bán hàng cùng các phản hồi trước tuần mục tiêu, sau đó kiểm tra tính hợp lệ của dữ liệu, khả năng dự báo và miền giá được phép xem xét. Cả phương án lưới và PPO đều sử dụng cùng một mô hình ARIMAX để đánh giá lượng bán tại giá ứng viên.
+255	ReportFigureCaption	Hình 3.3 Luồng yêu cầu M5 trong hệ thống phục vụ cuối
+256	Normal	Khi có ít nhất bốn phản hồi hợp lệ và có biến thiên giá, hệ số giá của ARIMAX được hiệu chỉnh bằng phương pháp ridge hướng về hệ số đã học; tối đa 32 phản hồi gần nhất được sử dụng. Lưới xét 41 mức giá trong miền huấn luyện và bổ sung giá hiện tại khi cần. Với PPO, mạng chính sách đã huấn luyện đề xuất một giá trong cùng miền đó và giữ nguyên trọng số khi sử dụng. Kết quả gồm giá đề xuất, lượng bán dự báo, doanh thu dự kiến và các mức giá đã so sánh.
+257	Normal	UCI được dùng cho nhánh dự báo bằng trung bình bốn tuần có lịch sử hợp lệ. Phương pháp này không mô tả trực tiếp lượng bán thay đổi theo giá, nên không được dùng để suy ra giá tối ưu cho UCI. Phạm vi đề xuất giá của nền tảng được xây dựng và đánh giá theo M5.
+258	Heading 3	So sánh các quyết định thiết kế
+259	ReportTableCaption	Bảng 3.1 Đối chiếu bài mẫu với nhánh thực nghiệm và hệ thống cuối
+260	Normal	Một khác biệt ở bước tiền xử lý là Song [1] nêu ngưỡng ngoại lệ 3×IQR nhưng chưa chỉ rõ áp dụng trên giao dịch hay tổng tuần và trên tập nào. Đề tài ước lượng ngưỡng UCI từ tập huấn luyện và chỉ lọc ngoại lệ trong tập này; các nhãn hợp lệ của tập xác thực và kiểm thử vẫn được giữ. M5 không áp dụng bước lọc 3×IQR tương ứng. Thông tin ngày sự kiện và chương trình hỗ trợ mua hàng SNAP được giữ; khi không có nhãn khuyến mãi thực, đầu vào khuyến mãi của Transformer nhận giá trị 0. Dấu hiệu giảm giá từ lịch sử được phân biệt với thông tin khuyến mãi đã xác nhận.
+261	Normal	Thang RMSE của bài còn cần xác minh: mục 4.1.3 mô tả UCI theo sản phẩm/tuần và M5 sau chuẩn hóa theo sản phẩm; mục 4.2 lại nêu điều chỉnh cả hai chuỗi theo trung bình lịch sử trước khi tính RMSE. Do chưa có công thức và đầu ra gốc để giải quyết điểm chưa nhất quán này, báo cáo chỉ đối chiếu thiết kế và xu hướng. Không dùng RMSE 15,7/22,3 hoặc doanh thu 883 của bài để tính phần trăm thắng thua trực tiếp với số thô của đề tài.
+262	Heading 2	Quy trình tiền xử lý và bảo vệ tập kiểm thử
+263	Heading 3	Xử lý UCI
+264	Normal	Xử lý UCI bắt đầu bằng chuẩn hóa thời điểm giao dịch và các trường số lượng, đơn giá, sau đó loại giao dịch hủy hoặc hoàn, lượng bán không dương và giá không hợp lệ. Các giao dịch còn lại được gán vào tuần bắt đầu từ thứ Hai và tổng hợp theo sản phẩm. Mốc chia tập được xác định trên lịch tuần của toàn nguồn, trước khi lựa chọn sản phẩm, để các chuỗi dùng chung ranh giới thời gian.
+265	Normal	Ngưỡng ngoại lệ 3×IQR được ước lượng theo từng sản phẩm từ các giao dịch huấn luyện; chỉ giao dịch ngoại lệ trong tập huấn luyện bị loại. Sản phẩm được chọn phải có ít nhất hai tuần huấn luyện có lượng bán dương. Sau khi tạo chuỗi tuần, lượng bán và giá lịch sử được sắp theo thời gian. Giá thiếu chỉ được bổ sung từ thông tin đã có trong quá khứ, còn các thống kê chuẩn hóa chỉ được tính trên tập huấn luyện.
+266	Heading 3	Xử lý M5
+267	Normal	Dữ liệu M5 được ghép theo sản phẩm, cửa hàng và ngày. Một tuần hợp lệ phải có đủ bảy ngày; lượng bán tuần là tổng lượng bán ngày và giá tuần là trung bình giá niêm yết ngày. Quy trình đánh dấu riêng tuần có đủ quan sát, tuần thiếu giá và tuần có giá được bổ sung để phân biệt bán bằng 0 với thiếu thông tin. Các đặc trưng lịch gồm số ngày có sự kiện và số ngày thuộc chương trình SNAP.
+268	Normal	Dấu hiệu giảm giá được suy ra từ lịch sử niêm yết và không được xem là nhãn khuyến mãi thực. Với Transformer theo Song, đầu vào khuyến mãi được giữ bằng 0 khi nguồn không cung cấp thông tin xác nhận. Khi thử một giá ứng viên, hệ thống không tự suy ra rằng tuần đó có khuyến mãi.
+269	Heading 3	Chia tập và cố định phạm vi đánh giá
+270	Normal	UCI được chia thành 37 tuần huấn luyện, 8 tuần xác thực và 9 tuần kiểm thử; M5 tương ứng 193, 42 và 42 tuần. Các tập được sắp liên tiếp theo thời gian, gần với tỷ lệ 70/15/15. Đầu vào mỗi dự báo gồm 12 tuần quá khứ. Tập kiểm thử chỉ giữ những quan sát có nhãn và lịch sử đủ điều kiện; danh sách quan sát này được cố định trước khi so sánh các mô hình.
+271	Normal	Tại tuần t, dự báo cuốn chiếu có thể dùng lượng bán của tuần test t−1 đã xảy ra. Nhãn của t và các tuần sau không được đưa vào feature. Trong định giá nhiều bước, trạng thái mới phải dùng lượng bán mô phỏng của các quyết định trước; không ghép lượng bán thật ở giá lịch sử thành nhãn cho một giá chưa từng áp dụng.
+272	Heading 2	Các mô hình dự báo khảo sát
+273	Heading 3	Mốc tuần trước và quy tắc làm trơn
+275	Normal	Mốc tuần trước phản ứng nhanh nhưng nhạy với một tuần bất thường. Trung bình k tuần giảm nhiễu nhưng có thể tạo độ trễ khi mức bán thay đổi. Phân tích bổ sung thử k=4, k=8 và trung vị của các tuần bán dương trong tám tuần. Các quy tắc dùng đúng tuần lịch đã qua, kể cả giá trị 0 làm ngữ cảnh; trung vị dương có fallback về tuần trước nếu cửa sổ không có lượng dương.
+276	Heading 3	ARIMA và ARIMAX
+277	Normal	ARIMA mô hình hóa quan hệ tự hồi quy và sai số quá khứ của lượng bán. Khảo sát ban đầu sử dụng ARIMA(1,0,1), kết hợp phương án dự phòng bằng lượng bán đã biết gần nhất khi lịch sử quá thưa hoặc mô hình không ước lượng được. Những quan sát cần dự phòng vẫn được giữ trong đánh giá, vì vậy kết quả phản ánh cả phương pháp kết hợp thay vì chỉ các chuỗi dễ dự báo.
+278	Normal	Nền tảng sử dụng ARIMAX(1,0,0) với giá là biến ngoại sinh. Lượng bán và giá được chuẩn hóa theo tập huấn luyện, sau đó ước lượng hệ số giá β và hệ số tự hồi quy φ. Dự báo một bước được xác định theo phương trình sau:
+280	Normal	Dự báo được chuyển về đơn vị lượng bán ban đầu và chặn ở 0 nếu nhận giá trị âm. Điều kiện ước lượng gồm tối thiểu 12 cặp quan sát huấn luyện liên tiếp, lượng bán có biến thiên và giá có đủ thông tin. Những chuỗi không đạt điều kiện không được dùng để đề xuất giá. Hệ số β phản ánh quan hệ trong dữ liệu và mô hình, chưa được xác nhận là tác động nhân quả của giá.
+281	Heading 3	XGBoost
+282	Normal	XGBoost [4] kết hợp nhiều cây hồi quy, mỗi vòng bổ sung một cây để giảm hàm mất mát có điều chuẩn. Đề tài khảo sát phương án chỉ dùng lịch sử lượng bán và phương án bổ sung giá. Số cây, độ sâu, tốc độ học, trọng số tối thiểu ở lá, tỷ lệ lấy mẫu và điều chuẩn L2 ảnh hưởng đến khả năng khớp dữ liệu và độ ổn định. Các kết quả chỉ được đối chiếu khi có cùng nhóm đặc trưng và phạm vi huấn luyện.
+283	Heading 3	LSTM và Transformer
+284	Normal	LSTM biểu diễn lịch sử bằng trạng thái ẩn và các cổng điều khiển thông tin. Cấu hình khảo sát sử dụng một lớp LSTM với 64 đơn vị ẩn, kết hợp biểu diễn cuối với các đặc trưng bổ sung và biểu diễn sản phẩm khi áp dụng, rồi dự báo qua các lớp kết nối đầy đủ. Nhãn huấn luyện được biến đổi theo log(1 + lượng bán), do đó hàm mất mát trong huấn luyện khác thang sản phẩm mỗi tuần dùng khi đánh giá.
+285	Normal	Transformer dùng cơ chế tự chú ý để mô hình hóa quan hệ giữa các thời điểm lịch sử [5]. Bản tái dựng theo Song có biểu diễn 128 chiều, mã vị trí học được, bốn lớp mã hóa, tám đầu chú ý, mạng truyền thẳng 512 chiều và dropout 0,1. Đầu vào gồm lượng bán, giá chuẩn hóa và đặc trưng lịch. Biểu diễn lịch sử được ghép với giá ứng viên và thông tin hiện tại để dự báo lượng bán, đồng thời cho phép tính đạo hàm của dự báo theo giá.
+286	Normal	Transformer khảo sát chung và bản theo Song khác nhau về lớp đầu ra, hàm kích hoạt và cách sử dụng đặc trưng. Do đó, hai phương pháp được trình bày riêng trong bảng kết quả. Sai số của mô hình dự báo trên toàn bộ dữ liệu cũng không được coi là sai số của mô hình cầu dùng trong định giá khi phạm vi huấn luyện khác nhau.
+287	Heading 2	Môi trường và các chính sách giá
+288	Heading 3	Simulator và chính sách đối chứng
+289	Normal	Thí nghiệm chính dùng Gaussian kernel fit trên các cặp giá–lượng bán train; một simulator lag-adjusted với trọng số 0,75 được dùng để phân tích độ nhạy. Gaussian ước lượng lượng bán tại giá ứng viên bằng các quan sát lân cận theo trọng số kernel. Simulator thay thế hiệu chỉnh theo mức bán và giá trước đó. Hai môi trường thể hiện các giả định khác nhau, không phải hai tập nhãn phản thực tế được đo từ thị trường.
+290	Normal	Cohort định giá của lượt khảo sát ban đầu chọn một SKU mỗi cửa hàng theo lượng bán train và điều kiện lịch sử/biến thiên giá, sau đó giữ 20 tuần test đầu. Mỗi phương pháp có 200 quyết định mỗi seed, cùng miền giá và nguồn nhiễu ghép cặp. Các mốc gồm giá trung bình train, giá cận trên train, heuristic, lưới mô hình cầu và các chính sách học tăng cường.
+291	Heading 3	PPO và các biến thể khảo sát
+292	Normal	PPO [6] học một chính sách giá từ rollout, dùng actor để sinh hành động và critic để ước lượng giá trị. Trạng thái chứa lịch sử, ngữ cảnh và đầu ra mô hình cầu; biến thể có gradient bổ sung độ nhạy của lượng bán dự báo theo giá. Action được ánh xạ vào miền giá train. Reward là doanh thu mô phỏng, tách khỏi thang chuẩn hóa nội bộ phục vụ tối ưu.
+293	Normal	Bản nghiên cứu dùng actor và critic MLP ba lớp 256 ReLU. Các biến thể bỏ gradient hoặc đóng băng mô hình cầu tạo phép ablation để kiểm tra đóng góp của từng thành phần. Với phản hồi, Transformer được cập nhật sau mỗi 10 tương tác từ tối đa 200 mẫu gần nhất, batch 32. Trọng số và trạng thái mô hình cầu phải được lưu thành cặp phù hợp với chính sách.
+294	Normal	DDPG và SAC được dùng làm phương án đối chứng hành động liên tục. Hai thuật toán học từ replay buffer và cập nhật actor/critic; SAC có thành phần entropy để khuyến khích khám phá. Báo cáo đánh giá chúng bằng cùng simulator, seed và ngân sách tương tác, không suy ra thuật toán luôn tốt hơn trong mọi môi trường từ một bảng doanh thu.
+295	Heading 3	Lưới giá và phản hồi trong hệ thống cuối
+296	Normal	Phương án lưới xét 41 mức giá từ cận dưới đến cận trên của tập huấn luyện và bổ sung giá hiện tại nếu giá này hợp lệ, chưa có trong lưới. Tất cả giá được đánh giá bằng cùng mô hình ARIMAX và cùng lịch sử. Nếu doanh thu dự kiến gần bằng nhau, hệ thống ưu tiên giá gần giá hiện tại, sau đó chọn giá thấp hơn. Quy tắc này giúp đề xuất có thể giải thích và hạn chế thay đổi giá không cần thiết.
+297	Normal	PPO dùng trong nền tảng có mạng chính sách hai lớp, mỗi lớp 32 đơn vị với hàm Tanh. Đầu vào gồm chín đặc trưng của mô hình và ngữ cảnh, kết hợp biểu diễn nhị phân riêng cho từng chuỗi. Trọng số chính sách giữ nguyên khi đề xuất giá. Khi có phản hồi đủ điều kiện, ARIMAX hiệu chỉnh hệ số giá và PPO nhận trạng thái mô hình mới; bước này không đồng nghĩa với huấn luyện lại PPO trực tuyến.
+298	Heading 2	Các độ đo và cách tính
+299	Normal	Gọi qᵢ là lượng bán thực, q̂ᵢ là dự báo, eᵢ=q̂ᵢ−qᵢ và n là số quan sát hợp lệ. Các độ đo được tính sau khi chuyển dự báo về đơn vị sản phẩm ban đầu. Mọi phương pháp trong cùng bảng phải được đánh giá trên cùng quan sát; trường hợp thiếu kết quả hoặc thiếu lần lặp phải được ghi rõ. Công thức và quy ước đánh giá dựa trên tài liệu dự báo [7].
+304	Normal	MAE là sai lệch tuyệt đối bình quân; RMSE nhấn mạnh lỗi lớn và là tiêu chí chọn dự báo chính; Bias dương cho biết dự báo thừa. WAPE dùng tổng lỗi tuyệt đối chia tổng lượng bán nên không xác định nếu tổng lượng bán bằng 0. R² có thể âm, và không xác định khi nhãn không có biến thiên; không ép các trường hợp này về 0 để làm đẹp kết quả.
+305	Normal	MAPE nhãn dương được tính bằng 100 nhân trung bình |eᵢ|/qᵢ trên các dòng qᵢ>0. Báo cáo ghi cả số dòng dương; ở M5 test có 962.285 dòng dương trong 1.220.898 khóa. Chỉ số có thể lớn hơn 100% và nhạy với lượng bán nhỏ. RMSE chuẩn hóa theo trung bình hoặc độ lệch chuẩn train là bảng phụ, không thay thế đơn vị thô.
+307	Normal	Trong bảng định giá, qᵢ ở công thức doanh thu là lượng bán mô phỏng. Uplift được tính theo từng cặp simulator–seed so với cùng chính sách đối chứng, rồi tổng hợp; tỷ số của hai trung bình là phép tính khác. Regret là chênh lệch kỳ vọng so với oracle của cùng simulator và cùng trạng thái. Nếu oracle dùng lưới, đây chỉ là oracle trên lưới đó. Báo thêm mean, std mẫu, min, max, tỷ lệ chạm biên và biên độ giá qua tuần.
+308	Normal	Đầu ra của bài toán là lượng bán liên tục và quyết định giá. Vì vậy, đánh giá dự báo sử dụng các độ đo sai số hồi quy; đánh giá chính sách sử dụng doanh thu, mức tăng so với đối chứng và độ ổn định qua các lần chạy. Với mô hình học sâu, có thể theo dõi mất mát huấn luyện và sai số xác thực qua từng epoch. Mất mát của mạng chính sách không được thay thế cho hiệu quả doanh thu.
+309	Heading 2	Siêu tham số và quy trình lựa chọn
+310	Normal	Các bảng 3.2–3.5 trình bày kiến trúc và cấu hình của khảo sát ban đầu, cùng các tham số điều khiển phương án dùng trong nền tảng. Cấu hình đối sánh mở rộng được nêu riêng ở Bảng 5.9. Sự phân biệt này cần thiết vì số epoch và ngân sách tương tác khác nhau có thể làm thay đổi kết quả. Tham số được lựa chọn bằng tập xác thực, không điều chỉnh theo kết quả của tập kiểm thử.
+311	Heading 3	Transformer và dữ liệu đầu vào
+312	ReportTableCaption	Bảng 3.2 Kiến trúc và siêu tham số Transformer theo Song
+313	Normal	Bản Transformer theo Song sử dụng chín đặc trưng mỗi tuần: lượng bán và giá chuẩn hóa, sin/cos của tuần và tháng, thông tin ngày sự kiện, SNAP và khuyến mãi. Đầu vào hiện tại có tám đặc trưng, gồm giá ứng viên và cùng nhóm thông tin lịch. Biểu diễn lịch sử qua lớp nhúng, mã vị trí, các lớp mã hóa và chuẩn hóa, sau đó ghép với đặc trưng hiện tại để dự báo. Các chi tiết kiến trúc chưa được bài gốc nêu đầy đủ được xem là lựa chọn tái dựng của đề tài.
+314	Heading 3	PPO và vòng phản hồi trong nhánh nghiên cứu
+315	ReportTableCaption	Bảng 3.3 Siêu tham số PPO nghiên cứu và phạm vi khớp bài mẫu
+316	Normal	Trong khảo sát ban đầu, các phương án DDPG và SAC dùng mạng ba lớp 256 đơn vị với hàm ReLU, tốc độ học 0,0003, hệ số chiết khấu 0,99 và kích thước lô 64. Với ngân sách 512 tương tác, cập nhật bắt đầu sau 51 bước và bộ nhớ kinh nghiệm có sức chứa 1.000 mẫu. DDPG dùng nhiễu Gaussian có độ lệch chuẩn 0,1 trong không gian hành động đã chuẩn hóa. Đây là cấu hình đối chứng của đề tài, chưa được xác nhận trùng với cấu hình của Song.
+317	Heading 3	Tham số của hệ thống phục vụ
+318	ReportTableCaption	Bảng 3.4 Siêu tham số và điều kiện sử dụng mô hình trong nền tảng
+319	Heading 3	Các baseline và ưu tiên tinh chỉnh
+320	ReportTableCaption	Bảng 3.5 Cấu hình baseline và nhóm tham số ảnh hưởng chính
+321	Normal	Quy trình tinh chỉnh đề xuất là kiểm tra tính hữu hạn của feature, scaler và loss trước, sau đó tăng ngân sách epoch/interaction với đường train/validation và early stopping được ghi lại. Với dự báo, ưu tiên learning rate, thời lượng học và lookback trước khi mở rộng kiến trúc; với PPO, ưu tiên kiểm định simulator, độ phủ các chuỗi train, ngân sách tương tác và reward scale trước khi tăng số nút. Với ARIMAX–lưới, ưu tiên kiểm tra độ ổn định beta, miền giá và ridge; lưới mịn hơn không khắc phục được mô hình cầu sai.
+322	Normal	Khảo sát ban đầu sử dụng ngân sách huấn luyện ngắn. Lượt đối sánh mở rộng ở Chương 5 dùng tối đa 30 epoch cho Transformer, dừng sớm theo tập xác thực, kích thước lô 512 cho UCI và 4.096 cho M5; hai kiến trúc PPO cùng có 8.192 tương tác. Các kết quả của hai lượt được trình bày riêng để tránh quy chênh lệch do ngân sách thành ưu thế cố hữu của thuật toán.
+323	Normal	Khảo sát ban đầu đã thử độ sâu XGBoost 3 hoặc 5, số cây 150 hoặc 300 và tốc độ học của mô hình học sâu 0,0005 hoặc 0,001 trong tối đa ba epoch lựa chọn. Khi mở rộng tinh chỉnh, cần giữ cùng tập kiểm thử, chọn cấu hình bằng tập xác thực rồi mới chấm kết quả cuối. Thay đổi cửa sổ lịch sử hoặc môi trường mô phỏng phải đi kèm mô tả lại phạm vi so sánh. Các giá trị được đề xuất để tinh chỉnh không được trình bày như những cấu hình đã thực nghiệm.
+324	Heading 2	Phân tích độ phức tạp
+325	Normal	Các bậc sau là phân tích phép toán theo kiến trúc, không thay cho thời gian đo. Ký hiệu T là độ dài chuỗi, I số lần đánh giá likelihood, N số mẫu, L lookback, h hidden LSTM, f số feature, d width Transformer, B số encoder layer, dff chiều FFN, K số cây, D độ sâu cây, G số giá ứng viên và P chi phí một forward của MLP.
+326	ReportTableCaption	Bảng 3.6 Độ phức tạp theo các thành phần chính
+327	Heading 1	XÂY DỰNG NỀN TẢNG TỐI ƯU GIÁ BÁN ĐỘNG
+328	Heading 2	Kiến trúc tổng thể và phân tách trách nhiệm
+329	Normal	Nền tảng gồm ba nhóm thành phần: quản lý dữ liệu bán hàng, mô hình dự báo và lựa chọn giá, cùng giao diện hỗ trợ người dùng. Dữ liệu được chuẩn bị theo tuần để huấn luyện mô hình. Khi có yêu cầu đề xuất giá, hệ thống lấy lịch sử phù hợp, kiểm tra điều kiện dữ liệu, ước lượng lượng bán tại các giá ứng viên và hiển thị kết quả. Phản hồi của những kỳ đã qua được lưu để phục vụ các dự báo tiếp theo.
+331	ReportFigureCaption	Hình 4.1 Kiến trúc dữ liệu và dịch vụ của nền tảng M5
+332	ReportTableCaption	Bảng 4.1 Vai trò các thành phần của nền tảng
+333	Heading 2	Lưu trữ dữ liệu và phản hồi
+334	Normal	Dữ liệu được tổ chức theo cửa hàng, sản phẩm và tuần. Mỗi quan sát bán hàng gắn với đúng một sản phẩm tại một cửa hàng trong một tuần, gồm lượng bán, giá và doanh thu. Hệ thống kiểm tra thời gian, lượng bán không âm, giá dương khi có quan sát và sự thống nhất giữa sản phẩm với cửa hàng. Lịch sử nhập dữ liệu và phản hồi được lưu riêng để truy vết nguồn thông tin.
+335	ReportTableCaption	Bảng 4.2 Các nhóm dữ liệu phục vụ dự báo và định giá
+336	Normal	Phản hồi được phân biệt giữa dữ liệu lịch sử dùng để mô phỏng và quan sát mới được nhập trong quá trình sử dụng. Chỉ phản hồi xảy ra trước tuần dự báo mới được sử dụng. Việc nhập một quan sát mới chưa tự chứng minh rằng đề xuất giá đã được thử nghiệm ngoài thị trường; hiệu quả thực tế phải được xác nhận bằng một thiết kế đánh giá riêng.
+337	Heading 2	Luồng xử lý một yêu cầu đề xuất giá
+338	Normal	Bước đầu, hệ thống kiểm tra sản phẩm, cửa hàng, tuần dự báo, lượng bán và giá lịch sử. Các tuần phải theo đúng lịch, không bị trùng và không vượt quá thời điểm dự báo. M5 cần lượng bán cùng giá của tuần liền trước, một mô hình ARIMAX đủ điều kiện và miền giá ứng viên nằm trong khoảng đã quan sát khi huấn luyện.
+339	Normal	Tiếp theo, hệ thống lấy mô hình đã ước lượng và chọn các phản hồi xảy ra sau giai đoạn huấn luyện nhưng trước tuần mục tiêu. Khi có ít nhất bốn quan sát hợp lệ với giá thay đổi, hệ số giá β được hiệu chỉnh có điều chuẩn hướng về hệ số ban đầu. Các hệ số mô tả động lực lượng bán còn lại được giữ nguyên.
+340	Normal	Với phương án lưới, hệ thống dự báo lượng bán tại từng mức giá rồi chọn giá có doanh thu dự kiến lớn nhất. Với PPO, mạng chính sách đề xuất một giá trong cùng miền hợp lệ; giá đó cũng được chấm bằng cùng mô hình lượng bán. Người dùng có thể so sánh đề xuất với các giá ứng viên khác, giúp thấy rõ cơ sở của quyết định.
+341	Normal	Kết quả trình bày gồm giá đề xuất, lượng bán dự báo, doanh thu dự kiến, giá hiện tại, miền giá hợp lệ và phương pháp đã dùng. Doanh thu dự kiến là giá nhân lượng bán mô hình ước lượng; đây là thông tin hỗ trợ ra quyết định, chưa phải doanh thu đã thực hiện.
+342	Heading 2	Chức năng hỗ trợ người dùng
+343	ReportTableCaption	Bảng 4.3 Chức năng hỗ trợ người dùng
+344	Normal	Người dùng có thể chọn cửa hàng, tìm sản phẩm, xem lịch sử bán hàng, nhập tuần cần dự báo và đối chiếu hai phương án giá. Những trường hợp thiếu lịch sử, giá nằm ngoài miền hỗ trợ hoặc chưa có mô hình phù hợp được thông báo rõ. Hệ thống chỉ đề xuất giá khi đáp ứng các điều kiện dữ liệu đã nêu.
+345	Normal	Phạm vi sử dụng phụ thuộc vào những chuỗi có mô hình đủ điều kiện. Số chuỗi trong đánh giá dự báo không đồng nghĩa với số chuỗi được phép đề xuất giá. Các kết quả mô phỏng ở Chương 5 cũng không được xem là phép đo hiệu năng vận hành của toàn bộ nền tảng.
+346	Heading 2	Kiểm tra tính đúng của chức năng
+347	Normal	Mười bốn tình huống kiểm tra chức năng đều đạt trong lần chạy lại. Nội dung kiểm tra gồm tính đúng của dự báo, chọn giá từ lưới, bổ sung giá hiện tại, xử lý trường hợp cần dự phòng, từ chối lịch sử hoặc giá không hợp lệ và sử dụng phản hồi nhất quán giữa các phương án. Các tình huống sử dụng mô hình nhỏ có kết quả kiểm soát được để kiểm tra quy tắc xử lý.
+348	Normal	Các kiểm tra trên xác nhận tính đúng của những quy tắc đã xét, chưa thay thế kiểm thử toàn bộ nền tảng trên dữ liệu vận hành. Báo cáo chưa đo thời gian đáp ứng và chưa xác nhận hiệu quả kinh doanh sau triển khai. Những nội dung này được giữ là giới hạn và hướng đánh giá tiếp theo.
+349	Heading 1	THỰC NGHIỆM VÀ ĐÁNH GIÁ
+350	Heading 2	Nguồn kết quả và điều kiện đánh giá
+351	Normal	Chương này trình bày riêng khảo sát ban đầu, thực nghiệm bổ sung với mô hình đơn giản và đối sánh mở rộng. Khảo sát ban đầu dùng ngân sách huấn luyện ngắn để so sánh nhiều phương pháp. Các mô hình đơn giản được đánh giá trên cùng quan sát kiểm thử. Lượt mở rộng. huấn luyện lại Transformer và hai kiến trúc PPO với ngân sách lớn hơn. 
+352	Normal	Tập kiểm thử UCI có 18.542 quan sát và M5 có 1.220.898 quan sát. Trong khảo sát ban đầu, mỗi bộ dữ liệu có hai phương pháp xác định và bảy phương pháp ngẫu nhiên chạy với năm hạt giống, tương ứng 37 lượt chạy. Các phương pháp ngẫu nhiên được báo cáo bằng trung bình và độ lệch chuẩn mẫu qua các lần lặp. Thang đo và tập quan sát được giữ thống nhất trong từng bảng.
+353	Normal	Lượt đối sánh mở rộng sử dụng GPU NVIDIA RTX 3060 6 GB và RAM 32 GB. Huấn luyện học sâu thực hiện bằng PyTorch với hỗ trợ CUDA; học tăng cường sử dụng Stable-Baselines3. Báo cáo tập trung vào chất lượng dự báo và hiệu quả chọn giá; không dùng thời gian có gián đoạn hoặc thời gian đọc dữ liệu để kết luận thuật toán nào huấn luyện nhanh hơn.
+354	Heading 2	Kết quả dự báo khảo sát ban đầu
+355	Heading 3	Kết quả trên UCI
+356	ReportTableCaption	Bảng 5.1 Kết quả dự báo trong khảo sát ban đầu trên UCI
+357	Normal	Trong các cấu hình khảo sát ban đầu, mốc tuần trước có RMSE thấp nhất 140,84; ARIMA + fallback có MAE 47,13 và WAPE 68,42% thấp hơn mốc tuần trước. Điều này cho thấy thứ hạng phụ thuộc hàm đánh giá: một phương pháp giảm lỗi tuyệt đối bình quân chưa chắc giảm ảnh hưởng của các tuần sai số lớn đến RMSE.
+358	Normal	LSTM + giá và Transformer + giá có một số dự báo cực lớn, khiến RMSE tăng đến thang 10¹⁸ và 10¹⁴. Tài liệu chẩn đoán ghi nhận một SKU có giá test nằm rất xa miền chuẩn hóa train.
+359	Heading 3	Kết quả trên M5
+360	ReportTableCaption	Bảng 5.2 Kết quả dự báo trong khảo sát ban đầu trên M5
+361	Normal	ARIMA + fallback dẫn bảng khảo sát ban đầu theo RMSE 8,15 và MAE 3,56, trên cùng 1.220.898 khóa M5. Transformer theo Song có RMSE 13,09 ± 1,80, tốt nhất trong các mô hình có giá của nhóm khảo sát ban đầu. Kết quả ủng hộ duy trì một mốc thống kê mạnh khi khảo sát mô hình phức tạp, nhưng không suy ra ARIMA không có giá có thể thay trực tiếp mô hình cầu dùng để thử giá.
+363	ReportFigureCaption	Hình 5.1 RMSE trên tập kiểm thử trong khảo sát ban đầu với trục log cho UCI
+364	Heading 3	Sai số theo nhóm giá và chuỗi minh họa
+366	ReportFigureCaption	Hình 5.2 Sai số theo ba nhóm giá với ngưỡng phân vị học từ train
+367	Normal	Ngưỡng thấp, trung bình, cao được xác định từ giá train và giữ nguyên khi phân nhóm test. Trên M5, sai số tuyệt đối theo đơn vị sản phẩm/tuần của hai mô hình được hiển thị lớn hơn ở nhóm giá thấp. Kết quả có thể chịu ảnh hưởng quy mô và biến động lượng bán của các SKU trong nhóm; không diễn giải giá thấp là nguyên nhân duy nhất gây sai số cao. Số khóa mỗi nhóm cần đọc cùng RMSE.
+369	ReportFigureCaption	Hình 5.3 Dự báo tại giá lịch sử của FOODS_3_090@CA_1, seed 42
+370	Normal	Hình minh họa cho thấy mốc tuần trước thường có độ trễ khi lượng bán thay đổi mạnh. ARIMA theo được mức bán gần đây hơn một số mô hình nhưng vẫn có thể lệch ở các điểm chuyển trạng thái; Transformer theo Song làm trơn hơn và bỏ lỡ một số đỉnh. XGBoost + giá của cấu hình khảo sát ban đầu dự báo thấp trên chuỗi này.
+371	Heading 2	Thực nghiệm bổ sung với mô hình đơn giản
+372	Normal	Bốn quy tắc được xác định trước phân tích gồm lượng bán tuần trước, trung bình bốn tuần, trung bình tám tuần và trung vị các tuần bán dương trong tám tuần. Các dự báo đều cần đủ 12 tuần lịch sử và giá lịch sử hợp lệ để giữ cùng phạm vi kiểm thử. Tập xác thực có 14.574 quan sát UCI và 1.218.976 quan sát M5. Kết quả của mốc tuần trước được tính lại và khớp với bảng khảo sát ban đầu ở cả hai bộ dữ liệu.
+373	ReportTableCaption	Bảng 5.3 Baseline đơn giản chạy bổ sung trên UCI
+374	ReportTableCaption	Bảng 5.4 Baseline đơn giản chạy bổ sung trên M5
+375	Normal	UCI chọn trung bình bốn tuần theo RMSE validation 105,95; trên test đạt RMSE 115,82 và MAE 41,62. RMSE giảm khoảng 17,76% so với mốc tuần trước trên cùng khóa. Trung vị dương tám tuần có MAE test thấp hơn nhưng Bias âm lớn hơn.
+376	Normal	Trên M5, tuần trước có RMSE validation thấp nhất trong bốn quy tắc, nên là phương án được chọn theo tiêu chí đã chốt. Trung bình bốn tuần có RMSE test 8,79 thấp hơn 8,96 của tuần trước.
+378	ReportFigureCaption	Hình 5.4 RMSE test của baseline bổ sung; màu xanh đậm đánh dấu lựa chọn bằng validation
+379	Heading 2	Kết quả định giá mô phỏng
+380	Normal	Đánh giá khảo sát ban đầu gồm 11 chính sách, năm seed, hai simulator và 200 quyết định mỗi chính sách–seed–simulator, tổng 22.000 quyết định. Các chính sách học dùng ngân sách 512 tương tác mỗi seed trong lượt khảo sát này. Chính sách được học trên Gaussian rồi dùng để kiểm tra độ nhạy trên lag-adjusted.
+381	ReportTableCaption	Bảng 5.5 Doanh thu mô phỏng trên Gaussian so với mốc cận trên train
+382	ReportTableCaption	Bảng 5.6 Doanh thu mô phỏng trên Lag-adjusted 0,75 so với mốc cận trên train
+383	Normal	DDPG có doanh thu trung bình cao nhất trong cả hai simulator, lần lượt khoảng 139.541,53 và 118.763,54 USD mô phỏng. Uplift ghép seed so với giá cận trên train chỉ khoảng 1,89% và 0,41%. Vì các giá trị gắn với lượng bán do simulator tạo ra, không quy đổi thành mức tăng doanh thu thực tế của cửa hàng.
+385	ReportFigureCaption	Hình 5.5 Doanh thu mô phỏng tích lũy gộp 10 chuỗi M5; vùng tô là min–max của DDPG qua seed
+387	ReportFigureCaption	Hình 5.6 Chênh lệch doanh thu ghép seed so với giữ giá cận trên train
+388	Normal	Kết quả ghép seed cho thấy phần hơn trung bình không ổn định ở mọi lượt. Chẳng hạn DDPG trên lag-adjusted seed 123 thấp hơn mốc cận trên khoảng 1,78%. Các điểm gần nhau giữa bốn biến thể PPO cũng cho thấy cần phân tích mức chênh lệch và biến động, thay vì chỉ xếp thứ tự theo một giá trị trung bình.
+389	Heading 3	Phân tích ablation và hành vi chọn giá
+390	ReportTableCaption	Bảng 5.7 Ablation gradient giá và cập nhật mô hình cầu
+391	Normal	PPO có cập nhật và gradient dẫn trung bình trong bốn biến thể, nhưng mức hơn PPO đóng băng + gradient chỉ khoảng 0,14% trên Gaussian và 0,12% trên lag-adjusted. Trong Gaussian, chỉ hai trong năm seed có chênh lệch dương theo tài liệu tổng hợp. Các kết quả này xác nhận cơ chế phản hồi được thực thi trong thí nghiệm nhưng chưa chứng minh lợi ích ổn định hoặc có ý nghĩa thống kê của từng thành phần.
+393	ReportFigureCaption	Hình 5.7 Giá mô phỏng FOODS_3_090@CA_1, seed 123, trong miền train
+394	Normal	Ở ví dụ này DDPG giữ giá gần 1 USD, tức phía cận dưới của chuỗi, còn lưới thay đổi giá theo tuần và PPO biến đổi nhẹ hơn. Tổng hợp theo từng tổ hợp SKU–seed–simulator cho thấy giá DDPG gần như cố định qua 20 tuần, biên độ nhỏ hơn 0,01 USD. Lợi thế doanh thu của DDPG trong bảng vì vậy có thể chủ yếu phản ánh việc chọn mức giá theo SKU.
+395	Heading 2	Đối chiếu nghiên cứu và thảo luận
+396	ReportTableCaption	Bảng 5.8 Đối chiếu phương pháp và giới hạn so sánh với nghiên cứu nền tảng
+397	Normal	Kết quả cho thấy các phương pháp thống kê và làm trơn vẫn cạnh tranh trong dự báo lượng bán. Dự báo tốt tại giá đã quan sát chưa tự xác nhận lượng bán ở các giá khác, vì vậy chính sách định giá cần được đánh giá riêng. Trong khảo sát ban đầu, giá cố định là đối chứng mạnh và lợi ích bổ sung của phản hồi PPO còn nhỏ. Việc đưa phương pháp vào nền tảng cần đi kèm điều kiện lịch sử, miền giá hợp lệ và cách sử dụng phản hồi.
+398	Normal	ARIMAX được lựa chọn cho nền tảng vì cho phép đưa giá ứng viên vào dự báo và giải thích kết quả bằng lượng bán, doanh thu tại từng giá. Phần tiếp theo kiểm tra phương án lưới ARIMAX với bản theo Song tái dựng trên phạm vi mở rộng. Các mô hình của lượt này chỉ học từ tập huấn luyện, trong khi mô hình dự báo khảo sát ban đầu được ước lượng lại trên cả huấn luyện và xác thực; vì vậy hai lượt không được ghép thành một bảng xếp hạng chung.
+399	Heading 2	Đối sánh phương án định giá trên phạm vi mở rộng
+400	Normal	Lượt đối sánh mới [11] kiểm tra trực tiếp phương án lưới ARIMAX của đề tài với PPO–Transformer có phản hồi tái dựng theo Song [1]. So sánh chính này được khai báo trong giao thức trước khi chạy; giá cố định và PPO + ARIMAX là các đối chứng bổ sung. Mục tiêu là đo hiệu quả trong cùng thiết lập dữ liệu và mô phỏng, không quy đổi trực tiếp sang RMSE hoặc doanh thu chuẩn hóa trong bài gốc.
+401	Heading 3	Thiết lập đối sánh và kiểm soát tính công bằng
+402	ReportTableCaption	Bảng 5.9 Thiết kế lượt đối sánh mở rộng trên cùng dữ liệu và ngân sách
+403	Normal	Định giá chỉ đánh giá 18.055 chuỗi đủ điều kiện ước lượng quan hệ giá–lượng bán, khác với 29.069 chuỗi trong đánh giá dự báo. Hai kiến trúc PPO được huấn luyện cho phạm vi đối sánh mới. Sau mỗi quyết định giá, môi trường mô phỏng tạo lượng bán để cập nhật lịch sử riêng của chính sách; nhãn kiểm thử thật không được gán làm lượng bán của một giá chưa từng quan sát.
+404	Heading 3	Kết quả dự báo trên cùng tập kiểm thử
+405	ReportTableCaption	Bảng 5.10 Sai số dự báo trong lượt đối sánh mở rộng
+406	Normal	RMSE và MAE có đơn vị sản phẩm mỗi tuần; WAPE là phần trăm. Transformer báo trung bình RMSE ± độ lệch chuẩn mẫu qua năm seed, còn MAE/WAPE là trung bình qua seed. ARIMAX + fallback dùng lượng bán tuần trước cho chuỗi không fit được; 18.246/29.069 chuỗi có ARIMAX fit đạt trong lượt này.
+408	ReportFigureCaption	Hình 5.8 So sánh RMSE trên tập kiểm thử UCI và M5 của lượt mở rộng
+409	Heading 3	Kết quả doanh thu và đối chiếu với giá cố định
+410	ReportTableCaption	Bảng 5.11 Doanh thu mô phỏng trung bình và độ lệch chuẩn qua năm seed
+411	Normal	Đơn vị bảng là triệu USD mô phỏng, cộng trên 18.055 chuỗi trong 20 tuần. Mỗi ô là trung bình ± độ lệch chuẩn mẫu của năm seed. Các con số không phải doanh thu kinh doanh đã ghi nhận, lợi nhuận sau chi phí hoặc điểm chuẩn hóa 883 trong bài Song. M5 và Lazada cũng không được cộng tiền tệ để tạo chỉ số chung.
+412	ReportTableCaption	Bảng 5.12 Mức tăng doanh thu của lưới ARIMAX so với các đối chứng
+413	Normal	So với Song, lưới ARIMAX tăng trung bình 14,86% trên Gaussian và 13,03% trên lag; các khoảng bootstrap tương ứng là 14,26–15,46% và 11,34–14,71%. Cả hai so sánh đều thắng 5/5 seed. So với giữ giá cận trên train, mức tăng là 13,08% và 10,62%, cũng thắng 5/5 seed. Đối chứng giá cố định giúp kiểm tra lợi ích của quyết định giá thay vì chỉ đối chiếu với một policy học còn hạn chế.
+414	Normal	PPO + ARIMAX chỉ hơn Song trung bình khoảng 0,22% trên Gaussian và 0,06% trên lag; cả hai khoảng bootstrap đều chứa 0. Do đó, bằng chứng thuận lợi thuộc về phương án lưới ARIMAX trong thiết lập này, không được mở rộng thành mọi biến thể của đề tài đều tốt hơn Song. Với chỉ năm seed, khoảng bootstrap và số lần thắng là bằng chứng thực nghiệm có điều kiện; không tự suy ra một kiểm định tổng quát cho mọi thị trường.
+416	ReportFigureCaption	Hình 5.9 Khoảng bootstrap 95 phần trăm của doanh thu so với Song trên năm seed
+417	Heading 3	Kết quả theo cửa hàng và phạm vi kết luận
+419	ReportFigureCaption	Hình 5.10 Mức tăng doanh thu trung bình của lưới ARIMAX theo mười cửa hàng
+420	Normal	Mức tăng trung bình ghép cặp của lưới ARIMAX so với Song dương ở cả mười cửa hàng trong hai cấu hình mô phỏng. Hình thể hiện trung bình năm seed theo từng cửa hàng, không phải kết luận mọi SKU hoặc mọi seed của từng cửa hàng đều thắng. Phân tích này bổ sung cho số tổng và cho thấy kết quả không chỉ xuất hiện ở một cửa hàng đơn lẻ.
+421	Normal	Kiểm tra simulator tại giá validation trong miền train cho RMSE Gaussian 13,846, lag 8,810 và mốc tuần trước 9,284. Gaussian chưa vượt mốc dự báo này; bản lag tốt hơn mốc nhưng vẫn dùng chung kernel với Gaussian. Hai kết quả doanh thu vì vậy là phân tích độ nhạy theo giả định mô phỏng, chưa phải hai xác nhận nhân quả độc lập. PPO mới thấy khoảng 402–407 chuỗi train mỗi lượt trên tập chuỗi 18.055 chuỗi, nên ngân sách 8.192 bước chưa chứng minh policy đã hội tụ.
+422	Heading 2	Khảo sát dự báo trên dữ liệu Lazada
+423	Normal	Đánh giá Lazada sử dụng 172 dự báo của 58 SKU, tương ứng 40,85% số SKU trong panel. Thông tin nguồn ghi mô hình OLS riêng theo SKU với giá và xu hướng thời gian. Các dự báo được giữ nguyên từ tệp cung cấp; khóa, nhãn và ba chỉ số gốc đã được đối chiếu lại với panel. Đây là kiểm tra đầu ra của mô hình OLS được cung cấp, không phải đánh giá chuyển mô hình ARIMAX/PPO đã học trên M5 sang Lazada.
+424	ReportTableCaption	Bảng 5.13 Chỉ số trên cùng tập dự báo Lazada theo kỳ ba ngày
+425	Normal	MAE/RMSE của bảng đo lượng bán mỗi kỳ ba ngày; MAE log là sai lệch tuyệt đối trung bình trên log(1 + lượng bán). OLS có RMSE 333,726 và MAE 31,081, cao hơn hai baseline. MAE trên thang log nhỏ hơn không loại bỏ ảnh hưởng kinh doanh của một dự báo sai rất lớn trên thang sản phẩm.
+426	Normal	Nguồn Lazada cho thấy giá trị của việc kiểm tra dữ liệu và baseline trước khi lựa chọn mô hình, đồng thời ghi nhận tính thưa và khung thời gian ngắn của dữ liệu thu thập. Bộ kết quả chưa hỗ trợ kết luận OLS tốt hơn baseline hoặc nền tảng đã tạo doanh thu thực trên Lazada.
+427	Heading 2	Giới hạn của bằng chứng thực nghiệm
+428	Normal	Dữ liệu không có lượng bán phản thực tế tại tất cả giá ứng viên. Simulator được fit từ quan sát và có thể mang thiên lệch do khuyến mãi, mùa vụ hoặc quyết định giá trước đây. Các chuỗi ít thay đổi giá khó cung cấp thông tin đáng tin cậy về độ nhạy. Việc dùng hai simulator là kiểm tra độ nhạy theo giả định, không thay thế một thử nghiệm giá được kiểm soát ngoài đời.
+429	Normal	Tập tập kiểm thử đã được xem trong các lượt khảo sát trước, nên đối sánh mở rộng là lượt thực nghiệm thăm dò, chưa phải xác nhận trên tập test mới độc lập. Thứ hạng phụ thuộc vào phạm vi fit, ngân sách huấn luyện và cấu hình đánh giá. Với lượt mở rộng, bootstrap được thực hiện trên năm cặp seed hoàn chỉnh; khoảng bất định có điều kiện theo cohort và simulator, không bao gồm bất định do chọn nguồn dữ liệu hoặc do mô hình hóa thị trường. UCI, M5 và Lazada khác tiền tệ, độ hạt thời gian và thang lượng bán; không cộng doanh thu hay lấy trung bình RMSE giữa các nguồn.
+430	Heading 1	KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+431	Heading 2	Kết quả đạt được
+432	Normal	Đề tài xây dựng quy trình xử lý dữ liệu và nền tảng đề xuất giá theo tuần. Các tập huấn luyện, xác thực và kiểm thử được chia theo thời gian; các mô hình được so sánh trên cùng quan sát. Nền tảng kiểm tra lịch sử, miền giá và phản hồi trước khi đưa ra dự báo hoặc đề xuất giá.
+433	Normal	Trong khảo sát ban đầu, ARIMA kết hợp dự phòng đạt RMSE M5 8,15. Với lượt đối sánh mở rộng chỉ ước lượng tham số từ tập huấn luyện, ARIMAX kết hợp dự phòng đạt RMSE 9,407, kém Transformer theo Song 8,970; trung bình bốn tuần đạt 8,791. Kết quả định giá thuận lợi cho lưới ARIMAX: doanh thu mô phỏng cao hơn bản theo Song trung bình 14,86% trên Gaussian và 13,03% trên môi trường có thành phần trễ, thắng 5/5 lần chạy. Vì vậy, kết luận tập trung vào hiệu quả chọn giá trong thiết lập đã kiểm tra, không coi ARIMAX là phương pháp dự báo tốt nhất trên mọi nguồn.
+434	Normal	Về chức năng, nền tảng tổ chức được các bước chuẩn bị dữ liệu, huấn luyện, dự báo, so sánh giá và lưu phản hồi. Các tình huống kiểm tra quy tắc xử lý đều đạt trong phạm vi đã xét. Kết quả này được phân biệt với độ ổn định vận hành toàn hệ thống và hiệu quả kinh doanh thực tế.
+435	Heading 2	Những hạn chế còn tồn tại
+436	Normal	Hệ thống chưa đánh giá lợi nhuận do thiếu giá vốn và chi phí; chưa kiểm soát tồn kho hoặc cạnh tranh giá giữa nhiều sàn; chưa xác nhận tác động nhân quả của giá đến lượng bán. Doanh thu mô phỏng và doanh thu dự kiến không được xem là doanh thu thực đã tạo ra từ giá đề xuất. Những SKU thiếu biến thiên giá hoặc mô hình đủ điều kiện cần được giới hạn quyền thử giá.
+437	Normal	Báo cáo đã bổ sung đối sánh năm seed trên toàn bộ quan sát kiểm thử đã xác định và khảo sát nguồn Lazada với kỳ ba ngày. Ngân sách PPO 8.192 bước mới tương tác khoảng 402–407 chuỗi train mỗi lượt, chưa chứng minh hội tụ trên tập chuỗi 18.055 chuỗi. Các kết quả OLS Lazada được kiểm tra ở mức dự báo đầu ra; dữ liệu gốc theo ngày, trọng số và quy trình huấn luyện cần được lưu đầy đủ để tái lập toàn bộ. Nguồn này chưa cung cấp bằng chứng vận hành tối ưu giá ngoài thị trường.
+438	Heading 2	Hướng phát triển
+439	Normal	Hướng phát triển tiếp theo là tăng ngân sách PPO và số lần lặp, theo dõi độ hội tụ, mở rộng số chuỗi được tương tác trong huấn luyện và đánh giá trên một khoảng thời gian mới chưa từng khảo sát. Nền tảng cần được kiểm tra toàn bộ quá trình xử lý và đo thời gian đáp ứng. Với Lazada, cần bổ sung dữ liệu ngày gốc và mô hình đã ước lượng, xử lý dự báo mất ổn định, sau đó tổng hợp theo tuần trước khi đưa vào phương án định giá hiện tại.
+440	Normal	Về mô hình cầu, cần nghiên cứu ràng buộc đáp ứng giá, bất định và khả năng tổng quát sang SKU có ít giá quan sát, đồng thời kiểm tra lợi ích bằng validation trước khi mở rộng phạm vi triển khai. Khi có điều kiện thực tế, thử nghiệm giá được kiểm soát và ghi nhận tồn kho, chi phí, khuyến mãi sẽ cung cấp bằng chứng đáng tin cậy hơn cho mục tiêu kinh doanh.
+441	Heading 1	TÀI LIỆU THAM KHẢO
+442	Normal	 [2] Chen, D. (2015). Online Retail [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5BW33.
+443	Normal	[3] Makridakis, S., Spiliotis, E., & Assimakopoulos, V. (2022). M5 accuracy competition: Results, findings, and conclusions. International Journal of Forecasting, 38(4), 1346–1364. https://doi.org/10.1016/j.ijforecast.2021.11.013 .
+444	Normal	[4] Chen, T., & Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System. KDD 2016. https://doi.org/10.1145/2939672.2939785. Bản tác giả: https://arxiv.org/abs/1603.02754.
+445	Normal	[5] Vaswani, A., và cộng sự (2017). Attention Is All You Need. Advances in Neural Information Processing Systems 30. https://arxiv.org/abs/1706.03762.
+446	Normal	[6] Schulman, J., Wolski, F., Dhariwal, P., Radford, A., & Klimov, O. (2017). Proximal Policy Optimization Algorithms. https://arxiv.org/abs/1707.06347.
+447	Normal	[7] Hyndman, R. J., & Athanasopoulos, G. Forecasting: Principles and Practice, ấn bản 3. OTexts. Chương The forecaster’s toolbox. https://otexts.com/fpp3/toolbox.html.
+448	Normal	[8] statsmodels. SARIMAX documentation. https://www.statsmodels.org/stable/generated/statsmodels.tsa.statespace.sarimax.SARIMAX.html.
+449	Normal	[9] XGBoost. XGBoost Parameters. https://xgboost.readthedocs.io/en/stable/parameter.html.
+451	Normal	Google.com 

@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "source_sha256": "afd894d3d6f4c9c5cd34e032ad4deb17f7d8c94f2215b32b09d12d09a5c8c613",
+  "output_sha256": "6035ca26302cd617d69b58a7580850fb5ee614a6c668a4e6e7cc94eb83a0f7bc",
+  "pdf_pages": 139,
+  "old_tables_preserved": 38,
+  "old_images_preserved": 23,
+  "section21_preserved": true,
+  "daily_metrics_match_csv": true,
+  "new_content_pages": [
+    4,
+    5,
+    90,
+    131,
+    132,
+    135
+  ]
+}
