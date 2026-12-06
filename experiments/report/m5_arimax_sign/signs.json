@@ -1,0 +1,12 @@
+{
+  "series": 18055,
+  "positive_free": 6607,
+  "positive_to_zero_exact": 6607,
+  "positive_to_near_zero": 6607,
+  "positive_to_negative_exact": 0,
+  "positive_to_negative_tol": 0,
+  "negative_free": 11448,
+  "zero_free": 0,
+  "positive_constrained": 0,
+  "tolerance": 1e-08
+}

@@ -1,0 +1,12 @@
+{
+  "identity": {
+    "store": "WI_2",
+    "seed": 42,
+    "simulator": "gaussian",
+    "free_sha": "161bd022b26d99c9fb49791d1096a5f22e350c2b13c914c2db5ad4a00b46f0a0",
+    "bounded_sha": "053e2daa890c669c8811c3a816835699f25f0fb3bb3cbf0f7c0be946c3223af9",
+    "program": "fdaec32cec370aa8707c881903affc175d782cf2b015a691a8ec5d7f1d696719",
+    "panel": "201757fdadac4b168a7530bae18908728beba87910b3ab35e021fd5470d1a224"
+  },
+  "sha256": "0a31cc63225f4d8bae3a257e26b50db65d8e86e9cc37a639956c95f1f0ec083f"
+}

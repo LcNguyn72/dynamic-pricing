@@ -1,0 +1,46 @@
+{
+  "v2_sha256": "f7341149c5291a44d92853fbd04648a50e3859b4c825ca086a7584464c9a2f6e",
+  "external_sha256": "cc704ba15d6802f8262e6ec7d4c6041e4ad6366a94365e8c84f721e450eed774",
+  "bundle_sha256": "66efdc5689eb3086a0472e3e2c6d0cbd3cf4a10dde7143fe5afbaf2f624bdf91",
+  "v2_url": "https://github.com/LcNguyn72/dynamic-pricing/releases/download/du-lieu-v2/du-lieu-v2.zip",
+  "external_url": "https://raw.githubusercontent.com/Nixtla/m5-forecasts/main/datasets/m5.zip",
+  "forecast": {
+    "old": "all frozen M5 V2 forecast keys; chronological halves of 21 weeks each; check equality to keys",
+    "future": "d_1942..d_1969, four Monday-Sunday weeks from 2016-05-23; retain V2 roster, score complete 7-priced-day weeks; no model selection on these labels",
+    "models": [
+      "last_week",
+      "mean4",
+      "frozen_arimax_last_price_else_last_week"
+    ],
+    "rolling": "one week ahead from past quantities, previous observed weekly price held fixed as candidate; fixed serving coefficients, no refit; missing fit or prior price uses last-week qty",
+    "metrics": [
+      "pooled MAE",
+      "pooled RMSE"
+    ],
+    "pricing": "no future real-world counterfactual labels"
+  },
+  "ppo": {
+    "stores": 10,
+    "per_store": 10,
+    "eligibility": "train-only fitted serving ARIMAX; train kernel with >=12 priced rows and >=2 prices; full 12 weeks positive price preceding validation and a valid 20-step train start; sorted by SHA256(sku) per store",
+    "validation": "one roster member per store with highest training quantity, tie by SKU. First 20 validation weeks, no test; compare fixed terminal checkpoints on common simulator noise with grid",
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "checkpoints": [
+      2048,
+      8192,
+      16384,
+      32768
+    ],
+    "simulators": [
+      "gaussian",
+      "lag_0.75"
+    ],
+    "song": "same SongTransformer as V3. New shared train-only pretrain on these 100 series, five fixed epochs, Adam 0.001, batch 256, seed 42. Actual online feedback retained; independent state per validation SKU, seed and checkpoint",
+    "training": "V3 PPO settings per branch, post-update checkpoints, train on Gaussian; common hyperparameters held constant within branch; measure distinct series with at least one action and learning time",
+    "coverage": "exact expectation under uniform episode sampling, 20 actions per episode, compare against seeded Monte Carlo on historical roster size only"
+  }
+}

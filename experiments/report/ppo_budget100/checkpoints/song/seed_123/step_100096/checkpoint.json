@@ -1,0 +1,15 @@
+{
+  "branch": "song",
+  "seed": 123,
+  "steps": 100096,
+  "train_series_seen": 100,
+  "training_seconds": 1403.3590544999997,
+  "files": {
+    "policy.zip": "1e84ccbbcf42627567b42812468f5dd7ad491f62c0f308cd71f1996491d50b63",
+    "song_feedback.pt": "7bf8de1bb4b66450e8b275068c8cfce917ca5713f412eba002214134a8b39dbf"
+  },
+  "inputs": {
+    "pilot.pkl": "d3cd23a248358c392645d7f1e61a3d16f4d63a6b75c510d5f052cea9317d1bd7",
+    "song.pt": "fe6e73590d798e479506ec12c323176c2c8c4953a24c2b2f7c84882a39063fe1"
+  }
+}

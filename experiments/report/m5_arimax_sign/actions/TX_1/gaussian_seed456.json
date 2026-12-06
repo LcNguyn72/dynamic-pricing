@@ -1,0 +1,12 @@
+{
+  "identity": {
+    "store": "TX_1",
+    "seed": 456,
+    "simulator": "gaussian",
+    "free_sha": "d5393af3fbd3187af4ab222b6a1609475d01c3c0e3caa1954e079169b081d229",
+    "bounded_sha": "40dc0949b2b1afd03b68ae978d7256e297fe7ddd8475cf105d83e8766fb5d5f3",
+    "program": "fdaec32cec370aa8707c881903affc175d782cf2b015a691a8ec5d7f1d696719",
+    "panel": "e08cf7dbbd45c887d0fbdae846ad664b744e6498f3aabe0df012709e27d9234a"
+  },
+  "sha256": "dd7556323b0d7c62517bab9707bdad484ea6766f4bed48cd230e19be564cad46"
+}

@@ -1,0 +1,3 @@
+simulator,decisions,episodes,different_actions,different_episodes,unique_skus_with_price_difference,different_pct
+gaussian,1805500,90275,10,2,2,0.0005538631957906397
+lag_0.75,1805500,90275,47,6,2,0.002603157020216007

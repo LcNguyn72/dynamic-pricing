@@ -1,0 +1,12 @@
+{
+  "identity": {
+    "store": "CA_2",
+    "seed": 42,
+    "simulator": "lag_0.75",
+    "free_sha": "896bf81f75747a4273101195c4c9ffc6ffa897d5d8fdfc1baf19be645aa5f7f2",
+    "bounded_sha": "3038c8f8c46a1aafec0bf7d721c8dced01e45f01257639237943adf94841b93e",
+    "program": "fdaec32cec370aa8707c881903affc175d782cf2b015a691a8ec5d7f1d696719",
+    "panel": "1d19b3f5093fef258c323aaeb18a9fde22fc190a58d37f63eb02fbad41c3cb36"
+  },
+  "sha256": "5b7d845c702764c2af470c7d0557ec3a6c9689acc395edc268d3aae6bb97253e"
+}

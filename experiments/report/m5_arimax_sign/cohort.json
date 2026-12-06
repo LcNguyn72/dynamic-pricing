@@ -1,0 +1,15 @@
+{
+  "candidates": 29069,
+  "forecast_fit": 18245,
+  "pricing_eligible": 18054,
+  "expected_forecast_fit": 18246,
+  "expected_pricing": 18055,
+  "exclusions": {
+    "no_kernel_surface": 0,
+    "no_train_episode_with_12_past_weeks": 191,
+    "missing_pretest_history": 0,
+    "missing_prevalidation_history": 0
+  },
+  "v2_sha256": "f7341149c5291a44d92853fbd04648a50e3859b4c825ca086a7584464c9a2f6e",
+  "roster_csv_sha256": "d282779ab43c771e8a94c069a847b667e7709f7ab61eb0829977c2364202ac5e"
+}
