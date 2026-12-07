@@ -117,11 +117,15 @@ class SequenceForecaster(nn.Module):
         dropout: float = 0.1,
         sku_count: int = 0,
         sku_embedding_dim: int = 32,
+        output_activation: str = "softplus",
     ):
         super().__init__()
         if architecture not in {"lstm", "transformer"}:
             raise ValueError("architecture must be 'lstm' or 'transformer'")
         self.architecture = architecture
+        if output_activation not in {"softplus", "linear"}:
+            raise ValueError("output_activation must be softplus or linear")
+        self.output_activation = output_activation
         self.sku_count = int(sku_count)
         self.sku_embedding_dim = int(sku_embedding_dim) if self.sku_count else 0
         if self.sku_count < 0 or (self.sku_count and self.sku_embedding_dim < 1):
@@ -177,9 +181,9 @@ class SequenceForecaster(nn.Module):
                 raise ValueError("This model requires SKU indices for its embedding")
             features.append(self.sku_embedding(sku_index.long()))
         raw = self.head(torch.cat(features, dim=1)).squeeze(1)
-        # The target is log1p(qty), which is nonnegative. This transform keeps
-        # expm1(output) nonnegative and differentiable for policy gradients.
-        return F.softplus(raw)
+        # Standardized targets can be negative and require a linear output.
+        # Keep Softplus as the default for existing unstandardized log targets.
+        return raw if self.output_activation == "linear" else F.softplus(raw)
 
 
 def _fit_epochs(
