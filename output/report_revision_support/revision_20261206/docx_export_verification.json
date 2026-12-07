@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "path": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/thay_doi_bao_cao_20261206.docx",
+  "change_records": 17,
+  "editable_tables": 2,
+  "embedded_images": 1,
+  "required_fields": [
+    "Tag",
+    "Vị trí",
+    "Hiện tại",
+    "Nội dung"
+  ],
+  "source_records_sha256": "6a3d1dc9185ede2bceec4d27b4bcd5f1cbc6d64e3e6e285e8250fa9885b2f0bc",
+  "original_docx_unchanged": true,
+  "original_docx_sha256": "94ee799ec53db4ed8a01d4856270a2cf00b967e3311e6a964f668ebc12bffa81",
+  "output_sha256": "53d5ee2dac96a57d2f92b18bd2757efd863fe2320ce1c325751d0130ffb62370",
+  "rendered_pages": 17,
+  "all_records_have_four_required_fields": true,
+  "all_positions_have_parenthesized_anchors": true,
+  "ols_diagnostic_location": "Section 6.7.1, original Table 6.13 retained",
+  "figure_subtitle_and_bottom_notes_removed": true,
+  "visual_reviewed_pages": [
+    2
+  ],
+  "libreoffice_render_passed": true
+}

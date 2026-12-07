@@ -1,0 +1,48 @@
+{
+  "test_rows": 18542,
+  "outside_train_price_support_rows": 2221,
+  "max_abs_price_z": 643.4152666127654,
+  "largest_abs_z_rows": [
+    {
+      "sku": "23140",
+      "week": "2011-10-24",
+      "price": 8.29,
+      "min": 4.13,
+      "max": 4.15,
+      "price_z": 643.4152666127654
+    },
+    {
+      "sku": "23141",
+      "week": "2011-11-28",
+      "price": 8.29,
+      "min": 4.13,
+      "max": 4.15,
+      "price_z": 632.2195486476998
+    },
+    {
+      "sku": "90180A",
+      "week": "2011-10-17",
+      "price": 2.95,
+      "min": 9.95,
+      "max": 9.98,
+      "price_z": -626.5462472954173
+    },
+    {
+      "sku": "90032",
+      "week": "2011-10-24",
+      "price": 3.13,
+      "min": 6.23,
+      "max": 6.25,
+      "price_z": -407.8492368510785
+    },
+    {
+      "sku": "23140",
+      "week": "2011-10-31",
+      "price": 6.22,
+      "min": 4.13,
+      "max": 4.15,
+      "price_z": 321.9893523616614
+    }
+  ],
+  "interpretation": "Input diagnostic on frozen test keys; no old neural checkpoints are available to establish the contribution of a particular price observation to the initial-study huge errors."
+}

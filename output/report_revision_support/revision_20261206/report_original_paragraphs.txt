@@ -1,0 +1,705 @@
+0: ĐẠI HỌC CẦN THƠ
+1: TRƯỜNG CÔNG NGHỆ THÔNG TIN - TRUYỀN THÔNG
+2: 
+3: 
+4: BÀI BÁO CÁO 
+5: CT255 – NGHIỆP VỤ THÔNG MINH
+6: 
+7: ĐỀ TÀI: NỀN TẢNG TỐI ƯU
+8:  GIÁ BÁN ĐỘNG
+9: 
+10: 
+11: Sinh viên thực hiện:Nguyễn Đức Lộc B2303759Mã Tuấn Thông B2303783Trần Vi Hưng B2303753Nguyễn Phát Đạt B2303737 Sinh viên thực hiện:Nguyễn Đức Lộc B2303759Mã Tuấn Thông B2303783Trần Vi Hưng B2303753Nguyễn Phát Đạt B2303737 Giảng viên hướng dẫn:PGS. TS. Nguyễn Thanh Hải Giảng viên hướng dẫn:PGS. TS. Nguyễn Thanh Hải 
+12: 
+13: 
+14: 
+15: 
+16: 
+17: 
+18: 
+19: 
+20: 
+21: 
+22: 
+23: Cần Thơ, tháng 12 năm 2026
+24: 
+25: MỤC LỤC
+26: MỤC LỤCi
+27: DANH MỤC HÌNHiv
+28: DANH MỤC BẢNGv
+29: LỜI CẢM ƠNvii
+30: DANH MỤC TỪ VIẾT TẮT VÀ DIỄN GIẢIviii
+31: TÓM TẮTix
+32: CHƯƠNG 1: GIỚI THIỆU ĐỀ TÀI1
+33: 1.1 Bối cảnh và vấn đề nghiên cứu1
+34: 1.2 Mục tiêu và sản phẩm của đề tài1
+35: 1.3 Phạm vi và giả định1
+36: 1.4 Đóng góp của đề tài2
+37: CHƯƠNG 2: PHÂN TÍCH TÌNH HÌNH NGHIÊN CỨU VÀ BỘ DỮ LIỆU3
+38: 2.1 Các nghiên cứu liên quan3
+39: 2.2 Dữ liệu sử dụng trong thực nghiệm68
+40: 2.2.1 UCI Online Retail một năm68
+41: 2.2.2 M5 Forecasting Accuracy68
+42: 2.2.3 Thuộc tính và ý nghĩa của nhãn69
+43: 2.3 Phân tích khám phá và trực quan hóa72
+44: 2.3.1 Dữ liệu nguồn trước làm sạch72
+45: 2.3.2 Dữ liệu sau xử lý và tổng hợp theo tuần77
+46: 2.4 Các nghiên cứu được chọn để đối chiếu trực tiếp79
+47: 2.5 Dữ liệu thu thập từ Lazada80
+48: 2.5.1 Nguồn ban đầu tổng hợp theo kỳ ba ngày80
+49: 2.5.2 Dữ liệu ngày cho đối sánh bổ sung82
+50: CHƯƠNG 3: PHƯƠNG PHÁP VÀ THIẾT KTHỰC NGHIỆM84
+51: 3.1 Phát biểu bài toán84
+52: 3.2 Đối chiếu kiến trúc và luồng xử lý với bài mẫu84
+53: 3.2.1 Kiến trúc và vòng phối hợp trong bài mẫu84
+54: 3.2.2 Luồng khảo sát ban đầu85
+55: 3.2.3 Kiến trúc suy luận và phản hồi của hệ thống cuối85
+56: 3.2.4 So sánh các quyết định thiết kế85
+57: 3.3 Quy trình tiền xử lý và bảo vệ tập kiểm thử86
+58: 3.3.1 Xử lý UCI86
+59: 3.3.2 Xử lý M587
+60: 3.3.3 Chia tập và cố định phạm vi đánh giá87
+61: 3.4 Các mô hình dự báo khảo sát87
+62: 3.4.1 Mốc tuần trước và quy tắc làm trơn87
+63: 3.4.2 ARIMA và ARIMAX88
+64: 3.4.3 XGBoost88
+65: 3.4.4 LSTM và Transformer88
+66: 3.5 Môi trường và các chính sách giá89
+67: 3.5.1 Simulator và chính sách đối chứng89
+68: 3.5.2 PPO và các biến thể khảo sát89
+69: 3.5.3 Lưới giá và phản hồi trong hệ thống cuối90
+70: 3.6 Các độ đo và cách tính90
+71: 3.7 Siêu tham số và quy trình lựa chọn91
+72: 3.7.1 Transformer và dữ liệu đầu vào92
+73: 3.7.2 PPO và vòng phản hồi trong nhánh nghiên cứu92
+74: 3.7.3 Tham số của hệ thống phục vụ93
+75: 3.7.4 Các baseline và ưu tiên tinh chỉnh95
+76: 3.7.5 Đặc trưng đầu vào của Transformer và ARIMAX96
+77: 3.7.6 Mặc định và căn cứ chọn kiến trúc Transformer97
+78: 3.7.7 Mặc định và lựa chọn khi huấn luyện Transformer99
+79: 3.7.8 Mặc định và căn cứ chọn ARIMAX100
+80: 3.7.9 Bằng chứng lựa chọn và giới hạn của tinh chỉnh102
+81: 3.8 Phân tích độ phức tạp103
+82: CHƯƠNG 4: XÂY DỰNG NỀN TẢNG TỐI ƯU GIÁ BÁN ĐỘNG104
+83: 4.1 Kiến trúc tổng thể và phân tách trách nhiệm104
+84: 4.2 Lưu trữ dữ liệu và phản hồi106
+85: 4.3 Luồng dữ liệu và xử lý yêu cầu đề xuất giá107
+86: 4.4 Chức năng hỗ trợ người dùng109
+87: 4.5 Kiểm tra tính đúng của chức năng109
+88: CHƯƠNG 5: DEMO NỀN TẢNG TỐI ƯU GIÁ BÁN ĐỘNG110
+89: 5.1 Giao diện trang chủ và luồng điều hướng tổng quan110
+90: 5.2 Giao diện quản lý và tra cứu sản phẩm110
+91: 5.3 Giao diện chi tiết sản phẩm111
+92: 5.4 Giao diện so sánh sản phẩm112
+93: 5.5 Giao diện dự đoán giá và đề xuất giá tối ưu113
+94: CHƯƠNG 6: THỰC NGHIỆM VÀ ĐÁNH GIÁ115
+95: 6.1 Nguồn kết quả và điều kiện đánh giá115
+96: 6.2 Kết quả dự báo khảo sát ban đầu115
+97: 6.2.1 Kết quả trên UCI115
+98: 6.2.2 Kết quả trên M5116
+99: 6.2.3 Sai số theo nhóm giá và chuỗi minh họa117
+100: 6.3 Thực nghiệm bổ sung với mô hình đơn giản118
+101: 6.4 Kết quả định giá mô phỏng119
+102: 6.4.1 Phân tích ablation và hành vi chọn giá122
+103: 6.5 Đối chiếu nghiên cứu và thảo luận123
+104: 6.6 Đối sánh phương án định giá trên phạm vi mở rộng123
+105: 6.6.1 Thiết lập đối sánh và kiểm soát tính công bằng124
+106: 6.6.2 Kết quả dự báo trên cùng tập kiểm thử125
+107: 6.6.3 Kết quả doanh thu và đối chiếu với giá cố định126
+108: 6.6.4 Kết quả theo cửa hàng và phạm vi kết luận129
+109: 6.7 Khảo sát dự báo trên dữ liệu Lazada129
+110: 6.7.1 Kiểm tra đầu ra OLS theo kỳ ba ngày129
+111: 6.7.2 Đối sánh các phương pháp dự báo theo ngày130
+112: 6.8 Giới hạn của bằng chứng thực nghiệm136
+113: CHƯƠNG 7: KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN138
+114: 7.1 Kết quả đạt được138
+115: 7.2 Những hạn chế còn tồn tại138
+116: 7.3 Hướng phát triển139
+117: TÀI LIỆU THAM KHẢO140
+118: 
+119: DANH MỤC HÌNH
+120: Hình 2.2 Số dòng giao dịch số lượng và giá UCI theo thời gian nguồn73
+121: Hình 2.3 Giá trị thiếu và dấu hiệu cần kiểm tra trong UCI gốc74
+122: Hình 2.4 Phân bố lượng bán ngày và giá tuần M5 trước làm sạch75
+123: Hình 2.5 Lượng bán giá và độ phủ giá M5 theo thời gian nguồn76
+124: Hình 2.6 Lượng bán bằng không và tình trạng có giá trong M5 gốc77
+125: Hình 2.7 Histogram lượng bán và giá tuần trên các hàng quan sát hợp lệ78
+126: Hình 2.8 Phân bố số mức giá khác nhau theo chuỗi trong tập train78
+127: Hình 2.9 Tổng lượng bán quan sát theo tuần và ranh giới chia tập79
+128: Hình 2.10 Phân bố lượng bán và giá của panel Lazada trên thang biến đổi log81
+129: Hình 2.11 Phân bố lượng bán giá và độ phủ dữ liệu Lazada theo ngày83
+130: Hình 4.1 Kiến trúc tổng thể của nền tảng tối ưu giá bán động104
+131: Hình 4.2 Luồng dữ liệu từ nguồn đầu vào đến đề xuất giá và phản hồi107
+132: Hình 5.1 Giao diện trang chủ của nền tảng tối ưu giá bán động110
+133: Hình 5.2 Giao diện danh sách và tra cứu sản phẩm trên nền tảng111
+134: Hình 5.3 Giao diện chi tiết sản phẩm – thông tin chung và thống kê cơ bản112
+135: Hình 5.4 Giao diện chi tiết sản phẩm – trực quan hóa lịch sử bán hàng và biến động giá112
+136: Hình 5.5 Giao diện so sánh sản phẩm giữa các mã hàng và cửa hàng113
+137: Hình 5.6 Giao diện dự đoán và đề xuất giá bán động trên nền tảng114
+138: Hình 6.1 RMSE trên tập kiểm thử trong khảo sát ban đầu với trục log cho UCI117
+139: Hình 6.2 Sai số theo ba nhóm giá với ngưỡng phân vị học từ train117
+140: Hình 6.3 Dự báo tại giá lịch sử của FOODS_3_090@CA_1, seed 42118
+141: Hình 6.4 RMSE test của baseline bổ sung; màu xanh đậm đánh dấu lựa chọn bằng validation119
+142: Hình 6.5 Doanh thu mô phỏng tích lũy gộp 10 chuỗi M5; vùng tô là min–max của DDPG qua seed121
+143: Hình 6.6 Chênh lệch doanh thu ghép seed so với giữ giá cận trên train121
+144: Hình 6.7 Giá mô phỏng FOODS_3_090@CA_1, seed 123, trong miền train122
+145: Hình 6.8 So sánh RMSE trên tập kiểm thử UCI và M5 của lượt mở rộng126
+146: Hình 6.9 Khoảng bootstrap 95 phần trăm của doanh thu so với Song trên năm seed128
+147: Hình 6.10 Mức tăng doanh thu trung bình của lưới ARIMAX theo mười cửa hàng129
+148: Hình 6.11 So sánh MAE và RMSE của các phương pháp trên Lazada theo ngày133
+149: Hình 6.12 Đường học của LSTM và Transformer trên dữ liệu Lazada theo ngày136
+150: 
+151: DANH MỤC BẢNG
+152: Bảng 2.1: Phân tích các nghiên cứu3
+153: Bảng 2.2: Phân tích điểm chung của các nghiên cứu65
+154: Bảng 2.3 Tóm tắt phạm vi dữ liệu và đánh giá68
+155: Bảng 2.4 Thuộc tính của UCI Online Retail trước xử lý69
+156: Bảng 2.5 Thuộc tính lượng bán và giá trong M5 trước xử lý69
+157: Bảng 2.6 Thuộc tính lịch và cách liên kết dữ liệu M570
+158: Bảng 2.8 Thống kê quy mô và chất lượng dữ liệu gốc72
+159: Bảng 2.9 Vai trò và giới hạn của các nguồn đối chiếu chính80
+160: Bảng 2.10 Đặc điểm nguồn Lazada và phạm vi kiểm tra80
+161: Bảng 2.11 Phạm vi dữ liệu Lazada theo ngày và tập đánh giá chung82
+162: Bảng 3.1 Đối chiếu bài mẫu với nhánh thực nghiệm và hệ thống cuối85
+163: Bảng 3.2 Kiến trúc và siêu tham số Transformer theo Song92
+164: Bảng 3.3 Siêu tham số PPO nghiên cứu và phạm vi khớp bài mẫu92
+165: Bảng 3.4 Siêu tham số và điều kiện sử dụng mô hình trong nền tảng93
+166: Bảng 3.5 Cấu hình baseline và nhóm tham số ảnh hưởng chính95
+167: Bảng 3.6 Đặc trưng đầu vào của Transformer và ARIMAX96
+168: Bảng 3.7 Mặc định và giá trị kiến trúc Transformer được sử dụng98
+169: Bảng 3.8 Mặc định và cấu hình huấn luyện Transformer trong lượt mở rộng99
+170: Bảng 3.9 Mặc định và cấu hình ARIMAX của đề tài100
+171: Bảng 3.10 Kết quả chọn learning rate Transformer bằng validation tại seed 42102
+172: Bảng 3.11 Độ phức tạp theo các thành phần chính103
+173: Bảng 4.1 Vai trò các thành phần của nền tảng105
+174: Bảng 4.2 Các nhóm dữ liệu phục vụ dự báo và định giá106
+175: Bảng 4.3 Chức năng hỗ trợ người dùng109
+176: Bảng 6.1 Kết quả dự báo trong khảo sát ban đầu trên UCI115
+177: Bảng 6.2 Kết quả dự báo trong khảo sát ban đầu trên M5116
+178: Bảng 6.3 Baseline đơn giản chạy bổ sung trên UCI118
+179: Bảng 6.4 Baseline đơn giản chạy bổ sung trên M5119
+180: Bảng 6.5 Doanh thu mô phỏng trên Gaussian so với mốc cận trên train119
+181: Bảng 6.6 Doanh thu mô phỏng trên Lag-adjusted 0,75 so với mốc cận trên train120
+182: Bảng 6.7 Ablation gradient giá và cập nhật mô hình cầu122
+183: Bảng 6.8 Đối chiếu phương pháp và giới hạn so sánh với nghiên cứu nền tảng123
+184: Bảng 6.9 Thiết kế lượt đối sánh mở rộng trên cùng dữ liệu và ngân sách124
+185: Bảng 6.10 Sai số dự báo trong lượt đối sánh mở rộng125
+186: Bảng 6.11 Doanh thu mô phỏng trung bình và độ lệch chuẩn qua năm seed126
+187: Bảng 6.12 Mức tăng doanh thu của lưới ARIMAX so với các đối chứng127
+188: Bảng 6.13 Chỉ số trên cùng tập dự báo Lazada theo kỳ ba ngày130
+189: Bảng 6.14 Đặc trưng và cấu hình của các phương pháp trên Lazada theo ngày130
+190: Bảng 6.15 Sai số dự báo trên 489 quan sát Lazada theo ngày dùng chung131
+191: Bảng 6.16 Chỉ số bổ sung và độ phủ mô hình chính trên Lazada theo ngày134
+192: Bảng 6.17 Đối chiếu trên mẫu chung có mô hình OLS và ARIMAX thuần135
+193: 
+194: LỜI CẢM ƠN
+195: Trước hết, nhóm chúng em xin gửi lời cảm ơn chân thành đến Đại học Cần Thơ, Trường Công nghệ Thông tin và Truyền thông đã tạo điều kiện thuận lợi về môi trường học tập và nghiên cứu để chúng em có thể thực hiện đề tài này.
+196: Chúng em xin được bày tỏ lòng biết ơn sâu sắc đến thầy PGS.TS Nguyễn Thanh Hải – giảng viên hướng dẫn môn CT255 – Nghiệp vụ thông minh, người đã tận tình hướng dẫn, hỗ trợ và định hướng cho chúng em trong suốt quá trình thực hiện đề tài “Nền tảng Tối ưu giá bán động”. Những góp ý chuyên môn quý báu của thầy đã giúp nhóm hoàn thiện đề tài một cách tốt nhất.
+197: Chúng em cũng xin cảm ơn các thầy cô trong khoa đã truyền đạt kiến thức nền tảng và chuyên sâu, giúp chúng em có đủ kiến thức để vận dụng vào thực tiễn nghiên cứu và xây dựng hệ thống.
+198: Bên cạnh đó, chúng em xin cảm ơn các bạn bè, người thân đã luôn động viên, hỗ trợ và đóng góp ý kiến trong quá trình thực hiện đề tài.
+199: Do kiến thức và kinh nghiệm còn hạn chế, bài báo cáo không thể tránh khỏi những thiếu sót. Nhóm chúng em rất mong nhận được sự góp ý từ quý thầy cô để đề tài được hoàn thiện hơn.
+200: Chúng em xin chân thành cảm ơn!
+201: 
+202: DANH MỤC TỪ VIẾT TẮT VÀ DIỄN GIẢI
+203: 
+204: 
+205: TÓM TẮT
+206: Đề tài xây dựng nền tảng hỗ trợ đề xuất giá bán theo tuần thông qua mô hình lượng bán có điều kiện theo giá. Nghiên cứu sử dụng UCI Online Retail một năm và M5, tách quá trình khảo sát mô hình khỏi hệ thống phục vụ. Dữ liệu được chia theo thời gian; các thống kê tiền xử lý được học từ tập huấn luyện, và mỗi bảng so sánh dùng chung khóa kiểm thử đã xác minh.
+207: Lượt đối sánh mở rộng được thực hiện trên cùng tập kiểm thử với năm hạt giống ngẫu nhiên. Trên M5, ARIMAX kết hợp phương án dự phòng có RMSE 9,407, cao hơn 8,970 của Transformer tái dựng theo Song; trung bình bốn tuần đạt 8,791. Trong định giá trên 18.055 chuỗi đủ điều kiện, lưới ARIMAX có doanh thu mô phỏng cao hơn bản theo Song trung bình 14,86% trên Gaussian và 13,03% trên môi trường có thành phần trễ, thắng cả năm lần chạy. Kết quả phụ thuộc vào ngân sách huấn luyện và giả định mô phỏng đã nêu, chưa xác nhận hiệu quả thị trường.
+208: Nguồn Lazada được khảo sát riêng theo hai phạm vi: kiểm tra đầu ra OLS được cung cấp theo kỳ ba ngày và đối sánh bảy phương pháp huấn luyện trên dữ liệu ngày. Trên 489 quan sát ngày của 136 SKU, Transformer có RMSE trung bình 0,671 sản phẩm/ngày, thấp nhất trong bảy phương pháp; tham chiếu luôn dự báo 0 có MAE thấp hơn. Do test ngắn và nhiều lượng bán bằng 0, các kết quả là bằng chứng thăm dò về dự báo, chưa chứng minh hiệu quả định giá ngoài thị trường.
+209: Hệ thống cuối triển khai ARIMAX dùng chung cho dự báo tại giá ứng viên và đề xuất giá M5, hỗ trợ lưới giá và PPO đã huấn luyện, đồng thời tiếp nhận phản hồi để hiệu chỉnh hệ số giá. Báo cáo phân tích sự khác nhau giữa dự báo tốt, đáp ứng theo giá và hiệu quả chính sách, cùng giới hạn về dữ liệu phản thực tế và chi phí kinh doanh.
+210: Từ khóa: định giá động, dự báo lượng bán, ARIMAX, PPO, M5, doanh thu mô phỏng.
+211: 
+212: 
+213: 
+214: GIỚI THIỆU ĐỀ TÀI
+215: Bối cảnh và vấn đề nghiên cứu
+216: Giá bán là một biến quyết định có thể thay đổi lượng hàng tiêu thụ và doanh thu của hoạt động bán lẻ. Một mức giá đem lại lượng bán lớn chưa chắc tạo ra doanh thu cao nhất, trong khi tăng giá có thể làm giảm lượng mua. Để hỗ trợ quyết định, hệ thống cần ước lượng lượng bán tại các mức giá có thể áp dụng và so sánh doanh thu tương ứng trong những ràng buộc đã xác định.
+217: Dữ liệu giao dịch lịch sử chỉ ghi nhận lượng bán ở mức giá đã áp dụng. Khi đề xuất một giá mới, lượng bán tương ứng chưa được quan sát. Vì vậy, đề tài phân biệt dự báo tại giá lịch sử với dự báo phản ứng khi thử giá ứng viên. Sai số dự báo thấp trên dữ liệu quan sát là một điều kiện hữu ích nhưng chưa đủ để xác nhận giá đề xuất đem lại hiệu quả kinh doanh thực tế.
+218: Song [1] đề xuất phối hợp mô hình Transformer, gradient theo giá và PPO trong một vòng phản hồi. Đề tài sử dụng hướng nghiên cứu này làm điểm xuất phát, đồng thời khảo sát các mốc đơn giản, mô hình thống kê và cây tăng cường. Hệ thống cuối dùng phương án có thể triển khai và giải thích qua bảng giá ứng viên, lượng bán dự báo và doanh thu dự kiến.
+219: Mục tiêu và sản phẩm của đề tài
+220: Mục tiêu tổng quát là xây dựng nền tảng hỗ trợ ra quyết định giá bán động dựa trên dữ liệu bán lẻ theo tuần, kèm quy trình thực nghiệm cho phép kiểm tra chất lượng dự báo và hiệu quả chính sách trong môi trường mô phỏng.
+221: Các mục tiêu cụ thể gồm: chuẩn bị panel UCI/M5 theo một giao thức thời gian nhất quán; khảo sát mô hình dự báo và chính sách giá trên cùng phạm vi đánh giá; triển khai dịch vụ trả dự báo, giá đề xuất và miền giá hợp lệ; trực quan hóa dữ liệu và kết quả; phân tích các giới hạn của việc suy ra lượng bán tại giá chưa áp dụng.
+222: Sản phẩm của đề tài là nền tảng cho phép xem lịch sử bán hàng, dự báo lượng bán và đề xuất giá trong miền dữ liệu đã quan sát. Phần nghiên cứu gồm quy trình xử lý dữ liệu, thiết kế thực nghiệm, bảng kết quả và biểu đồ so sánh. Các kết quả dự báo và định giá được trình bày cùng điều kiện đánh giá để người đọc xác định phạm vi áp dụng.
+223: Phạm vi và giả định
+224: Nguồn dữ liệu chính là UCI Online Retail ID 352, gồm giao dịch từ tháng 12 năm 2010 đến tháng 12 năm 2011, và M5 với lượng bán, giá và thông tin lịch. UCI được dùng để khảo sát dự báo lượng bán; M5 được dùng cho cả dự báo và định giá mô phỏng. Dữ liệu thu thập Lazada được bổ sung như một khảo sát riêng do có khung thời gian và kỳ tổng hợp khác.
+225: Đơn vị ra quyết định là một SKU tại một cửa hàng trong một tuần. M5 có nhiều cửa hàng vật lý; dữ liệu này không được diễn giải thành hệ thống đồng bộ giá giữa nhiều sàn thương mại điện tử. Các yếu tố giá đối thủ, giá vốn, chi phí tồn kho và giới hạn tồn kho chưa được cung cấp đầy đủ, nên mục tiêu đánh giá là doanh thu, chưa phải lợi nhuận hay hiệu quả phối hợp đa kênh.
+226: Đề tài dự báo cuốn chiếu một tuần. Khi tuần mới đến, lượng bán của các tuần trước có thể được sử dụng làm lịch sử; lượng bán của tuần đang dự báo không được dùng làm đầu vào. Với mô hình có giá, giá của tuần mục tiêu là điều kiện hoặc giá ứng viên cho trước. Thí nghiệm định giá sử dụng simulator và phải ghi rõ các giả định tạo lượng bán.
+227: Đóng góp của đề tài
+228: Đề tài xây dựng quy trình xử lý dữ liệu nhất quán, đánh giá riêng chất lượng dự báo và hiệu quả chọn giá, đồng thời phân tích mức biến động kết quả qua nhiều lần chạy. Nền tảng sử dụng miền giá hợp lệ và các bảng giá ứng viên để giải thích đề xuất. Các đóng góp tập trung vào việc tổ chức, kiểm chứng và ứng dụng các phương pháp đã có; đề tài không đề xuất một thuật toán PPO hay Transformer mới.
+229: 
+230: PHÂN TÍCH TÌNH HÌNH NGHIÊN CỨU VÀ BỘ DỮ LIỆU
+231: Các nghiên cứu liên quan
+232: Phân tích các nghiên cứu
+233: 
+234: Dựa vào các nghiên cứu trên ta có Bảng 2.2 về các điểm chung của các đề tài
+235: Phân tích điểm chung của các nghiên cứu
+236: 
+237: Dữ liệu sử dụng trong thực nghiệm
+238: UCI Online Retail một năm
+239: UCI Online Retail ID 352 [121] gồm 541.909 dòng giao dịch từ ngày 01/12/2010 đến 09/12/2011 của một doanh nghiệp bán lẻ trực tuyến tại Vương quốc Anh. Các trường chính gồm mã hóa đơn, mã sản phẩm, mô tả, số lượng, thời điểm giao dịch, đơn giá, khách hàng và quốc gia. Tiền tệ gốc là bảng Anh. Đề tài sử dụng mã sản phẩm, thời gian, số lượng và đơn giá để tổng hợp chuỗi tuần.
+240: Các giao dịch hủy/hoàn, lượng bán không dương hoặc giá không hợp lệ được loại theo quy tắc cố định. Ngưỡng ngoại lệ 3×IQR được học từ train và chỉ áp dụng lọc train trong. Các giao dịch validation/test hợp lệ vẫn được giữ nếu vượt ngưỡng này. Cách làm giữ nguyên độ khó của nhãn đánh giá, đồng thời tránh lấy thông tin tương lai để học thống kê tiền xử lý.
+241: Có 3.387 SKU đủ điều kiện từ train; 2.774 SKU có nhãn thuộc 18.542 khóa test sau điều kiện lịch sử. Tuần không giao dịch có thể được biểu diễn bằng 0 để làm ngữ cảnh, nhưng không được coi tự động là nhãn cầu xác nhận. Hai tuần ở ranh giới nguồn không có đủ bảy ngày giao dịch và được giữ, kèm giới hạn này trong diễn giải.
+242: M5 Forecasting Accuracy
+243: M5 [122] cung cấp lượng bán theo ngày, giá niêm yết và lịch cho 10 cửa hàng tại ba bang của Hoa Kỳ. Nguồn lượng bán bao phủ 1.941 ngày, được kết hợp với giá và lịch theo cùng sản phẩm, cửa hàng và thời gian. Mỗi chuỗi là lượng bán của một sản phẩm tại một cửa hàng; giá sử dụng đơn vị USD.
+244: Quy trình giữ 29.069 trong 30.490 chuỗi gốc đủ điều kiện. Panel có 8.052.113 hàng SKU–tuần trên 277 tuần lịch; khóa test gồm 1.220.898 hàng, tương ứng 42 tuần cho mỗi chuỗi. Một tuần bán 0 được chấm nếu đủ điều kiện quan sát và có giá đủ bảy ngày. Tuần thiếu giá hoặc không đủ ngày không được tự động coi là lượng cầu bằng 0.
+245: Bảng 2.3 Tóm tắt phạm vi dữ liệu và đánh giá
+246: Thuộc tính và ý nghĩa của nhãn
+247: Bảng 2.4 Thuộc tính của UCI Online Retail trước xử lý
+248: Bảng 2.5 Thuộc tính lượng bán và giá trong M5 trước xử lý
+249: Bảng 2.6 Thuộc tính lịch và cách liên kết dữ liệu M5
+250: 
+251: Bảng 2.7 Các thuộc tính của dữ liệu bán hàng theo tuần
+252: Với UCI, doanh thu quan sát được cộng từ số lượng nhân đơn giá từng dòng, tách khỏi tích của hai đại lượng tổng hợp tuần. Trong bài toán đề xuất giá, một mức giá ứng viên p được giả định áp dụng cho lượng bán dự báo của tuần, nên doanh thu dự kiến được tính bằng p nhân lượng bán đó.
+253: Phân tích khám phá và trực quan hóa
+254: Dữ liệu nguồn trước làm sạch
+255: Phân tích ban đầu giữ nguyên toàn bộ dòng nguồn: chưa loại giao dịch hủy, số lượng âm, giá không dương, dòng trùng hoặc ngoại lệ; chưa chọn SKU theo tập huấn luyện và chưa điền giá thiếu. Việc cộng theo tháng/ngày hoặc ghép lịch trong các hình chỉ phục vụ mô tả nguồn, không thay đổi quy trình huấn luyện. Các thống kê toàn thời gian ở đây không được dùng để chọn siêu tham số hay ước lượng bộ chuẩn hóa.
+256: Bảng 2.8 Thống kê quy mô và chất lượng dữ liệu gốc
+257: 
+258: Mỗi biểu đồ sử dụng đủ 541.909 dòng. Trục ngang dùng biến đổi giữ dấu sign(x) × log₁₀(1 + |x|), trục dọc là số đếm trên thang log; không cắt bỏ phần đuôi. Trung vị số lượng là 3, phân vị 99% là 100, nhưng hai cực trị đạt −80.995 và 80.995. Trung vị đơn giá là 2,08 GBP, trong khi giá âm và giá rất lớn vẫn xuất hiện. Đây là căn cứ kiểm tra tính hợp lệ và ngoại lệ, chưa phải bằng chứng mọi giá trị lớn đều sai.
+259: 
+260: Hình 2.2 Số dòng giao dịch số lượng và giá UCI theo thời gian nguồn
+261: 
+262: Hình 2.3 Giá trị thiếu và dấu hiệu cần kiểm tra trong UCI gốc
+263: CustomerID thiếu 24,93% và Description thiếu 0,27% số dòng, nhưng hai trường này không phải đầu vào trực tiếp của Transformer/ARIMAX nên không có căn cứ loại mọi dòng chỉ vì thiếu chúng. Nguồn có 9.288 dòng hóa đơn bắt đầu bằng C và 10.624 dòng có số lượng âm; hai con số khác nhau cho thấy không thể đồng nhất mọi lượng âm với riêng giao dịch mang mã hủy. Các tỷ lệ trong hình tính trên 541.909 dòng và các nhóm có thể giao nhau.
+264: 
+265: Hình 2.4 Phân bố lượng bán ngày và giá tuần M5 trước làm sạch
+266: Histogram lượng bán tính trên đủ 59.181.090 quan sát sản phẩm–cửa hàng–ngày; histogram giá tính trên 6.841.121 bản ghi sản phẩm–cửa hàng–tuần Walmart. Cả hai dùng log₁₀(1 + x) cho trục ngang và thang log cho số đếm. Lượng bán lớn nhất là 763 sản phẩm/ngày; giá có trung vị 3,47 USD và lớn nhất 107,32 USD.
+267: 
+268: Hình 2.5 Lượng bán giá và độ phủ giá M5 theo thời gian nguồn
+269: Tổng lượng bán được cộng trên toàn bộ 30.490 chuỗi từng ngày, còn giá là trung vị của các bản ghi có sẵn trong từng tuần Walmart. Nguồn lượng bán dừng ở 22/05/2016; giá và lịch còn phủ đến giai đoạn sau đó, không tạo thêm nhãn lượng bán cho 28 ngày chưa có trong tệp lượng bán. Độ phủ giá tăng rõ theo thời gian, vì vậy một phần biến động tổng lượng bán có thể đi cùng thay đổi phạm vi mặt hàng có giá.
+270: 
+271: Hình 2.6 Lượng bán bằng không và tình trạng có giá trong M5 gốc
+272: Có 40.241.819 quan sát lượng bán bằng 0, chiếm 68,00% toàn bộ quan sát ngày. Trong đó 27.942.406 quan sát có giá và 12.299.413 quan sát không ghép được giá; nhóm thứ hai chiếm 20,78% toàn bộ quan sát. 
+273: Dữ liệu sau xử lý và tổng hợp theo tuần
+274: UCI có 182.898 bản ghi sản phẩm–tuần, trong đó 97.406 bản ghi quan sát hợp lệ. M5 có 6.596.591 quan sát hợp lệ trong tổng số 8.052.113 bản ghi; 1.589.024 quan sát có lượng bán bằng 0, tương đương 24,09% số quan sát hợp lệ. Các thống kê này mô tả toàn bộ dữ liệu.
+275: 
+276: Hình 2.7 Histogram lượng bán và giá tuần trên các hàng quan sát hợp lệ
+277: Các phân bố lệch phải nên trục ngang biểu diễn log(1+x). Histogram chỉ phục vụ mô tả, không thay nhãn hay thang tính RMSE. Hai dataset được vẽ riêng vì mức lượng bán và tiền tệ khác nhau. Mỗi điểm trên histogram tương ứng một hàng SKU–tuần có quan sát; kiểm tra tổng số đếm bảo đảm không có quan sát bị bỏ ngoài miền bins.
+278: 
+279: Hình 2.8 Phân bố số mức giá khác nhau theo chuỗi trong tập train
+280: Trong train, có 384 SKU UCI và 10.781 chuỗi M5 chỉ có một mức giá tuần. Các chuỗi này có thông tin hạn chế để nhận diện đáp ứng theo giá riêng. Số mức giá được tính từ train để phân tích mức hỗ trợ dữ liệu, chưa khẳng định mô hình cầu có ý nghĩa nhân quả.
+281: 
+282: Hình 2.9 Tổng lượng bán quan sát theo tuần và ranh giới chia tập
+283: Tổng lượng bán được cộng trên các hàng có quan sát và các chuỗi được chọn từ train. Biến động tổng có thể chịu ảnh hưởng của số chuỗi đang có quan sát ở từng tuần; không diễn giải mọi thay đổi của đường tổng là tác động do giá. Các vạch dọc giúp kiểm tra thứ tự thời gian và tách train, validation, test.
+284: Các nghiên cứu được chọn để đối chiếu trực tiếp
+285: Từ phạm vi khảo sát ở mục 2.1, báo cáo tập trung vào các nguồn có thể đối chiếu rõ phương pháp và thiết kế đánh giá. Song [1] gần nhất với vòng dự báo–định giá: Transformer có đầu vào giá, gradient theo giá, PPO và phản hồi cập nhật mô hình cầu. Nhóm tái dựng các thành phần đó, ghi rõ các quy tắc mà bài chưa cung cấp đầy đủ như cohort, khóa test và chi tiết tiền xử lý.
+286: Nghiên cứu M5 Accuracy [122] là nguồn tham khảo về dự báo bán lẻ và đánh giá theo phân cấp. Bài toán cuộc thi dự báo 28 ngày và dùng WRMSSE; đề tài hiện tổng hợp theo tuần và dùng RMSE SKU–tuần. Hai kết quả không đủ điều kiện so trực tiếp về điểm số. Bài XGBoost [123], Transformer [124] và PPO [125] cung cấp cơ sở thuật toán, không phải các benchmark có cùng tập kiểm thử với nhóm.
+287: Bảng 2.9 Vai trò và giới hạn của các nguồn đối chiếu chính
+288: Dữ liệu thu thập từ Lazada
+289: Nguồn ban đầu tổng hợp theo kỳ ba ngày
+290: Nguồn Lazada ban đầu được bàn giao dưới dạng panel theo kỳ ba ngày. Theo người cung cấp, lượng bán gốc là số sản phẩm bán từng ngày và giá tính bằng VNĐ. Phần này giữ nguyên kết quả kiểm tra panel và dự báo OLS đã được cung cấp. Nguồn ngày được bàn giao bổ sung có phạm vi thời gian khác và được mô tả ở mục tiếp theo; không coi hai bộ là cùng một tập kiểm thử.
+291: Bảng 2.10 Đặc điểm nguồn Lazada và phạm vi kiểm tra
+292: Panel không có khóa SKU–kỳ trùng và không có lượng bán thiếu hoặc giá không dương. Có 69,62% dòng có lượng bán bằng 0; trung vị lượng bán là 0, phân vị 95% là 5 và giá trị lớn nhất là 1.202 sản phẩm mỗi kỳ. Trung vị giá là 103.000 VNĐ, trong khoảng 3.900–349.000 VNĐ. Các thống kê được tính trên toàn bộ panel để mô tả dữ liệu, không được dùng làm tham số huấn luyện.
+293: 
+294: Hình 2.10 Phân bố lượng bán và giá của panel Lazada trên thang biến đổi log
+295: Các trục hình dùng log(1 + lượng bán) và log10(giá VNĐ) để thể hiện đồng thời số lượng lớn quan sát bằng 0 và đuôi phân bố. Giá trị 0 sau phép log(1 + lượng bán) tương ứng với không bán được sản phẩm trong kỳ. Số dòng là tần số các bản ghi SKU–kỳ, không phải số giao dịch hay số khách hàng. Khung thời gian ngắn và nhiều kỳ bằng 0 giới hạn khả năng khảo sát mùa vụ và độ nhạy giá.
+296: Dữ liệu ngày cho đối sánh bổ sung
+297: Lượt bổ sung sử dụng dữ liệu Lazada theo sản phẩm–ngày từ 12/10/2026 đến 22/11/2026. Nguồn có 5.712 dòng, sau kiểm tra giá dương, lượng bán không âm và giữ lần ghi nhận hợp lệ cuối trong cùng sản phẩm–ngày còn 5.552 quan sát của 142 SKU. Những ngày thiếu không được điền lượng bán bằng 0. Thống kê của lượt này được tính từ nguồn ngày mới, không dùng thay các số liệu của panel ba ngày đã bàn giao trước đó.
+298: Bảng 2.11 Phạm vi dữ liệu Lazada theo ngày và tập đánh giá chung
+299: Các cửa sổ dự báo giữ đúng lịch ngày; không nén các ngày có dữ liệu để biến ngày quan sát trước thành ngày liền trước. Mẫu chỉ được chấm khi ngày mục tiêu và bảy ngày lịch trước đều có lượng bán, giá hợp lệ. Giá của ngày mục tiêu được cung cấp như một điều kiện biết trước. Lượng bán ngày mục tiêu không tham gia đầu vào; ở chế độ cuốn chiếu, lượng bán của những ngày kiểm thử đã qua có thể dùng làm lịch sử cho ngày sau.
+300: 
+301: Hình 2.11 Phân bố lượng bán giá và độ phủ dữ liệu Lazada theo ngày
+302: Hình 2.11 mô tả 5.552 quan sát ngày đã được kiểm tra, chưa hạ trần đột biến. Lượng bán bằng 0 chiếm 84,40% toàn panel, khác tỷ lệ 81,80% của các cửa sổ test hợp lệ. Hai vạch dọc đánh dấu bắt đầu validation và test. Độ phủ cửa sổ giảm sau các ngày thiếu; phần đuôi lượng bán tập trung ở train/validation, trong khi test rất ngắn và ít lượng bán dương. Do đó, chênh lệch sai số giữa validation và test còn phản ánh sự khác nhau của phân bố nhãn.
+303: PHƯƠNG PHÁP VÀ THIẾT KTHỰC NGHIỆM
+304: Phát biểu bài toán
+305: Tại đầu tuần t, hệ thống biết lịch sử các tuần đã xảy ra, thông tin lịch có sẵn và miền giá hợp lệ của chuỗi. Gọi sₜ là trạng thái đó, p là giá ứng viên và q̂ₜ(p) là lượng bán dự báo. Mô hình dự báo học ánh xạ từ trạng thái và giá sang lượng bán; mô-đun định giá chọn một hành động trong miền giá đã chốt.
+306: Với lưới, Gₜ là tập giá hữu hạn; kết quả là mức doanh thu dự kiến cao nhất trong tập đã thử. Với chính sách học tăng cường, mục tiêu huấn luyện là tổng reward kỳ vọng trong một episode. Hai mục tiêu không được đồng nhất: tối đa doanh thu dự kiến một bước chưa chứng minh tối ưu tổng doanh thu dài hạn.
+307: Đối chiếu kiến trúc và luồng xử lý với bài mẫu
+308: Phần này đối chiếu phương pháp của Song [1], thiết kế khảo sát ban đầu và phương án dùng trong nền tảng. Khảo sát ban đầu tái dựng các thành phần của nghiên cứu với các điều kiện dữ liệu được nêu rõ; nền tảng sử dụng ARIMAX để hỗ trợ lựa chọn giá. Lượt đối sánh mở rộng ở mục 6.6 kiểm tra phương án này trên phạm vi lớn hơn. Việc cùng sử dụng UCI và M5 chưa đủ để coi các kết quả là những phép đo tương đương.
+309: Kiến trúc và vòng phối hợp trong bài mẫu
+310: Theo mục 3.2–3.5 của Song [1], chuỗi 12 tuần gồm lượng bán, giá và đặc trưng thời gian được mã hóa bằng Transformer. Giá ứng viên tham gia đầu vào để mô hình trả lượng bán dự báo và đạo hàm lượng bán theo giá. Gradient được ghép vào trạng thái của PPO; nó không phải hạng thưởng bổ sung và không trực tiếp thay đổi miền hành động. Actor chọn giá liên tục, critic ước lượng giá trị trạng thái.
+311: Sau khi đặt giá trong môi trường mô phỏng, hệ thống nhận lượng bán và doanh thu bằng giá nhân lượng bán. Mẫu giá–lượng bán cập nhật mô hình cầu; các chuyển tiếp đi vào rollout để học PPO. Bài mô tả fine-tune mô hình cầu mỗi 10 tương tác, dùng tối đa 200 mẫu gần nhất với batch 32. Simulator M5 được dựng từ các cặp train bằng Gaussian kernel với bandwidth Silverman. Đây là vòng phối hợp trong môi trường mô phỏng; bài không xác nhận tăng doanh thu thực khi áp dụng giá ngoài thị trường.
+312: Luồng khảo sát ban đầu
+313: Dữ liệu UCI và M5 được làm sạch, tổng hợp thành chuỗi tuần và chuẩn hóa bằng thống kê của tập huấn luyện. Toàn bộ lịch tuần được chia theo thời gian trước khi lựa chọn sản phẩm đủ điều kiện. Tập xác thực dùng để chọn cấu hình, còn các quan sát kiểm thử được giữ cố định để mọi mô hình dự báo cùng chấm trên một tập nhãn. Mỗi dự báo một tuần chỉ sử dụng lịch sử đã xảy ra trước tuần mục tiêu.
+314: Trong khảo sát ban đầu, sau khi chọn cấu hình, các mô hình dự báo được ước lượng lại trên tập huấn luyện và xác thực rồi đánh giá trên cùng tập kiểm thử. Nhánh định giá dùng mô hình cầu riêng chỉ học từ tập huấn luyện và chọn thời điểm dừng bằng tập xác thực. Các chính sách được đánh giá trên 10 chuỗi M5 trong 20 tuần, tạo 200 quyết định mỗi lần chạy. Gaussian là môi trường mô phỏng chính; bản có thành phần trễ được dùng để kiểm tra độ nhạy. Mỗi chính sách cập nhật lịch sử bằng kết quả do môi trường mô phỏng tạo ra.
+315: Kiến trúc suy luận và phản hồi của hệ thống cuối
+316: Người dùng chọn sản phẩm, cửa hàng, tuần và phương án định giá. Nền tảng lấy lịch sử bán hàng cùng các phản hồi trước tuần mục tiêu, sau đó kiểm tra tính hợp lệ của dữ liệu, khả năng dự báo và miền giá được phép xem xét. Cả phương án lưới và PPO đều sử dụng cùng một mô hình ARIMAX để đánh giá lượng bán tại giá ứng viên.
+317: Khi có ít nhất bốn phản hồi hợp lệ và có biến thiên giá, hệ số giá của ARIMAX được hiệu chỉnh bằng phương pháp ridge hướng về hệ số đã học; tối đa 32 phản hồi gần nhất được sử dụng. Lưới xét 41 mức giá trong miền huấn luyện và bổ sung giá hiện tại khi cần. Với PPO, mạng chính sách đã huấn luyện đề xuất một giá trong cùng miền đó và giữ nguyên trọng số khi sử dụng. Kết quả gồm giá đề xuất, lượng bán dự báo, doanh thu dự kiến và các mức giá đã so sánh.
+318: So sánh các quyết định thiết kế
+319: Bảng 3.1 Đối chiếu bài mẫu với nhánh thực nghiệm và hệ thống cuối
+320: Quy trình tiền xử lý và bảo vệ tập kiểm thử
+321: Xử lý UCI
+322: Xử lý UCI bắt đầu bằng chuẩn hóa thời điểm giao dịch và các trường số lượng, đơn giá, sau đó loại giao dịch hủy hoặc hoàn, lượng bán không dương và giá không hợp lệ. Các giao dịch còn lại được gán vào tuần bắt đầu từ thứ Hai và tổng hợp theo sản phẩm. Mốc chia tập được xác định trên lịch tuần của toàn nguồn, trước khi lựa chọn sản phẩm, để các chuỗi dùng chung ranh giới thời gian.
+323: Ngưỡng ngoại lệ 3×IQR được ước lượng theo từng sản phẩm từ các giao dịch huấn luyện; chỉ giao dịch ngoại lệ trong tập huấn luyện bị loại. Sản phẩm được chọn phải có ít nhất hai tuần huấn luyện có lượng bán dương. Sau khi tạo chuỗi tuần, lượng bán và giá lịch sử được sắp theo thời gian. Giá thiếu chỉ được bổ sung từ thông tin đã có trong quá khứ, còn các thống kê chuẩn hóa chỉ được tính trên tập huấn luyện.
+324: Xử lý M5
+325: Dữ liệu M5 được ghép theo sản phẩm, cửa hàng và ngày. Một tuần hợp lệ phải có đủ bảy ngày; lượng bán tuần là tổng lượng bán ngày và giá tuần là trung bình giá niêm yết ngày. Quy trình đánh dấu riêng tuần có đủ quan sát, tuần thiếu giá và tuần có giá được bổ sung để phân biệt bán bằng 0 với thiếu thông tin. Các đặc trưng lịch gồm số ngày có sự kiện và số ngày thuộc chương trình SNAP.
+326: Dấu hiệu giảm giá được suy ra từ lịch sử niêm yết và không được xem là nhãn khuyến mãi thực. Với Transformer theo Song, đầu vào khuyến mãi được giữ bằng 0 khi nguồn không cung cấp thông tin xác nhận. Khi thử một giá ứng viên, hệ thống không tự suy ra rằng tuần đó có khuyến mãi.
+327: Chia tập và cố định phạm vi đánh giá
+328: UCI được chia thành 37 tuần huấn luyện, 8 tuần xác thực và 9 tuần kiểm thử; M5 tương ứng 193, 42 và 42 tuần. Các tập được sắp liên tiếp theo thời gian, gần với tỷ lệ 70/15/15. Đầu vào mỗi dự báo gồm 12 tuần quá khứ. Tập kiểm thử chỉ giữ những quan sát có nhãn và lịch sử đủ điều kiện; danh sách quan sát này được cố định trước khi so sánh các mô hình.
+329: Tại tuần t, dự báo cuốn chiếu có thể dùng lượng bán của tuần test t−1 đã xảy ra. Nhãn của t và các tuần sau không được đưa vào feature. Trong định giá nhiều bước, trạng thái mới phải dùng lượng bán mô phỏng của các quyết định trước; không ghép lượng bán thật ở giá lịch sử thành nhãn cho một giá chưa từng áp dụng.
+330: Các mô hình dự báo khảo sát
+331: Mốc tuần trước và quy tắc làm trơn
+332: Mốc tuần trước phản ứng nhanh nhưng nhạy với một tuần bất thường. Trung bình k tuần giảm nhiễu nhưng có thể tạo độ trễ khi mức bán thay đổi. Phân tích bổ sung thử k=4, k=8 và trung vị của các tuần bán dương trong tám tuần. Các quy tắc dùng đúng tuần lịch đã qua, kể cả giá trị 0 làm ngữ cảnh; trung vị dương có fallback về tuần trước nếu cửa sổ không có lượng dương.
+333: ARIMA và ARIMAX
+334: ARIMA mô hình hóa quan hệ tự hồi quy và sai số quá khứ của lượng bán. Khảo sát ban đầu sử dụng ARIMA(1,0,1), kết hợp phương án dự phòng bằng lượng bán đã biết gần nhất khi lịch sử quá thưa hoặc mô hình không ước lượng được. Những quan sát cần dự phòng vẫn được giữ trong đánh giá, vì vậy kết quả phản ánh cả phương pháp kết hợp thay vì chỉ các chuỗi dễ dự báo.
+335: Nền tảng sử dụng ARIMAX(1,0,0) với giá là biến ngoại sinh. Lượng bán và giá được chuẩn hóa theo tập huấn luyện, sau đó ước lượng hệ số giá β và hệ số tự hồi quy φ. Dự báo một bước được xác định theo phương trình sau:
+336: Dự báo được chuyển về đơn vị lượng bán ban đầu và chặn ở 0 nếu nhận giá trị âm. Điều kiện ước lượng gồm tối thiểu 12 cặp quan sát huấn luyện liên tiếp, lượng bán có biến thiên và giá có đủ thông tin. Những chuỗi không đạt điều kiện không được dùng để đề xuất giá. Hệ số β phản ánh quan hệ trong dữ liệu và mô hình, chưa được xác nhận là tác động nhân quả của giá.
+337: XGBoost
+338: XGBoost [123] kết hợp nhiều cây hồi quy, mỗi vòng bổ sung một cây để giảm hàm mất mát có điều chuẩn. Đề tài khảo sát phương án chỉ dùng lịch sử lượng bán và phương án bổ sung giá. Số cây, độ sâu, tốc độ học, trọng số tối thiểu ở lá, tỷ lệ lấy mẫu và điều chuẩn L2 ảnh hưởng đến khả năng khớp dữ liệu và độ ổn định. Các kết quả chỉ được đối chiếu khi có cùng nhóm đặc trưng và phạm vi huấn luyện.
+339: LSTM và Transformer
+340: LSTM biểu diễn lịch sử bằng trạng thái ẩn và các cổng điều khiển thông tin. Cấu hình khảo sát sử dụng một lớp LSTM với 64 đơn vị ẩn, kết hợp biểu diễn cuối với các đặc trưng bổ sung và biểu diễn sản phẩm khi áp dụng, rồi dự báo qua các lớp kết nối đầy đủ. Nhãn huấn luyện được biến đổi theo log(1 + lượng bán), do đó hàm mất mát trong huấn luyện khác thang sản phẩm mỗi tuần dùng khi đánh giá.
+341: Transformer dùng cơ chế tự chú ý để mô hình hóa quan hệ giữa các thời điểm lịch sử [124]. Bản tái dựng theo Song có biểu diễn 128 chiều, mã vị trí học được, bốn lớp mã hóa, tám đầu chú ý, mạng truyền thẳng 512 chiều và dropout 0,1. Đầu vào gồm lượng bán, giá chuẩn hóa và đặc trưng lịch. Biểu diễn lịch sử được ghép với giá ứng viên và thông tin hiện tại để dự báo lượng bán, đồng thời cho phép tính đạo hàm của dự báo theo giá.
+342: Transformer khảo sát chung và bản theo Song khác nhau về lớp đầu ra, hàm kích hoạt và cách sử dụng đặc trưng. Do đó, hai phương pháp được trình bày riêng trong bảng kết quả. Sai số của mô hình dự báo trên toàn bộ dữ liệu cũng không được coi là sai số của mô hình cầu dùng trong định giá khi phạm vi huấn luyện khác nhau.
+343: Môi trường và các chính sách giá
+344: Simulator và chính sách đối chứng
+345: Thí nghiệm chính dùng Gaussian kernel fit trên các cặp giá–lượng bán train; một simulator lag-adjusted với trọng số 0,75 được dùng để phân tích độ nhạy. Gaussian ước lượng lượng bán tại giá ứng viên bằng các quan sát lân cận theo trọng số kernel. Simulator thay thế hiệu chỉnh theo mức bán và giá trước đó. Hai môi trường thể hiện các giả định khác nhau, không phải hai tập nhãn phản thực tế được đo từ thị trường.
+346: Cohort định giá của lượt khảo sát ban đầu chọn một SKU mỗi cửa hàng theo lượng bán train và điều kiện lịch sử/biến thiên giá, sau đó giữ 20 tuần test đầu. Mỗi phương pháp có 200 quyết định mỗi seed, cùng miền giá và nguồn nhiễu ghép cặp. Các mốc gồm giá trung bình train, giá cận trên train, heuristic, lưới mô hình cầu và các chính sách học tăng cường.
+347: PPO và các biến thể khảo sát
+348: PPO [125] học một chính sách giá từ rollout, dùng actor để sinh hành động và critic để ước lượng giá trị. Trạng thái chứa lịch sử, ngữ cảnh và đầu ra mô hình cầu; biến thể có gradient bổ sung độ nhạy của lượng bán dự báo theo giá. Action được ánh xạ vào miền giá train. Reward là doanh thu mô phỏng, tách khỏi thang chuẩn hóa nội bộ phục vụ tối ưu.
+349: Bản nghiên cứu dùng actor và critic MLP ba lớp 256 ReLU. Các biến thể bỏ gradient hoặc đóng băng mô hình cầu tạo phép ablation để kiểm tra đóng góp của từng thành phần. Với phản hồi, Transformer được cập nhật sau mỗi 10 tương tác từ tối đa 200 mẫu gần nhất, batch 32. Trọng số và trạng thái mô hình cầu phải được lưu thành cặp phù hợp với chính sách.
+350: DDPG và SAC được dùng làm phương án đối chứng hành động liên tục. Hai thuật toán học từ replay buffer và cập nhật actor/critic; SAC có thành phần entropy để khuyến khích khám phá. Báo cáo đánh giá chúng bằng cùng simulator, seed và ngân sách tương tác, không suy ra thuật toán luôn tốt hơn trong mọi môi trường từ một bảng doanh thu.
+351: Lưới giá và phản hồi trong hệ thống cuối
+352: Phương án lưới xét 41 mức giá từ cận dưới đến cận trên của tập huấn luyện và bổ sung giá hiện tại nếu giá này hợp lệ, chưa có trong lưới. Tất cả giá được đánh giá bằng cùng mô hình ARIMAX và cùng lịch sử. Nếu doanh thu dự kiến gần bằng nhau, hệ thống ưu tiên giá gần giá hiện tại, sau đó chọn giá thấp hơn. Quy tắc này giúp đề xuất có thể giải thích và hạn chế thay đổi giá không cần thiết.
+353: PPO dùng trong nền tảng có mạng chính sách hai lớp, mỗi lớp 32 đơn vị với hàm Tanh. Đầu vào gồm chín đặc trưng của mô hình và ngữ cảnh, kết hợp biểu diễn nhị phân riêng cho từng chuỗi. Trọng số chính sách giữ nguyên khi đề xuất giá. Khi có phản hồi đủ điều kiện, ARIMAX hiệu chỉnh hệ số giá và PPO nhận trạng thái mô hình mới; bước này không đồng nghĩa với huấn luyện lại PPO trực tuyến.
+354: Các độ đo và cách tính
+355: Gọi qᵢ là lượng bán thực, q̂ᵢ là dự báo, eᵢ=q̂ᵢ−qᵢ và n là số quan sát hợp lệ. Các độ đo được tính sau khi chuyển dự báo về đơn vị sản phẩm ban đầu.[126]
+356: MAE là sai lệch tuyệt đối bình quân; RMSE nhấn mạnh lỗi lớn và là tiêu chí chọn dự báo chính; Bias dương cho biết dự báo thừa. WAPE dùng tổng lỗi tuyệt đối chia tổng lượng bán nên không xác định nếu tổng lượng bán bằng 0. R² có thể âm, và không xác định khi nhãn không có biến thiên; không ép các trường hợp này về 0 để làm đẹp kết quả.
+357: MAPE nhãn dương được tính bằng 100 nhân trung bình |eᵢ|/qᵢ trên các dòng qᵢ>0. Báo cáo ghi cả số dòng dương; ở M5 test có 962.285 dòng dương trong 1.220.898 khóa. Chỉ số có thể lớn hơn 100% và nhạy với lượng bán nhỏ. RMSE chuẩn hóa theo trung bình hoặc độ lệch chuẩn train là bảng phụ, không thay thế đơn vị thô.
+358: Trong bảng định giá, qᵢ ở công thức doanh thu là lượng bán mô phỏng. Uplift được tính theo từng cặp simulator–seed so với cùng chính sách đối chứng, rồi tổng hợp; tỷ số của hai trung bình là phép tính khác. Regret là chênh lệch kỳ vọng so với oracle của cùng simulator và cùng trạng thái. Nếu oracle dùng lưới, đây chỉ là oracle trên lưới đó. Báo thêm mean, std mẫu, min, max, tỷ lệ chạm biên và biên độ giá qua tuần.
+359: Đầu ra của bài toán là lượng bán liên tục và quyết định giá. Vì vậy, đánh giá dự báo sử dụng các độ đo sai số hồi quy; đánh giá chính sách sử dụng doanh thu, mức tăng so với đối chứng và độ ổn định qua các lần chạy. Với mô hình học sâu, có thể theo dõi mất mát huấn luyện và sai số xác thực qua từng epoch. Mất mát của mạng chính sách không được thay thế cho hiệu quả doanh thu.
+360: Siêu tham số và quy trình lựa chọn
+361: Các bảng 3.2–3.5 trình bày cấu hình khảo sát ban đầu và các thành phần phục vụ. Các bảng 3.6–3.10 bổ sung đặc trưng đầu vào, mặc định thư viện, cấu hình đã thực hiện và bằng chứng lựa chọn của lượt đối sánh mở rộng ở Chương 6. Các thông số giữ cố định được phân biệt với thông số có lựa chọn bằng validation; không tuyên bố mọi giá trị đều đã được tối ưu. Cấu hình đối sánh tổng thể được nêu ở Bảng 6.9.
+362: Transformer và dữ liệu đầu vào
+363: Bảng 3.2 Kiến trúc và siêu tham số Transformer theo Song
+364: Bản Transformer theo Song sử dụng chín đặc trưng mỗi tuần: lượng bán và giá chuẩn hóa, sin/cos của tuần và tháng, thông tin ngày sự kiện, SNAP và khuyến mãi. Đầu vào hiện tại có tám đặc trưng, gồm giá ứng viên và cùng nhóm thông tin lịch. Biểu diễn lịch sử qua lớp nhúng, mã vị trí, các lớp mã hóa và chuẩn hóa, sau đó ghép với đặc trưng hiện tại để dự báo. Các chi tiết kiến trúc chưa được bài gốc nêu đầy đủ được xem là lựa chọn tái dựng của đề tài.
+365: PPO và vòng phản hồi trong nhánh nghiên cứu
+366: Bảng 3.3 Siêu tham số PPO nghiên cứu và phạm vi khớp bài mẫu
+367: Trong khảo sát ban đầu, các phương án DDPG và SAC dùng mạng ba lớp 256 đơn vị với hàm ReLU, tốc độ học 0,0003, hệ số chiết khấu 0,99 và kích thước lô 64. Với ngân sách 512 tương tác, cập nhật bắt đầu sau 51 bước và bộ nhớ kinh nghiệm có sức chứa 1.000 mẫu. DDPG dùng nhiễu Gaussian có độ lệch chuẩn 0,1 trong không gian hành động đã chuẩn hóa. Đây là cấu hình đối chứng của đề tài, chưa được xác nhận trùng với cấu hình của Song.
+368: Tham số của hệ thống phục vụ
+369: Bảng 3.4 Siêu tham số và điều kiện sử dụng mô hình trong nền tảng
+370: Các baseline và ưu tiên tinh chỉnh
+371: Bảng 3.5 Cấu hình baseline và nhóm tham số ảnh hưởng chính
+372: Quy trình tinh chỉnh đề xuất là kiểm tra tính hữu hạn của feature, scaler và loss trước, sau đó tăng ngân sách epoch/interaction với đường train/validation và early stopping được ghi lại. Với dự báo, ưu tiên learning rate, thời lượng học và lookback trước khi mở rộng kiến trúc; với PPO, ưu tiên kiểm định simulator, độ phủ các chuỗi train, ngân sách tương tác và reward scale trước khi tăng số nút. Với ARIMAX–lưới, ưu tiên kiểm tra độ ổn định beta, miền giá và ridge; lưới mịn hơn không khắc phục được mô hình cầu sai.
+373: Khảo sát ban đầu sử dụng ngân sách huấn luyện ngắn. Lượt đối sánh mở rộng ở Chương 6 dùng tối đa 30 epoch cho Transformer, dừng sớm theo tập xác thực, kích thước lô 512 cho UCI và 4.096 cho M5; hai kiến trúc PPO cùng có 8.192 tương tác. Các kết quả của hai lượt được trình bày riêng để tránh quy chênh lệch do ngân sách thành ưu thế cố hữu của thuật toán.
+374: Khảo sát ban đầu đã thử độ sâu XGBoost 3 hoặc 5, số cây 150 hoặc 300 và tốc độ học của mô hình học sâu 0,0005 hoặc 0,001 trong tối đa ba epoch lựa chọn. Khi mở rộng tinh chỉnh, cần giữ cùng tập kiểm thử, chọn cấu hình bằng tập xác thực rồi mới chấm kết quả cuối. Thay đổi cửa sổ lịch sử hoặc môi trường mô phỏng phải đi kèm mô tả lại phạm vi so sánh. Các giá trị được đề xuất để tinh chỉnh không được trình bày như những cấu hình đã thực nghiệm.
+375: Đặc trưng đầu vào của Transformer và ARIMAX
+376: Bảng 3.6 mô tả đúng cấu hình đối sánh mở rộng ở Chương 6 và mô hình ARIMAX dùng trong nền tảng. Transformer tái dựng từ Song [1, mục 3.2] nhận lịch sử 12 tuần với 9 đặc trưng mỗi tuần, cùng 8 đặc trưng của tuần cần dự báo; đầu ra là lượng bán chuẩn hóa của một tuần. ARIMAX được ước lượng riêng cho từng chuỗi, sử dụng lượng bán lịch sử làm biến nội sinh và giá làm biến ngoại sinh. Cả hai không nhận lượng bán thực của tuần cần dự báo làm đầu vào.
+377: Bảng 3.6 Đặc trưng đầu vào của Transformer và ARIMAX
+378: Các nhóm lịch sử gồm 1 lượng bán + 1 giá + 2 đặc trưng tháng + 2 đặc trưng tuần + 1 sự kiện + 1 SNAP + 1 khuyến mãi = 9 kênh. Nhánh hiện tại bỏ lượng bán nên còn 8 kênh. Kênh bằng 0 chỉ giữ nhất quán kích thước, không mang thông tin mới. UCI không có ba nhóm sự kiện, SNAP, khuyến mãi như M5. Không đồng nhất danh sách trường nguồn ở Chương 2 với các đầu vào thực sự này.
+379: Sau nhúng tuyến tính 9→128 và cộng vị trí học được, Transformer đi qua bốn lớp encoder, lấy biểu diễn của tuần lịch sử cuối, chuẩn hóa rồi ghép với 8 đặc trưng hiện tại. Mạng đầu ra có chiều 136→128→1 với ReLU ở lớp ẩn. Đây là cách tái dựng của đề tài; bài Song không công bố đầy đủ mọi chiều của mạng đầu ra. Với ARIMAX, nếu z là lượng bán chuẩn hóa và x là giá chuẩn hóa thì dự báo phục vụ có dạng: ẑₜ = c + φ(zₜ₋₁ − βxₜ₋₁) + βxₜ. Mô hình chỉ có một thành phần tự hồi quy, một hệ số giá và hằng số; không có encoder hoặc cơ chế attention.
+380: Mặc định và căn cứ chọn kiến trúc Transformer
+381: Mặc định trong các bảng sau được đối chiếu với PyTorch 2.9.1 và statsmodels 0.15.0 của môi trường thực nghiệm [8, 11–13]. “Không có” nghĩa là thư viện yêu cầu truyền giá trị hoặc tham số thuộc quy trình do đề tài đặt ra. Không dùng giá trị trong ví dụ tài liệu làm mặc định. Các lý do về kích thước và chi phí là lập luận thiết kế; khi chưa có khảo sát độ nhạy, chúng không chứng minh cấu hình là tối ưu.
+382: Bảng 3.7 Mặc định và giá trị kiến trúc Transformer được sử dụng
+383: Bài Song còn mô tả mã vị trí học được và khởi tạo Xavier [1, mục 3.2 và 3.5]. Trong bản tái dựng, các lớp tuyến tính được khởi tạo Xavier, còn mã vị trí được khởi tạo chuẩn với độ lệch chuẩn 0,02. Độ lệch chuẩn 0,02 là chi tiết triển khai của đề tài, không phải siêu tham số đã công bố trong bài.
+384: Mặc định và lựa chọn khi huấn luyện Transformer
+385: Bảng 3.8 Mặc định và cấu hình huấn luyện Transformer trong lượt mở rộng
+386: Các tham số được fit trên train; validation dùng chọn learning rate và mốc lưu trọng số. Lượt mở rộng này không fit lại Transformer trên train cộng validation. Với M5, huấn luyện dùng BF16 khi GPU hỗ trợ, còn validation và dự báo kiểm thử dùng FP32; đây là cấu hình tính toán của lượt chạy, không phải cấu hình phần cứng A100 của bài tham khảo.
+387: Mặc định và căn cứ chọn ARIMAX
+388: ARIMAX ở đây là hồi quy có sai số ARIMA, được ước lượng bằng SARIMAX của statsmodels [8, 13]. Bài Song khảo sát ARIMA nhưng không công bố cấu hình ARIMAX dùng giá tương ứng với mô hình của đề tài. Vì vậy không lấy bậc ARIMAX, số vòng ước lượng hay điều kiện đủ dữ liệu dưới đây làm thông số được kế thừa từ bài.
+389: Bảng 3.9 Mặc định và cấu hình ARIMAX của đề tài
+390: ARIMAX không có learning rate, batch size hay số epoch như mạng nơ-ron. Các hệ số c, φ, β và phương sai nhiễu là tham số được ước lượng, không phải siêu tham số tự chọn. Khi ARIMAX không đủ điều kiện, phép đối sánh M5 dùng tuần trước làm dự phòng. Trong lượt mở rộng, phương án của nền tảng trên UCI là trung bình bốn tuần; ARIMAX phục vụ M5. Kết quả có dự phòng cần ghi tỷ lệ sử dụng, không được gọi toàn bộ là ARIMAX thuần.
+391: Bằng chứng lựa chọn và giới hạn của tinh chỉnh
+392: Bảng 3.10 Kết quả chọn learning rate Transformer bằng validation tại seed 42
+393: RMSE trong Bảng 3.10 có đơn vị sản phẩm/chuỗi–tuần và chỉ dùng so ứng viên trong cùng một nguồn. UCI chọn 0,001 vì 113,021 nhỏ hơn 113,971; M5 chọn 0,001 vì 9,022 nhỏ hơn 9,193. Việc cùng chọn 0,001 với bài Song là kết quả đối chiếu validation của hai ứng viên, không chỉ là sao chép cấu hình. Bảng này không sử dụng kết quả test để xếp ứng viên.
+394: Qua năm seed, epoch lưu trọng số tốt nhất của UCI nằm trong 1–5 và của M5 trong 2–17; số epoch thực chạy lần lượt là 6–10 và 7–22. Tất cả các lượt được kiểm tra dừng trước trần 30 epoch theo quy tắc patience. Điều này xác nhận cách thực hiện dừng sớm trong ngân sách đã đặt, chưa chứng minh không còn cấu hình hoặc chế độ học tốt hơn.
+395: Căn cứ lựa chọn được chia thành ba mức: kế thừa trực tiếp kiến trúc/loss/Adam từ Song; giữ mặc định hoặc đặt quy tắc triển khai để ổn định và kiểm soát chi phí; lựa chọn có số liệu validation như learning rate. Các giá trị 512 cho feedforward, dropout 0,1, lô 512/4.096, clipping 1,0 và bậc ARIMAX hiện chưa có khảo sát độ nhạy đầy đủ. Báo cáo không dùng chúng để khẳng định tối ưu toàn cục. Nếu khảo sát tiếp, phải chọn bằng validation trên train giữ nguyên, ghi chi phí và tỷ lệ chuỗi đủ điều kiện, rồi đánh giá một lần trên tập tương lai độc lập.
+396: Phân tích độ phức tạp
+397: Các bậc sau là phân tích phép toán theo kiến trúc, không thay cho thời gian đo. Ký hiệu T là độ dài chuỗi, I số lần đánh giá likelihood, N số mẫu, L lookback, h hidden LSTM, f số feature, d width Transformer, B số encoder layer, dff chiều FFN, K số cây, D độ sâu cây, G số giá ứng viên và P chi phí một forward của MLP.
+398: Bảng 3.11 Độ phức tạp theo các thành phần chính
+399: XÂY DỰNG NỀN TẢNG TỐI ƯU                              GIÁ BÁN ĐỘNG
+400: Kiến trúc tổng thể và phân tách trách nhiệm
+401: 
+402: Hình 4.1 Kiến trúc tổng thể của nền tảng tối ưu giá bán động
+403: Hình 4.1 mô tả kiến trúc tổng thể, gồm khối chuẩn bị dữ liệu và huấn luyện, khối thực nghiệm và các thành phần ứng dụng. Dữ liệu M5 cung cấp lượng bán, giá và lịch; UCI dùng khảo sát dự báo, còn Lazada được đánh giá riêng. Sau xử lý theo từng nguồn và chia tập theo thời gian, các mô hình được huấn luyện hoặc đối sánh; lịch sử tuần M5 và bộ mô hình phục vụ được đưa vào hai nơi lưu trữ riêng.
+404: Giao diện gửi yêu cầu đến backend ứng dụng. Backend đọc danh mục, giá, lượng bán và phản hồi từ cơ sở dữ liệu SQL, rồi chuyển lịch sử cùng yêu cầu hợp lệ đến dịch vụ mô hình. Dịch vụ sử dụng ARIMAX để dự báo lượng bán tại giá ứng viên; lưới giá hoặc chính sách PPO lựa chọn giá trong cùng miền hỗ trợ. Kết quả quay về giao diện gồm giá đề xuất, lượng bán dự báo và doanh thu dự kiến.
+405: Transformer và các baseline nằm ở khối thực nghiệm; sơ đồ không đặt Transformer vào luồng phục vụ giá của giao diện M5. Nhánh dự báo UCI của dịch vụ dùng trung bình bốn tuần khi đủ lịch sử. Việc lưu giá mới cần người dùng xác nhận; phản hồi về giá đã áp dụng và lượng bán đã quan sát được lưu cho các yêu cầu về sau. Hiệu chỉnh hệ số giá của ARIMAX theo phản hồi không đồng nghĩa huấn luyện lại mạng PPO sau mỗi yêu cầu.
+406: Bảng 4.1 Vai trò các thành phần của nền tảng
+407: Lưu trữ dữ liệu và phản hồi
+408: Dữ liệu được tổ chức theo cửa hàng, sản phẩm và tuần. Mỗi quan sát bán hàng gắn với đúng một sản phẩm tại một cửa hàng trong một tuần, gồm lượng bán, giá và doanh thu. Hệ thống kiểm tra thời gian, lượng bán không âm, giá dương khi có quan sát và sự thống nhất giữa sản phẩm với cửa hàng. Lịch sử nhập dữ liệu và phản hồi được lưu riêng để truy vết nguồn thông tin.
+409: Bảng 4.2 Các nhóm dữ liệu phục vụ dự báo và định giá
+410: Phản hồi được phân biệt giữa dữ liệu lịch sử dùng để mô phỏng và quan sát mới được nhập trong quá trình sử dụng. Chỉ phản hồi xảy ra trước tuần dự báo mới được sử dụng. Việc nhập một quan sát mới chưa tự chứng minh rằng đề xuất giá đã được thử nghiệm ngoài thị trường; hiệu quả thực tế phải được xác nhận bằng một thiết kế đánh giá riêng.
+411: Luồng dữ liệu và xử lý yêu cầu đề xuất giá
+412: 
+413: Hình 4.2 Luồng dữ liệu từ nguồn đầu vào đến đề xuất giá và phản hồi
+414: Hình 4.2 trình bày đầu vào, các phép xử lý và đầu ra của hai giai đoạn. Trong giai đoạn chuẩn bị, dữ liệu được kiểm tra, tổng hợp theo thời gian của từng nguồn, chia tập và tạo đặc trưng. Mô hình và cấu hình được lưu sau quá trình huấn luyện, lựa chọn và đánh giá; đây là bước riêng, không chạy lại toàn bộ khi người dùng yêu cầu một giá đề xuất.
+415: Ở giai đoạn sử dụng, đầu vào gồm sản phẩm, cửa hàng, tuần mục tiêu, phương án định giá và giá hiện tại khi có. Hệ thống ghép yêu cầu với lịch sử trước tuần mục tiêu, các phản hồi đủ điều kiện và mô hình của đúng chuỗi. Nếu không đáp ứng điều kiện về lịch sử, mô hình hoặc miền giá, hệ thống trả thông báo và dừng đề xuất giá.
+416: Bước đầu, hệ thống kiểm tra sản phẩm, cửa hàng, tuần dự báo, lượng bán và giá lịch sử. Các tuần phải theo đúng lịch, không bị trùng và không vượt quá thời điểm dự báo. M5 cần lượng bán cùng giá của tuần liền trước, một mô hình ARIMAX đủ điều kiện và miền giá ứng viên nằm trong khoảng đã quan sát khi huấn luyện.
+417: Tiếp theo, hệ thống lấy mô hình đã ước lượng và chọn các phản hồi xảy ra sau giai đoạn huấn luyện nhưng trước tuần mục tiêu. Khi có ít nhất bốn quan sát hợp lệ với giá thay đổi, hệ số giá β được hiệu chỉnh có điều chuẩn hướng về hệ số ban đầu. Các hệ số mô tả động lực lượng bán còn lại được giữ nguyên.
+418: Với phương án lưới, hệ thống dự báo lượng bán tại từng mức giá rồi chọn giá có doanh thu dự kiến lớn nhất. Với PPO, mạng chính sách đề xuất một giá trong cùng miền hợp lệ; giá đó cũng được chấm bằng cùng mô hình lượng bán. Người dùng có thể so sánh đề xuất với các giá ứng viên khác, giúp thấy rõ cơ sở của quyết định.
+419: Kết quả trình bày gồm giá đề xuất, lượng bán dự báo, doanh thu dự kiến, giá hiện tại, miền giá hợp lệ và phương pháp đã dùng. Doanh thu dự kiến là giá nhân lượng bán mô hình ước lượng; đây là thông tin hỗ trợ ra quyết định, chưa phải doanh thu đã thực hiện.
+420: Chức năng hỗ trợ người dùng
+421: Bảng 4.3 Chức năng hỗ trợ người dùng
+422: Người dùng có thể chọn cửa hàng, tìm sản phẩm, xem lịch sử bán hàng, nhập tuần cần dự báo và đối chiếu hai phương án giá. Những trường hợp thiếu lịch sử, giá nằm ngoài miền hỗ trợ hoặc chưa có mô hình phù hợp được thông báo rõ. Hệ thống chỉ đề xuất giá khi đáp ứng các điều kiện dữ liệu đã nêu.
+423: Phạm vi sử dụng phụ thuộc vào những chuỗi có mô hình đủ điều kiện. Số chuỗi trong đánh giá dự báo không đồng nghĩa với số chuỗi được phép đề xuất giá. Các kết quả mô phỏng ở Chương 6 cũng không được xem là phép đo hiệu năng vận hành của toàn bộ nền tảng.
+424: Kiểm tra tính đúng của chức năng
+425: Mười bốn tình huống kiểm tra chức năng đều đạt trong lần chạy lại. Nội dung kiểm tra gồm tính đúng của dự báo, chọn giá từ lưới, bổ sung giá hiện tại, xử lý trường hợp cần dự phòng, từ chối lịch sử hoặc giá không hợp lệ và sử dụng phản hồi nhất quán giữa các phương án. Các tình huống sử dụng mô hình nhỏ có kết quả kiểm soát được để kiểm tra quy tắc xử lý.
+426: Các kiểm tra trên xác nhận tính đúng của những quy tắc đã xét, chưa thay thế kiểm thử toàn bộ nền tảng trên dữ liệu vận hành. Báo cáo chưa đo thời gian đáp ứng và chưa xác nhận hiệu quả kinh doanh sau triển khai. Những nội dung này được giữ là giới hạn và hướng đánh giá tiếp theo.
+427: DEMO NỀN TẢNG TỐI ƯU GIÁ BÁN ĐỘNG
+428: Chương này minh họa các màn hình giao diện và luồng thao tác chính của nền tảng hỗ trợ ra quyết định giá bán động đã thiết kế ở Chương 4. Nội dung tập trung trình bày quy trình tương tác thực tế của người dùng trên hệ thống, từ theo dõi tổng quan, tra cứu danh mục sản phẩm, xem chi tiết lịch sử bán hàng, đối chiếu nhiều sản phẩm cho đến dự báo lượng bán và nhận đề xuất mức giá tối ưu.
+429: Giao diện trang chủ và luồng điều hướng tổng quan
+430: Màn hình trang chủ là điểm khởi đầu của nền tảng, cung cấp cái nhìn tổng quan về dữ liệu bán hàng hiện có và cho phép người dùng điều hướng nhanh tới các phân hệ chức năng chính gồm danh sách sản phẩm, so sánh sản phẩm và dự đoán giá. Từ giao diện này, người dùng có thể quan sát nhanh các chỉ số tóm tắt chung và lựa chọn cửa hàng hoặc nhóm hàng cần theo dõi.
+431: 
+432: Hình 5.1 Giao diện trang chủ của nền tảng tối ưu giá bán động
+433: Giao diện quản lý và tra cứu sản phẩm
+434: Từ thanh điều hướng, người dùng chuyển sang giao diện danh sách sản phẩm để tìm kiếm và lọc các mã hàng (SKU) trong phạm vi hỗ trợ của hệ thống. Màn hình hiển thị các thông tin nhận diện cơ bản như mã sản phẩm, cửa hàng, nhóm hàng, mức giá hiện hành và trạng thái sẵn sàng của mô hình dự báo. Luồng thao tác cho phép người dùng lọc theo tiêu chí quan tâm trước khi chọn một sản phẩm cụ thể để xem chi tiết hoặc đưa vào danh sách so sánh.
+435: 
+436: Hình 5.2 Giao diện danh sách và tra cứu sản phẩm trên nền tảng
+437: Giao diện chi tiết sản phẩm
+438: Khi chọn một mã hàng từ danh sách, hệ thống mở màn hình chi tiết sản phẩm nhằm tổng hợp đầy đủ dữ liệu lịch sử phục vụ ra quyết định giá. Phần đầu giao diện trình bày thông tin định danh SKU–cửa hàng, miền giá hợp lệ ghi nhận trong tập huấn luyện cùng các chỉ số thống kê tóm tắt về giá bán và sản lượng tiêu thụ.
+439: 
+440: Hình 5.3 Giao diện chi tiết sản phẩm – thông tin chung và thống kê cơ bản
+441: Phần tiếp theo của màn hình chi tiết trực quan hóa diễn biến lịch sử lượng bán và giá bán theo từng tuần. Qua đó, người dùng có thể quan sát trực tiếp xu hướng tiêu thụ, các giai đoạn biến động giá và độ ổn định của chuỗi dữ liệu trước khi chuyển sang bước dự báo và đề xuất giá mới.
+442: 
+443: Hình 5.4 Giao diện chi tiết sản phẩm – trực quan hóa lịch sử bán hàng và biến động giá
+444: Giao diện so sánh sản phẩm
+445: Giao diện so sánh sản phẩm hỗ trợ người dùng chọn đồng thời nhiều mã hàng hoặc cùng một SKU tại các cửa hàng khác nhau để đặt cạnh nhau trên cùng một khung nhìn. Luồng thao tác cho phép đối chiếu trực tiếp mức giá, sản lượng bán, doanh thu lịch sử và biên độ thay đổi giá giữa các chuỗi, từ đó nhận diện nhóm sản phẩm có độ nhạy giá rõ rệt hoặc cần ưu tiên điều chỉnh giá.
+446: 
+447: Hình 5.5 Giao diện so sánh sản phẩm giữa các mã hàng và cửa hàng
+448: Giao diện dự đoán giá và đề xuất giá tối ưu
+449: Đây là phân hệ lõi thực thi luồng xử lý đề xuất giá bán động đã trình bày ở Chương 4. Quy trình thao tác của người dùng trên màn hình dự đoán giá diễn ra theo bốn bước tuần tự:
+450: Bước 1 – Chọn đối tượng và thời điểm: Người dùng chọn cửa hàng, mã sản phẩm (SKU), tuần mục tiêu và phương án định giá (mặc định là lưới giá ARIMAX hoặc tùy chọn chính sách PPO đã huấn luyện).
+451: Bước 2 – Kiểm tra điều kiện hợp lệ: Hệ thống kiểm tra lịch sử bán hàng trước tuần mục tiêu, xác nhận sự sẵn sàng của mô hình tương ứng và xác định miền giá hợp lệ từ tập huấn luyện.
+452: Bước 3 – Tính toán và hiển thị kết quả: Hệ thống dự báo lượng bán và ước lượng doanh thu kỳ vọng tại các mức giá ứng viên, sau đó hiển thị mức giá đề xuất tối ưu kèm thông tin đối chiếu với giá hiện hành và các mức giá lân cận.
+453: Bước 4 – Xác nhận và ghi nhận phản hồi: Người dùng xem xét kết quả đề xuất và có thể ghi nhận mức giá áp dụng cùng lượng bán thực tế để cập nhật phản hồi cho các kỳ tiếp theo.
+454: 
+455: Hình 5.6 Giao diện dự đoán và đề xuất giá bán động trên nền tảng
+456: THỰC NGHIỆM VÀ ĐÁNH GIÁ
+457: Nguồn kết quả và điều kiện đánh giá
+458: Chương này trình bày riêng khảo sát ban đầu, thực nghiệm bổ sung với mô hình đơn giản và đối sánh mở rộng. Khảo sát ban đầu dùng ngân sách huấn luyện ngắn để so sánh nhiều phương pháp. Các mô hình đơn giản được đánh giá trên cùng quan sát kiểm thử. Lượt mở rộng huấn luyện lại Transformer và hai kiến trúc PPO với ngân sách lớn hơn.
+459: Tập kiểm thử UCI có 18.542 quan sát và M5 có 1.220.898 quan sát. Trong khảo sát ban đầu, mỗi bộ dữ liệu có hai phương pháp xác định và bảy phương pháp ngẫu nhiên chạy với năm hạt giống, tương ứng 37 lượt chạy. Các phương pháp ngẫu nhiên được báo cáo bằng trung bình và độ lệch chuẩn mẫu qua các lần lặp. Thang đo và tập quan sát được giữ thống nhất trong từng bảng.
+460: Lượt đối sánh mở rộng sử dụng GPU NVIDIA RTX 3060 6 GB và RAM 32 GB. Huấn luyện học sâu thực hiện bằng PyTorch với hỗ trợ CUDA; học tăng cường sử dụng Stable-Baselines3. Báo cáo tập trung vào chất lượng dự báo và hiệu quả chọn giá; không dùng thời gian có gián đoạn hoặc thời gian đọc dữ liệu để kết luận thuật toán nào huấn luyện nhanh hơn.
+461: Kết quả dự báo khảo sát ban đầu
+462: Kết quả trên UCI
+463: Bảng 6.1 Kết quả dự báo trong khảo sát ban đầu trên UCI
+464: Trong các cấu hình khảo sát ban đầu, mốc tuần trước có RMSE thấp nhất 140,84; ARIMA + fallback có MAE 47,13 và WAPE 68,42% thấp hơn mốc tuần trước. Điều này cho thấy thứ hạng phụ thuộc hàm đánh giá: một phương pháp giảm lỗi tuyệt đối bình quân chưa chắc giảm ảnh hưởng của các tuần sai số lớn đến RMSE.
+465: LSTM + giá và Transformer + giá có một số dự báo cực lớn, khiến RMSE tăng đến thang 10¹⁸ và 10¹⁴. Tài liệu chẩn đoán ghi nhận một SKU có giá test nằm rất xa miền chuẩn hóa train.
+466: Kết quả trên M5
+467: Bảng 6.2 Kết quả dự báo trong khảo sát ban đầu trên M5
+468: ARIMA + fallback dẫn bảng khảo sát ban đầu theo RMSE 8,15 và MAE 3,56, trên cùng 1.220.898 khóa M5. Transformer theo Song có RMSE 13,09 ± 1,80, tốt nhất trong các mô hình có giá của nhóm khảo sát ban đầu. Kết quả ủng hộ duy trì một mốc thống kê mạnh khi khảo sát mô hình phức tạp, nhưng không suy ra ARIMA không có giá có thể thay trực tiếp mô hình cầu dùng để thử giá.
+469: 
+470: Hình 6.1 RMSE trên tập kiểm thử trong khảo sát ban đầu với trục log cho UCI
+471: Sai số theo nhóm giá và chuỗi minh họa
+472: 
+473: Hình 6.2 Sai số theo ba nhóm giá với ngưỡng phân vị học từ train
+474: Ngưỡng thấp, trung bình, cao được xác định từ giá train và giữ nguyên khi phân nhóm test. Trên M5, sai số tuyệt đối theo đơn vị sản phẩm/tuần của hai mô hình được hiển thị lớn hơn ở nhóm giá thấp. Kết quả có thể chịu ảnh hưởng quy mô và biến động lượng bán của các SKU trong nhóm; không diễn giải giá thấp là nguyên nhân duy nhất gây sai số cao. Số khóa mỗi nhóm cần đọc cùng RMSE.
+475: 
+476: Hình 6.3 Dự báo tại giá lịch sử của FOODS_3_090@CA_1, seed 42
+477: Hình minh họa cho thấy mốc tuần trước thường có độ trễ khi lượng bán thay đổi mạnh. ARIMA theo được mức bán gần đây hơn một số mô hình nhưng vẫn có thể lệch ở các điểm chuyển trạng thái; Transformer theo Song làm trơn hơn và bỏ lỡ một số đỉnh. XGBoost + giá của cấu hình khảo sát ban đầu dự báo thấp trên chuỗi này.
+478: Thực nghiệm bổ sung với mô hình đơn giản
+479: Bốn quy tắc được xác định trước phân tích gồm lượng bán tuần trước, trung bình bốn tuần, trung bình tám tuần và trung vị các tuần bán dương trong tám tuần. Các dự báo đều cần đủ 12 tuần lịch sử và giá lịch sử hợp lệ để giữ cùng phạm vi kiểm thử. Tập xác thực có 14.574 quan sát UCI và 1.218.976 quan sát M5. Kết quả của mốc tuần trước được tính lại và khớp với bảng khảo sát ban đầu ở cả hai bộ dữ liệu.
+480: Bảng 6.3 Baseline đơn giản chạy bổ sung trên UCI
+481: Bảng 6.4 Baseline đơn giản chạy bổ sung trên M5
+482: UCI chọn trung bình bốn tuần theo RMSE validation 105,95; trên test đạt RMSE 115,82 và MAE 41,62. RMSE giảm khoảng 17,76% so với mốc tuần trước trên cùng khóa. Trung vị dương tám tuần có MAE test thấp hơn nhưng Bias âm lớn hơn.
+483: Trên M5, tuần trước có RMSE validation thấp nhất trong bốn quy tắc, nên là phương án được chọn theo tiêu chí đã chốt. Trung bình bốn tuần có RMSE test 8,79 thấp hơn 8,96 của tuần trước.
+484: 
+485: Hình 6.4 RMSE test của baseline bổ sung; màu xanh đậm đánh dấu lựa chọn bằng validation
+486: Kết quả định giá mô phỏng
+487: Đánh giá khảo sát ban đầu gồm 11 chính sách, năm seed, hai simulator và 200 quyết định mỗi chính sách–seed–simulator, tổng 22.000 quyết định. Các chính sách học dùng ngân sách 512 tương tác mỗi seed trong lượt khảo sát này. Chính sách được học trên Gaussian rồi dùng để kiểm tra độ nhạy trên lag-adjusted.
+488: Bảng 6.5 Doanh thu mô phỏng trên Gaussian so với mốc cận trên train
+489: Bảng 6.6 Doanh thu mô phỏng trên Lag-adjusted 0,75 so với mốc cận trên train
+490: DDPG có doanh thu trung bình cao nhất trong cả hai simulator, lần lượt khoảng 139.541,53 và 118.763,54 USD mô phỏng. Uplift ghép seed so với giá cận trên train chỉ khoảng 1,89% và 0,41%. Vì các giá trị gắn với lượng bán do simulator tạo ra, không quy đổi thành mức tăng doanh thu thực tế của cửa hàng.
+491: 
+492: Hình 6.5 Doanh thu mô phỏng tích lũy gộp 10 chuỗi M5; vùng tô là min–max của DDPG qua seed
+493: 
+494: Hình 6.6 Chênh lệch doanh thu ghép seed so với giữ giá cận trên train
+495: Kết quả ghép seed cho thấy phần hơn trung bình không ổn định ở mọi lượt. Chẳng hạn DDPG trên lag-adjusted seed 123 thấp hơn mốc cận trên khoảng 1,78%. Các điểm gần nhau giữa bốn biến thể PPO cũng cho thấy cần phân tích mức chênh lệch và biến động, thay vì chỉ xếp thứ tự theo một giá trị trung bình.
+496: Phân tích ablation và hành vi chọn giá
+497: Bảng 6.7 Ablation gradient giá và cập nhật mô hình cầu
+498: PPO có cập nhật và gradient dẫn trung bình trong bốn biến thể, nhưng mức hơn PPO đóng băng + gradient chỉ khoảng 0,14% trên Gaussian và 0,12% trên lag-adjusted. Trong Gaussian, chỉ hai trong năm seed có chênh lệch dương theo tài liệu tổng hợp. Các kết quả này xác nhận cơ chế phản hồi được thực thi trong thí nghiệm nhưng chưa chứng minh lợi ích ổn định hoặc có ý nghĩa thống kê của từng thành phần.
+499: 
+500: Hình 6.7 Giá mô phỏng FOODS_3_090@CA_1, seed 123, trong miền train
+501: Ở ví dụ này DDPG giữ giá gần 1 USD, tức phía cận dưới của chuỗi, còn lưới thay đổi giá theo tuần và PPO biến đổi nhẹ hơn. Tổng hợp theo từng tổ hợp SKU–seed–simulator cho thấy giá DDPG gần như cố định qua 20 tuần, biên độ nhỏ hơn 0,01 USD. Lợi thế doanh thu của DDPG trong bảng vì vậy có thể chủ yếu phản ánh việc chọn mức giá theo SKU.
+502: Đối chiếu nghiên cứu và thảo luận
+503: Bảng 6.8 Đối chiếu phương pháp và giới hạn so sánh với nghiên cứu nền tảng
+504: Kết quả cho thấy các phương pháp thống kê và làm trơn vẫn cạnh tranh trong dự báo lượng bán. Dự báo tốt tại giá đã quan sát chưa tự xác nhận lượng bán ở các giá khác, vì vậy chính sách định giá cần được đánh giá riêng. Trong khảo sát ban đầu, giá cố định là đối chứng mạnh và lợi ích bổ sung của phản hồi PPO còn nhỏ. Việc đưa phương pháp vào nền tảng cần đi kèm điều kiện lịch sử, miền giá hợp lệ và cách sử dụng phản hồi.
+505: ARIMAX được lựa chọn cho nền tảng vì cho phép đưa giá ứng viên vào dự báo và giải thích kết quả bằng lượng bán, doanh thu tại từng giá. Phần tiếp theo kiểm tra phương án lưới ARIMAX với bản theo Song tái dựng trên phạm vi mở rộng. Các mô hình của lượt này chỉ học từ tập huấn luyện, trong khi mô hình dự báo khảo sát ban đầu được ước lượng lại trên cả huấn luyện và xác thực; vì vậy hai lượt không được ghép thành một bảng xếp hạng chung.
+506: Đối sánh phương án định giá trên phạm vi mở rộng
+507: Lượt đối sánh mới [127] kiểm tra trực tiếp phương án lưới ARIMAX của đề tài với PPO–Transformer có phản hồi tái dựng theo Song [1]. So sánh chính này được khai báo trong giao thức trước khi chạy; giá cố định và PPO + ARIMAX là các đối chứng bổ sung. Mục tiêu là đo hiệu quả trong cùng thiết lập dữ liệu và mô phỏng, không quy đổi trực tiếp sang RMSE hoặc doanh thu chuẩn hóa trong bài gốc.
+508: Thiết lập đối sánh và kiểm soát tính công bằng
+509: Bảng 6.9 Thiết kế lượt đối sánh mở rộng trên cùng dữ liệu và ngân sách
+510: Định giá chỉ đánh giá 18.055 chuỗi đủ điều kiện ước lượng quan hệ giá–lượng bán, khác với 29.069 chuỗi trong đánh giá dự báo. Hai kiến trúc PPO được huấn luyện cho phạm vi đối sánh mới. Sau mỗi quyết định giá, môi trường mô phỏng tạo lượng bán để cập nhật lịch sử riêng của chính sách; nhãn kiểm thử thật không được gán làm lượng bán của một giá chưa từng quan sát.
+511: Kết quả dự báo trên cùng tập kiểm thử
+512: Bảng 6.10 Sai số dự báo trong lượt đối sánh mở rộng
+513: RMSE và MAE có đơn vị sản phẩm mỗi tuần; WAPE là phần trăm. Transformer báo trung bình RMSE ± độ lệch chuẩn mẫu qua năm seed, còn MAE/WAPE là trung bình qua seed. ARIMAX + fallback dùng lượng bán tuần trước cho chuỗi không fit được; 18.246/29.069 chuỗi có ARIMAX fit đạt trong lượt này.
+514: 
+515: Hình 6.8 So sánh RMSE trên tập kiểm thử UCI và M5 của lượt mở rộng
+516: Kết quả doanh thu và đối chiếu với giá cố định
+517: Bảng 6.11 Doanh thu mô phỏng trung bình và độ lệch chuẩn qua năm seed
+518: Đơn vị bảng là triệu USD mô phỏng, cộng trên 18.055 chuỗi trong 20 tuần. Mỗi ô là trung bình ± độ lệch chuẩn mẫu của năm seed. Các con số không phải doanh thu kinh doanh đã ghi nhận, lợi nhuận sau chi phí hoặc điểm chuẩn hóa 883 trong bài Song. M5 và Lazada cũng không được cộng tiền tệ để tạo chỉ số chung.
+519: Bảng 6.12 Mức tăng doanh thu của lưới ARIMAX so với các đối chứng
+520: So với Song, lưới ARIMAX tăng trung bình 14,86% trên Gaussian và 13,03% trên lag; các khoảng bootstrap tương ứng là 14,26–15,46% và 11,34–14,71%. Cả hai so sánh đều thắng 5/5 seed. So với giữ giá cận trên train, mức tăng là 13,08% và 10,62%, cũng thắng 5/5 seed. Đối chứng giá cố định giúp kiểm tra lợi ích của quyết định giá thay vì chỉ đối chiếu với một policy học còn hạn chế.
+521: PPO + ARIMAX chỉ hơn Song trung bình khoảng 0,22% trên Gaussian và 0,06% trên lag; cả hai khoảng bootstrap đều chứa 0. Do đó, bằng chứng thuận lợi thuộc về phương án lưới ARIMAX trong thiết lập này, không được mở rộng thành mọi biến thể của đề tài đều tốt hơn Song. Với chỉ năm seed, khoảng bootstrap và số lần thắng là bằng chứng thực nghiệm có điều kiện; không tự suy ra một kiểm định tổng quát cho mọi thị trường.
+522: 
+523: Hình 6.9 Khoảng bootstrap 95 phần trăm của doanh thu so với Song trên năm seed
+524: Kết quả theo cửa hàng và phạm vi kết luận
+525: 
+526: Hình 6.10 Mức tăng doanh thu trung bình của lưới ARIMAX theo mười cửa hàng
+527: Mức tăng trung bình ghép cặp của lưới ARIMAX so với Song dương ở cả mười cửa hàng trong hai cấu hình mô phỏng. Hình thể hiện trung bình năm seed theo từng cửa hàng, không phải kết luận mọi SKU hoặc mọi seed của từng cửa hàng đều thắng. Phân tích này bổ sung cho số tổng và cho thấy kết quả không chỉ xuất hiện ở một cửa hàng đơn lẻ.
+528: Kiểm tra simulator tại giá validation trong miền train cho RMSE Gaussian 13,846, lag 8,810 và mốc tuần trước 9,284. Gaussian chưa vượt mốc dự báo này; bản lag tốt hơn mốc nhưng vẫn dùng chung kernel với Gaussian. Hai kết quả doanh thu vì vậy là phân tích độ nhạy theo giả định mô phỏng, chưa phải hai xác nhận nhân quả độc lập. PPO mới thấy khoảng 402–407 chuỗi train mỗi lượt trên tập chuỗi 18.055 chuỗi, nên ngân sách 8.192 bước chưa chứng minh policy đã hội tụ.
+529: Khảo sát dự báo trên dữ liệu Lazada
+530: Kiểm tra đầu ra OLS theo kỳ ba ngày
+531: Đánh giá Lazada sử dụng 172 dự báo của 58 SKU, tương ứng 40,85% số SKU trong panel. Thông tin nguồn ghi mô hình OLS riêng theo SKU với giá và xu hướng thời gian. Các dự báo được giữ nguyên từ tệp cung cấp; khóa, nhãn và ba chỉ số gốc đã được đối chiếu lại với panel. Đây là kiểm tra đầu ra của mô hình OLS được cung cấp, không phải đánh giá chuyển mô hình ARIMAX/PPO đã học trên M5 sang Lazada.
+532: Bảng 6.13 Chỉ số trên cùng tập dự báo Lazada theo kỳ ba ngày
+533: MAE/RMSE của bảng đo lượng bán mỗi kỳ ba ngày; MAE log là sai lệch tuyệt đối trung bình trên log(1 + lượng bán). OLS có RMSE 333,726 và MAE 31,081, cao hơn hai baseline. MAE trên thang log nhỏ hơn không loại bỏ ảnh hưởng kinh doanh của một dự báo sai rất lớn trên thang sản phẩm.
+534: Nguồn Lazada cho thấy giá trị của việc kiểm tra dữ liệu và baseline trước khi lựa chọn mô hình, đồng thời ghi nhận tính thưa và khung thời gian ngắn của dữ liệu thu thập. Bộ kết quả chưa hỗ trợ kết luận OLS tốt hơn baseline hoặc nền tảng đã tạo doanh thu thực trên Lazada.
+535: Đối sánh các phương pháp dự báo theo ngày
+536: Bảy phương pháp được huấn luyện hoặc áp dụng lại trên nguồn Lazada theo ngày, gồm ngày trước, trung bình bảy ngày, OLS, ARIMAX, XGBoost, LSTM và Transformer. Đây là dự báo một ngày với giá ngày mục tiêu đã biết; không chuyển nguyên trọng số từ UCI/M5, không đánh giá doanh thu tối ưu giá và không so trực tiếp điểm số với Bảng 6.13 theo kỳ ba ngày. Đặc trưng và bộ chuẩn hóa chỉ được ước lượng từ train; validation chọn cấu hình, test giữ nguyên nhãn gốc, không loại hoặc hạ trần đột biến.
+537: Bảng 6.14 Đặc trưng và cấu hình của các phương pháp trên Lazada theo ngày
+538: Hai kênh lịch sử là log(1 + lượng bán) và log(giá), được chuẩn hóa riêng SKU. Sáu đặc trưng bổ sung gồm giá ngày mục tiêu đã chuẩn hóa, sin/cos của thứ trong tuần, sin/cos của tháng và xu hướng thời gian chia cho độ dài train. Không tạo cờ SNAP hoặc khuyến mãi giả cho Lazada. Cấu hình mạng 2 lớp/32 chiều/4 head ở đây khác Transformer 4 lớp/128 chiều/8 head theo Song trên UCI/M5; kết quả của hai kiến trúc không được gọi chung là một mô hình không đổi.
+539: XGBoost, LSTM và Transformer được chạy với năm seed 42, 123, 456, 789, 1024 sau khi chọn cấu hình tại seed 42. Các phương pháp xác định có một kết quả. Trên seed lựa chọn, RMSE validation của LSTM là 21,984 với learning rate 0,0003 so với 22,313 ở 0,001; Transformer là 22,688 ở 0,001 so với 22,715 ở 0,0003. Những lựa chọn kiến trúc và ngân sách giữ cố định chưa được khảo sát độ nhạy toàn diện.
+540: Bảng 6.15 Sai số dự báo trên 489 quan sát Lazada theo ngày dùng chung
+541: MAE/RMSE có đơn vị sản phẩm/ngày. Với ba mô hình ngẫu nhiên, MAE/RMSE trình bày trung bình ± độ lệch chuẩn mẫu của năm seed; WAPE và R² là trung bình chỉ số của từng seed. Đây không phải độ lệch chuẩn theo 489 dòng hoặc khoảng tin cậy tổng quát. Các hàng có dự phòng bao gồm cả dự báo từ mô hình chính và trung bình bảy ngày.
+542: 
+543: Hình 6.11 So sánh MAE và RMSE của các phương pháp trên Lazada theo ngày
+544: Thanh sai số trong Hình 6.11 là độ lệch chuẩn mẫu của năm seed, không phải khoảng tin cậy; phương pháp xác định chỉ có một kết quả. Trong bảy phương pháp đã định trước, Transformer có MAE trung bình 0,337 và RMSE 0,671, thấp nhất trên mẫu chung; ngày trước đạt RMSE 0,959. LSTM có độ lệch chuẩn RMSE lớn (0,969), cho thấy kết quả nhạy với khởi tạo. Thứ hạng này mô tả cấu hình đã chạy trên một tập nhỏ, chưa chứng minh ưu thế cố hữu của Transformer hoặc khả năng tổng quát sang giai đoạn khác.
+545: Dấu † trong hình là tham chiếu luôn dự báo lượng bán bằng 0, được bổ sung sau khi xem kết quả lượt trước và không dùng để chọn siêu tham số. Trên cùng 489 nhãn, tham chiếu này có MAE 0,286, RMSE 0,814 và WAPE 100%. Transformer tốt hơn tham chiếu về RMSE nhưng có MAE và WAPE lớn hơn. Vì vậy không thể kết luận Transformer thắng mọi chỉ số; tỷ lệ 81,80% nhãn bằng 0 khiến dự báo 0 có lợi thế trên sai số tuyệt đối.
+546: Bảng 6.16 Chỉ số bổ sung và độ phủ mô hình chính trên Lazada theo ngày
+547: MAE log dùng log(1 + lượng bán); MAPE+ chỉ tính trên 89 nhãn dương, không áp dụng chia cho lượng bán bằng 0. Bias là dự báo trừ quan sát, giá trị dương thể hiện dự báo dư bình quân. MAE theo SKU lấy trung bình đều giữa sản phẩm; các mô hình ngẫu nhiên được lấy trung bình qua seed. Độ phủ mô hình chính tính theo quan sát test; 100% ở baseline không có nghĩa baseline đã được huấn luyện. XGBoost có MAE log thấp nhất trong bảy phương pháp, cho thấy lựa chọn mô hình còn phụ thuộc mục tiêu sai số. WAPE có thể vượt 100% khi tổng lỗi tuyệt đối lớn hơn tổng lượng bán thực của mẫu thưa.
+548: Trong 140 SKU đủ điều kiện từ train, OLS ước lượng được 67 mô hình và ARIMAX ước lượng được 54. ARIMAX không nhận 47 chuỗi giá hằng và 39 chuỗi lượng bán hằng. Trên test, OLS dùng mô hình chính ở 241/489 quan sát (49,28%), ARIMAX ở 194/489 (39,67%); các quan sát còn lại dùng trung bình bảy ngày. Vì vậy các hàng “+ dự phòng” ở bảng chính không được diễn giải là hiệu năng mô hình thuần trên toàn bộ sản phẩm.
+549: Bảng 6.17 Đối chiếu trên mẫu chung có mô hình OLS và ARIMAX thuần
+550: Bảng 6.17 dùng đúng cùng 194 quan sát của 52 SKU mà cả OLS và ARIMAX đều có mô hình chính; hai phương pháp này không dùng dự phòng trên mẫu phụ. Các mô hình còn lại cũng được chấm trên đúng các khóa đó. Bảng nhằm tách hiệu năng mô hình thuần khỏi cơ chế dự phòng, không thay thế bảng chính 489 quan sát và không cho phép so trực tiếp điểm giữa hai mẫu khác nhau.
+551: Cột trái thể hiện MSE train/validation trên log lượng bán đã chuẩn hóa tại seed 42; cột phải thể hiện RMSE validation ở đơn vị gốc qua năm seed. Điểm đánh dấu là epoch có RMSE validation thấp nhất tại seed 42. LSTM có thể giảm loss trên thang biến đổi trong khi RMSE gốc tăng; vì vậy mốc lưu trọng số được chọn bằng RMSE gốc, không bằng loss train hoặc độ chính xác phân loại. Với seed 42, epoch tốt nhất là 1 cho LSTM và 19 cho Transformer; ngưỡng xét dừng từ epoch 10 không buộc epoch tốt nhất phải từ 10 trở đi.
+552: Một giới hạn của bản mạng đang dùng là hàm Softplus được đặt ở đầu ra trên thang log đã chuẩn hóa. Do đầu ra không âm, mô hình không biểu diễn được giá trị z-log âm, tức thấp hơn mức trung bình log của từng SKU trong train. Đây là ràng buộc cần khảo sát lại bằng đối chứng đầu ra tuyến tính; chưa có thực nghiệm loại bỏ ràng buộc để quy nguyên nhân chênh lệch kết quả cho riêng yếu tố này.
+553: 
+554: Hình 6.12 Đường học của LSTM và Transformer trên dữ liệu Lazada theo ngày
+555: Nguồn ngày đã được xem trong các lượt khảo sát trước; test chỉ gồm năm ngày hợp lệ và 89 nhãn dương, trong khi các đột biến lớn nằm ở train/validation. Năm seed phản ánh biến động khởi tạo có điều kiện theo cùng mẫu, không thay thế đánh giá nhiều giai đoạn độc lập. Kết quả phù hợp để khảo sát dự báo trên dữ liệu thu thập, chưa xác nhận tác động của thay giá, doanh thu thực hoặc hiệu quả triển khai chính sách giá trên Lazada.
+556: Giới hạn của bằng chứng thực nghiệm
+557: Dữ liệu không có lượng bán phản thực tế tại tất cả giá ứng viên. Simulator được fit từ quan sát và có thể mang thiên lệch do khuyến mãi, mùa vụ hoặc quyết định giá trước đây. Các chuỗi ít thay đổi giá khó cung cấp thông tin đáng tin cậy về độ nhạy. Việc dùng hai simulator là kiểm tra độ nhạy theo giả định, không thay thế một thử nghiệm giá được kiểm soát ngoài đời.
+558: Tập kiểm thử đã được xem trong các lượt khảo sát trước, nên đối sánh mở rộng là lượt thực nghiệm thăm dò, chưa phải xác nhận trên tập test mới độc lập. Thứ hạng phụ thuộc vào phạm vi fit, ngân sách huấn luyện và cấu hình đánh giá. Với lượt mở rộng, bootstrap được thực hiện trên năm cặp seed hoàn chỉnh; khoảng bất định có điều kiện theo cohort và simulator, không bao gồm bất định do chọn nguồn dữ liệu hoặc do mô hình hóa thị trường. UCI, M5 và Lazada khác tiền tệ, độ hạt thời gian và thang lượng bán; không cộng doanh thu hay lấy trung bình RMSE giữa các nguồn.
+559: KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN
+560: Kết quả đạt được
+561: Đề tài xây dựng quy trình xử lý dữ liệu và nền tảng đề xuất giá theo tuần. Các tập huấn luyện, xác thực và kiểm thử được chia theo thời gian; các mô hình được so sánh trên cùng quan sát. Nền tảng kiểm tra lịch sử, miền giá và phản hồi trước khi đưa ra dự báo hoặc đề xuất giá.
+562: Trong khảo sát ban đầu, ARIMA kết hợp dự phòng đạt RMSE M5 8,15. Với lượt đối sánh mở rộng chỉ ước lượng tham số từ tập huấn luyện, ARIMAX kết hợp dự phòng đạt RMSE 9,407, kém Transformer theo Song 8,970; trung bình bốn tuần đạt 8,791. Kết quả định giá thuận lợi cho lưới ARIMAX: doanh thu mô phỏng cao hơn bản theo Song trung bình 14,86% trên Gaussian và 13,03% trên môi trường có thành phần trễ, thắng 5/5 lần chạy. Vì vậy, kết luận tập trung vào hiệu quả chọn giá trong thiết lập đã kiểm tra, không coi ARIMAX là phương pháp dự báo tốt nhất trên mọi nguồn.
+563: Về chức năng, nền tảng tổ chức được các bước chuẩn bị dữ liệu, huấn luyện, dự báo, so sánh giá và lưu phản hồi. Các tình huống kiểm tra quy tắc xử lý đều đạt trong phạm vi đã xét. Kết quả này được phân biệt với độ ổn định vận hành toàn hệ thống và hiệu quả kinh doanh thực tế.
+564: Đối sánh Lazada theo ngày cho thấy các cấu hình học máy có thể được huấn luyện lại trên nguồn thu thập với cùng tập kiểm thử. Transformer đạt RMSE thấp nhất trong bảy phương pháp đã định trước, nhưng không vượt tham chiếu dự báo 0 về MAE; XGBoost có MAE log tốt hơn. Kết luận lựa chọn phương pháp cần gắn với chỉ số, độ thưa, mức dự phòng và độ dài giai đoạn đánh giá, không chỉ một thứ hạng tổng hợp.
+565: Những hạn chế còn tồn tại
+566: Hệ thống chưa đánh giá lợi nhuận do thiếu giá vốn và chi phí; chưa kiểm soát tồn kho hoặc cạnh tranh giá giữa nhiều sàn; chưa xác nhận tác động nhân quả của giá đến lượng bán. Doanh thu mô phỏng và doanh thu dự kiến không được xem là doanh thu thực đã tạo ra từ giá đề xuất. Những SKU thiếu biến thiên giá hoặc mô hình đủ điều kiện cần được giới hạn quyền thử giá.
+567: Báo cáo đã bổ sung đối sánh năm seed trên UCI/M5 và đối sánh bảy phương pháp Lazada theo ngày, tách riêng kiểm tra OLS kỳ ba ngày. Ngân sách PPO 8.192 bước mới tương tác khoảng 402–407 chuỗi train mỗi lượt, chưa chứng minh hội tụ trên tập 18.055 chuỗi. Với Lazada theo ngày, dữ liệu, cấu hình và mô hình đã được lưu để kiểm tra lại, nhưng test chỉ có năm ngày hợp lệ, nhiều nhãn bằng 0 và nguồn đã được khảo sát trước. Tệp mô hình gốc của OLS kỳ ba ngày chưa được cung cấp; không đồng nhất hạn chế của bộ đó với lượt huấn luyện ngày mới.
+568: Hướng phát triển
+569: Hướng phát triển tiếp theo là tăng ngân sách PPO và số lần lặp, theo dõi độ hội tụ, mở rộng độ phủ chuỗi train và đánh giá trên khoảng thời gian mới chưa từng khảo sát. Nền tảng cần được kiểm tra toàn bộ quá trình xử lý và đo thời gian đáp ứng. Với Lazada, cần kéo dài thời gian thu thập, giảm khoảng trống, đánh giá nhiều cửa sổ tương lai, kiểm tra đầu ra mạng và tính ổn định của mô hình. Nếu đưa vào phương án định giá tuần hiện tại, cần xây dựng và đánh giá lại dữ liệu tuần thay vì chuyển trực tiếp điểm số ngày sang tuần.
+570: Về mô hình cầu, cần nghiên cứu ràng buộc đáp ứng giá, bất định và khả năng tổng quát sang SKU có ít giá quan sát, đồng thời kiểm tra lợi ích bằng validation trước khi mở rộng phạm vi triển khai. Khi có điều kiện thực tế, thử nghiệm giá được kiểm soát và ghi nhận tồn kho, chi phí, khuyến mãi sẽ cung cấp bằng chứng đáng tin cậy hơn cho mục tiêu kinh doanh.
+571: TÀI LIỆU THAM KHẢO
+572: [1] C. Song, “Research on the application of deep learning in E-commerce dynamic pricing and demand forecasting,” Discov. Comput., vol. 29, no. 1, p. 776, Oct. 2026, doi: 10.1007/s10791-026-10745-2.
+573: [2] A. Kastius and R. Schlosser, “Dynamic pricing under competition using reinforcement learning,” J. Revenue Pricing Manag., vol. 21, no. 1, pp. 50–63, Feb. 2022, doi: 10.1057/s41272-021-00285-3.
+574: [3] “Reinforcement learning in dynamic pricing: a survey,” J. Revenue Pricing Manag., Aug. 2026, doi: 10.1057/s41272-026-00619-z.
+575: [4] C. Yin and J. Han, “Dynamic Pricing Model of E-Commerce Platforms Based on Deep Reinforcement Learning,” Comput. Model. Eng. Sci., vol. 127, no. 1, pp. 291–307, 2021, doi: 10.32604/cmes.2021.014347.
+576: [5] A. Holovko and T. Firman, “Batch Reinforcement Learning for Dynamic Pricing in E-Commerce”.
+577: [6] M. Apte, K. Kale, P. Datar, and P. Deshmukh, “Dynamic Retail Pricing via Q-Learning -- A Reinforcement Learning Framework for Enhanced Revenue Management,” 2024, arXiv. doi: 10.48550/ARXIV.2411.18261.
+578: [7] J. Liu, Y. Zhang, X. Wang, Y. Deng, and X. Wu, “Dynamic Pricing on E-commerce Platform with Deep Reinforcement Learning: A Field Experiment,” 2019, arXiv. doi: 10.48550/ARXIV.1912.02572.
+579: [8] P. Mullapudi, “A Reinforcement Learning Approach to Dynamic Pricing,” Int. J. Sci. Technol., vol. 16, no. 4, p. 9558, Nov. 2025, doi: 10.71097/IJSAT.v16.i4.9558.
+580: [9] Balogun Segun Segbenu, Mariam Olateju, Adebayo Sulaimon Olawale, and Victoria Kujore, “Applications of Reinforcement Learning in Dynamic Pricing Models for E-Commerce Businesses,” World J. Adv. Res. Rev., vol. 26, no. 3, pp. 1562–1573, Jun. 2025, doi: 10.30574/wjarr.2025.26.3.2319.
+581: [10] W. Ma, “Deep Reinforcement Learning-Driven Dynamic Pricing Strategy Optimization for E-Commerce Platforms,” in Proceedings of the 2025 2nd International Conference on Digital Economy and Computer Science, Wuhan , China: ACM, Oct. 2025, pp. 1332–1338. doi: 10.1145/3785706.3785917.
+582: [11] E. Liu and Y. Yang, “Quantitative Analysis of Price Elasticity in E-commerce Using Machine Learning: A Case Study of JD.com Transaction-Level Data,” in Proceedings of the 2024 5th International Conference on Big Data Economy and Information Management, Zhengzhou China: ACM, Dec. 2024, pp. 314–319. doi: 10.1145/3724154.3724206.
+583: [12] C. Liu and M. A. Sustik, “Elasticity Based Demand Forecasting and Price Optimization for Online Retail,” 2021, arXiv. doi: 10.48550/ARXIV.2106.08274.
+584: [13] O. Besbes and A. Zeevi, “Dynamic Pricing Without Knowing the Demand Function: Risk Bounds and Near-Optimal Algorithms,” Oper. Res., vol. 57, no. 6, pp. 1407–1420, Dec. 2009, doi: 10.1287/opre.1080.0640.
+585: [14] A. V. Den Boer, “Dynamic pricing and learning: Historical origins, current research, and new directions,” Surv. Oper. Res. Manag. Sci., vol. 20, no. 1, pp. 1–18, Jun. 2015, doi: 10.1016/j.sorms.2015.03.001.
+586: [15] M. Tang, J. Tian, J. Kong, Z. Ren, and J. Tian, “Dynamic pricing strategies towards strategic consumers under demand learning,” PLOS One, vol. 21, no. 1, p. e0340105, Jan. 2026, doi: 10.1371/journal.pone.0340105.
+587: [16] P. Harsha, S. Subramanian, and J. Uichanco, “Dynamic Pricing of Omnichannel Inventories: Honorable Mention—2017 M&SOM Practice-Based Research Competition,” Manuf. Serv. Oper. Manag., vol. 21, no. 1, pp. 47–65, Jan. 2019, doi: 10.1287/msom.2018.0737.
+588: [17] Y. Kusuda, “Price and Fulfillment Strategies in Omnichannel Retailing,” 2021, arXiv. doi: 10.48550/ARXIV.2103.07214.
+589: [18] S. Roosta, S. J. Sadjadi, and A. Makui, “Dynamic pricing modeling and inventory management in omnichannel retail using Quantum Decision Theory and reinforcement learning,” PLOS One, vol. 20, no. 10, p. e0333068, Oct. 2025, doi: 10.1371/journal.pone.0333068.
+590: [19] Y. Mou, H. Zhou, X. Yang, and Z. Guan, “Omnichannel pricing and inventory strategies considering live streaming selling: A data-driven distributionally robust optimization approach,” PLOS One, vol. 21, no. 1, p. e0338918, Jan. 2026, doi: 10.1371/journal.pone.0338918.
+591: [20] M. Nowak and M. Pawłowska-Nowak, “Dynamic Pricing Method in the E-Commerce Industry Using Machine Learning,” Appl. Sci., vol. 14, no. 24, p. 11668, Dec. 2024, doi: 10.3390/app142411668.
+592: [21] S. R. Divakarla, P. Subedi, K. S, and G. C. V., “Dynamic E-Commerce Pricing: Optimizing Routes and Forecasting Demand with Machine Learning,” in Proceedings of the 3rd International Conference on Futuristic Technology, Hotel Crowne Plaza pune, India: SCITEPRESS - Science and Technology Publications, 2025, pp. 444–454. doi: 10.5220/0013621300004664.
+593: [22] F. Lange, L. Dreessen, and R. Schlosser, “Reinforcement learning versus data-driven dynamic programming: a comparison for finite horizon dynamic pricing markets,” J. Revenue Pricing Manag., vol. 24, no. 6, pp. 584–600, Dec. 2025, doi: 10.1057/s41272-025-00519-8.
+594: [23] Y. Liang, Y. Hu, D. Luo, Q. Zhu, Q. Chen, and C. Wang, “Distributed Dynamic Pricing Strategy Based on Deep Reinforcement Learning Approach in a Presale Mechanism,” Sustainability, vol. 15, no. 13, p. 10480, Jul. 2023, doi: 10.3390/su151310480.
+595: [24] F. Zhengyang, Z. Jun, and Z. Wei, “Integrating big data and AI for dynamic pricing strategies in e-commerce marketing and product management,” Aust. J. Electr. Electron. Eng., pp. 1–14, Oct. 2025, doi: 10.1080/1448837X.2025.2573528.
+596: [25] Amaresha Prasad Sahoo, “Revolutionizing eCommerce: AI-powered dynamic pricing strategies,” World J. Adv. Res. Rev., vol. 26, no. 2, pp. 4194–4201, May 2025, doi: 10.30574/wjarr.2025.26.2.2070.
+597: [26] O. Ozdemir and T. O. Fatunmbi, “Explainable AI (XAI) in Healthcare: Bridging the Gap between Accuracy and Interpretability,” J. Sci. Technol. Eng. Res., vol. 2, no. 1, p. 32, Mar. 2024, doi: 10.64206/0z78ev10.
+598: [27] P. Famil Alamdar and A. Seifi, “Dynamic pricing of differentiated products under competition with reference price effects using a neural network-based approach,” J. Revenue Pricing Manag., vol. 23, no. 6, pp. 575–587, Dec. 2024, doi: 10.1057/s41272-023-00444-8.
+599: [28] Q. Zhou, S. Fu, Y. Yang, and C. Dong, “Joint pricing and inventory control with reference price effects and price thresholds: A deep reinforcement learning approach,” Expert Syst. Appl., vol. 233, p. 120993, Dec. 2023, doi: 10.1016/j.eswa.2023.120993.
+600: [29] A. Kavoosi, R. Tavakkoli-Moghaddam, H. Sajedi, N. Tajik, and K. Tafakkori, “Dynamic pricing and inventory control of perishable products by a deep reinforcement learning algorithm,” Expert Syst. Appl., vol. 291, p. 128570, Oct. 2025, doi: 10.1016/j.eswa.2025.128570.
+601: [30] M. Kolyaei, L. Zhang, and M. Blom, “Inventory replenishment and fulfilment decisions for an omnichannel retailer: a reinforcement learning-based method,” Int. J. Prod. Res., vol. 63, no. 24, pp. 9571–9592, Dec. 2025, doi: 10.1080/00207543.2025.2520596.
+602: [31] P. Harsha, S. Subramanian, and M. Ettl, “A Practical Price Optimization Approach for Omnichannel Retailing,” Inf. J. Optim., vol. 1, no. 3, pp. 241–264, Jul. 2019, doi: 10.1287/ijoo.2019.0018.
+603: [32] R. Rana and F. S. Oliveira, “Real-time dynamic pricing in a non-stationary environment using model-free reinforcement learning,” Omega, vol. 47, pp. 116–126, Sep. 2014, doi: 10.1016/j.omega.2013.10.004.
+604: [33] R. Chenavaz, W. Klibi, and R. Schlosser, “Dynamic pricing with reference price effects in integrated online and offline retailing,” Int. J. Prod. Res., vol. 60, no. 19, pp. 5854–5875, Oct. 2022, doi: 10.1080/00207543.2021.1973136.
+605: [34] T. Hazenberg, Y. Ma, S. S. M. Ziabari, and M. van Rijswijk, “Multi-Agent Reinforcement Learning for Dynamic Pricing in Supply Chains: Benchmarking Strategic Agent Behaviours under Realistically Simulated Market Conditions,” 2025, arXiv. doi: 10.48550/ARXIV.2507.02698.
+606: [35] K. K. N. P. S. K. Amma, “Multi-Agent Reinforcement Learning for Dynamic Pricing: Balancing Profitability,Stability and Fairness,” 2026, arXiv. doi: 10.48550/ARXIV.2603.16888.
+607: [36] Y. Zheng, Z. Li, P. Jiang, and Y. Peng, “Dual-Agent Deep Reinforcement Learning for Dynamic Pricing and Replenishment,” 2024, arXiv. doi: 10.48550/ARXIV.2410.21109.
+608: [37] M. Fisher, S. Gallino, and J. Li, “Competition-Based Dynamic Pricing in Online Retailing: A Methodology Validated with Field Experiments,” Manag. Sci., vol. 64, no. 6, pp. 2496–2514, Jun. 2018, doi: 10.1287/mnsc.2017.2753.
+609: [38] Y. Liu, K. L. Man, G. Li, T. Payne, and Y. Yue, “Enhancing Sparse Data Performance in E-Commerce Dynamic Pricing with Reinforcement Learning and Pre-Trained Learning,” in 2023 International Conference on Platform Technology and Service (PlatCon), Busan, Korea, Republic of: IEEE, Aug. 2023, pp. 39–42. doi: 10.1109/PlatCon60102.2023.10255211.
+610: [39] Y. Liu, K. L. Man, G. Li, T. R. Payne, and Y. Yue, “Evaluating and Selecting Deep Reinforcement Learning Models for OptimalDynamic Pricing: A Systematic Comparison of PPO, DDPG, and SAC,” in 2024 8th International Conference on Control Engineering and Artificial Intelligence, Shanghai China: ACM, Jan. 2024, pp. 215–219. doi: 10.1145/3640824.3640871.
+611: [40] K. J. Ferreira, B. H. A. Lee, and D. Simchi-Levi, “Analytics for an Online Retailer: Demand Forecasting and Price Optimization,” Manuf. Serv. Oper. Manag., vol. 18, no. 1, pp. 69–88, Feb. 2016, doi: 10.1287/msom.2015.0561.
+612: [41] K. Misra, E. M. Schwartz, and J. Abernethy, “Dynamic Online Pricing with Incomplete Information Using Multiarmed Bandit Experiments,” Mark. Sci., vol. 38, no. 2, pp. 226–252, Mar. 2019, doi: 10.1287/mksc.2018.1129.
+613: [42] G.-Y. Ban and N. B. Keskin, “Personalized Dynamic Pricing with Machine Learning: High-Dimensional Features and Heterogeneous Elasticity,” Manag. Sci., vol. 67, no. 9, pp. 5549–5568, Sep. 2021, doi: 10.1287/mnsc.2020.3680.
+614: [43] M. Mussi, G. Genalti, A. Nuara, F. Trovò, M. Restelli, and N. Gatti, “Dynamic Pricing with Volume Discounts in Online Settings,” 2022, arXiv. doi: 10.48550/ARXIV.2211.09612.
+615: [44] L. Chen, A. Mislove, and C. Wilson, “An Empirical Analysis of Algorithmic Pricing on Amazon Marketplace,” in Proceedings of the 25th International Conference on World Wide Web, Montréal Québec Canada: International World Wide Web Conferences Steering Committee, Apr. 2016, pp. 1339–1349. doi: 10.1145/2872427.2883089.
+616: [45] R. Schlosser and M. Boissier, “Dealing with the dimensionality curse in dynamic pricing competition: Using frequent repricing to compensate imperfect market anticipations,” Comput. Oper. Res., vol. 100, pp. 26–42, Dec. 2018, doi: 10.1016/j.cor.2018.07.011.
+617: [46] E. Calvano, G. Calzolari, V. Denicolò, and S. Pastorello, “Artificial Intelligence, Algorithmic Pricing, and Collusion,” Am. Econ. Rev., vol. 110, no. 10, pp. 3267–3297, Oct. 2020, doi: 10.1257/aer.20190623.
+618: [47] N. B. Keskin, Y. Li, and J.-S. Song, “Data-Driven Dynamic Pricing and Ordering with Perishable Inventory in a Changing Environment,” Manag. Sci., vol. 68, no. 3, pp. 1938–1958, Mar. 2022, doi: 10.1287/mnsc.2021.4011.
+619: [48] Y. Li, Y. Xiong, and Y. Zhou, “Dynamic pricing strategies: Uniform or discrimination for multi-channel retailing under platform-based supply chain competition,” J. Bus. Res., vol. 166, p. 114087, Nov. 2023, doi: 10.1016/j.jbusres.2023.114087.
+620: [49] C. Wang, S. Cui, R. Wu, and Z. Wang, “Dynamic pricing of differentiated products with incomplete information based on reinforcement learning,” IET Collab. Intell. Manuf., vol. 4, no. 2, pp. 123–138, Jun. 2022, doi: 10.1049/cim2.12050.
+621: [50] F. Fang, T.-D. Nguyen, and C. S. M. Currie, “Joint pricing and inventory decisions for substitutable and perishable products under demand uncertainty,” Eur. J. Oper. Res., vol. 293, no. 2, pp. 594–602, Sep. 2021, doi: 10.1016/j.ejor.2020.08.002.
+622: [51] J. Liu, Z. Pang, and L. Qi, “Dynamic pricing and inventory management with demand learning: A bayesian approach,” Comput. Oper. Res., vol. 124, p. 105078, Dec. 2020, doi: 10.1016/j.cor.2020.105078.
+623: [52] S. Miao, X. Chen, X. Chao, J. Liu, and Y. Zhang, “Context‐based dynamic pricing with online clustering,” Prod. Oper. Manag., vol. 31, no. 9, pp. 3559–3575, Sep. 2022, doi: 10.1111/poms.13783.
+624: [53] N. Chen and G. Gallego, “A Primal–Dual Learning Algorithm for Personalized Dynamic Pricing with an Inventory Constraint,” Math. Oper. Res., vol. 47, no. 4, pp. 2585–2613, Nov. 2022, doi: 10.1287/moor.2021.1220.
+625: [54] D. Shin, S. Vaccari, and A. Zeevi, “Dynamic Pricing with Online Reviews,” Manag. Sci., vol. 69, no. 2, pp. 824–845, Feb. 2023, doi: 10.1287/mnsc.2022.4387.
+626: [55] M. Zhuang, E. E. Fang, and P. Song, “Effects of switching from channel-specific pricing to uniform pricing in omnichannel retail: Evidence from a quasi-experiment,” J. Acad. Mark. Sci., vol. 54, no. 2, pp. 469–489, Apr. 2026, doi: 10.1007/s11747-025-01127-z.
+627: [56] S. Liu, J. Wang, R. Wang, Y. Zhang, Y. Song, and L. Xing, “Data-driven dynamic pricing and inventory management of an omni-channel retailer in an uncertain demand environment,” Expert Syst. Appl., vol. 244, p. 122948, Jun. 2024, doi: 10.1016/j.eswa.2023.122948.
+628: [57] Q. Liu, “Causally informed multimodal offline reinforcement learning for constrained promotional pricing in omnichannel convenience retail,” Discov. Comput., vol. 29, no. 1, p. 788, Oct. 2026, doi: 10.1007/s10791-026-10645-5.
+629: [58] Y. Liu, T. Cui, G. Li, T. R. Payne, Y. Yue, and K. L. Man, “A Multimodal Deep Reinforcement Learning Framework for Dynamic Pricing Optimisation in E-Commerce,” IEEE Access, vol. 14, pp. 57358–57386, 2026, doi: 10.1109/ACCESS.2026.3680140.
+630: [59] G. Han, Z. Feng, S. Chen, X. Xue, and H. Wu, “Evaluating differential pricing in e-commerce from the perspective of utility,” Electron. Commer. Res. Appl., vol. 64, p. 101373, Mar. 2024, doi: 10.1016/j.elerap.2024.101373.
+631: [60] D. Prakash and M. Spann, “Dynamic pricing and reference price effects,” J. Bus. Res., vol. 152, pp. 300–314, Nov. 2022, doi: 10.1016/j.jbusres.2022.07.037.
+632: [61] W. C. Cheung, D. Simchi-Levi, and H. Wang, “Technical Note—Dynamic Pricing and Demand Learning with Limited Price Experimentation,” Oper. Res., vol. 65, no. 6, pp. 1722–1731, Dec. 2017, doi: 10.1287/opre.2017.1629.
+633: [62] Master of Business Analytics, Trine University, USA and A. Hye, “MARKET ANALYTICS IN THE U.S. LIVESTOCK AND POULTRY INDUSTRY: USING BUSINESS INTELLIGENCE FOR STRATEGIC DECISION-MAKING,” Int. J. Bus. Econ. Insights, vol. 05, no. 03, pp. 170–204, Sep. 2025, doi: 10.63125/xwxydb43.
+634: [63] K. Senczyna and R. Němec, “B2B Price Management using Price Waterfall Model and Business Intelligence solution,” presented at the 2018 Federated Conference on Computer Science and Information Systems, Sep. 2018, pp. 179–185. doi: 10.15439/2018F209.
+635: [64] E. Bagheri, H. Fazlollahtabar, and M. T. Ashoori, “PRODUCT PRICING WITH MARKETING DATA UNDER RISK USING BUSINESS INTELLIGENCE,” Rev. Intel. Compet., vol. 8, no. 3, pp. 1–14, Nov. 2018, doi: 10.24883/IberoamericanIC.v8i3.306.
+636: [65] H. Fazlollahtabar and M. Talebi Ashoori, “Business Analytics using Dynamic Pricing based on Customer Entry-Exit Rates Tradeoff,” Stat. Optim. Inf. Comput., vol. 8, no. 1, pp. 272–280, Feb. 2020, doi: 10.19139/soic-2310-5070-551.
+637: [66] “Predictive Modeling for Dynamic Pricing in CPQ Tools: Machine Learning Approaches for Adaptive Price Optimization,” J. Comput. Anal. Appl., vol. 34, no. 10, Oct. 2025, doi: 10.48047/jocaaa.2025.34.11.04.
+638: [67] College of Computer Science, Pacific States University, Los Angeles, CA, USA et al., “OPTIMIZING REAL-TIME DYNAMIC PRICING STRATEGIES IN RETAIL AND E-COMMERCE USING MACHINE LEARNING MODELS,” Am. J. Eng. Technol., vol. 06, no. 12, pp. 163–177, Dec. 2024, doi: 10.37547/tajet/Volume06Issue12-15.
+639: [68] P. Talón-Ballestero, M. Nieto-García, and L. González-Serrano, “The wheel of dynamic pricing: Towards open pricing and one to one pricing in hotel revenue management,” Int. J. Hosp. Manag., vol. 102, p. 103184, Apr. 2022, doi: 10.1016/j.ijhm.2022.103184.
+640: [69] Z. Mei, “Dynamic Pricing Strategy Driven by Deep Reinforcement Learning with Empirical Analysis on the Collaborative Optimization of Hotel Revenue Management and Customer Satisfaction,” Int. J. High Speed Electron. Syst., vol. 35, no. 06, p. 2540865, Dec. 2026, doi: 10.1142/S0129156425408654.
+641: [70] Y. Kayikci, S. Demir, S. K. Mangla, N. Subramanian, and B. Koc, “Data-driven optimal dynamic pricing strategy for reducing perishable food waste at retailers,” J. Clean. Prod., vol. 344, p. 131068, Apr. 2022, doi: 10.1016/j.jclepro.2022.131068.
+642: [71] “[No title found],” Shodhshauryam Int. Sci. Refereed Res..
+643: [72] A. Bouchet, M. Troilo, and B. R. Walkup, “Dynamic pricing usage in sports for revenue management,” Manag. Finance, vol. 42, no. 9, pp. 913–921, Sep. 2016, doi: 10.1108/MF-01-2016-0017.
+644: [73] R. K. Sharma, “Data-Driven Pricing Strategies in Online Retail Markets,” Int. J. Commer. Finance Digit. Econ., vol. 2, pp. 1–14, 2019, doi: 10.67228/3071642X/IJCFDE-2019PI4D9M.
+645: [74] MS in Business Analytics, University of the Cumberlands, KY , USA and Md. J. I. Saidur, “AI-ENHANCED BUSINESS INTELLIGENCE DASHBOARDS FOR PREDICTIVE MARKET STRATEGY IN U.S. ENTERPRISES,” Int. J. Bus. Econ. Insights, vol. 05, no. 03, pp. 603–648, Sep. 2025, doi: 10.63125/8cvgn369.
+646: [75] Y.-F. Tan, L.-Y. Ong, M.-C. Leow, and Y.-X. Goh, “Exploring Time-Series Forecasting Models for Dynamic Pricing in Digital Signage Advertising,” Future Internet, vol. 13, no. 10, p. 241, Sep. 2021, doi: 10.3390/fi13100241.
+647: [76] S. Srivastava, “Enhancing Organizational Performance and Strategic Forecasting Through Business Intelligence Technique,” J. Recent Innov. Comput. Sci. Technol., vol. 2, no. 4, pp. 1–14, Oct. 2025, doi: 10.70454/JRICST.2025.20401.
+648: [77] C. Müller, J. Gönsch, M. Soppert, and C. Steinhardt, “Customer-Centric Dynamic Pricing for Free-Floating Vehicle Sharing Systems,” Transp. Sci., p. trsc.2021.0524, Nov. 2023, doi: 10.1287/trsc.2021.0524.
+649: [78] M. Lewicki, T. Kajdanowicz, P. Bródka, and J. Sobecki, “Dynamic Pricing and Discounts by Means of Interactive Presentation Systems in Stationary Point of Sales,” in Computational Science – ICCS 2021, vol. 12745, M. Paszynski, D. Kranzlmüller, V. V. Krzhizhanovskaya, J. J. Dongarra, and P. M. A. Sloot, Eds., in Lecture Notes in Computer Science, vol. 12745. , Cham: Springer International Publishing, 2021, pp. 609–622. doi: 10.1007/978-3-030-77970-2_46.
+650: [79] F. Hibatulwafi and T. Asmiyanto, “Business Intelligence Implementation for Groceries Commodity Price Data Analytics,” SINTECH Sci. Inf. Technol. J., vol. 7, no. 2, pp. 125–137, Aug. 2024, doi: 10.31598/sintechjournal.v7i2.1676.
+651: [80] Pubglob, “ENHANCING CUSTOMER EXPERIENCE WITH BUSINESS INTELLIGENCE: STRATEGIES, TOOLS, AND CASE STUDIES,” 2024, doi: 10.17605/OSF.IO/9UTGE.
+652: [81] I. Popescu and Y. Wu, “Dynamic Pricing Strategies with Reference Effects,” Oper. Res., vol. 55, no. 3, pp. 413–429, Jun. 2007, doi: 10.1287/opre.1070.0393.
+653: [82] Dunarea de Jos University of Galati, Romania and M. C. Enache, “Machine Learning for Dynamic Pricing in e-Commerce,” Ann. Dunarea Jos Univ. Galati Fascicle Econ. Appl. Inform., vol. 27, no. 3, pp. 114–119, Dec. 2021, doi: 10.35219/eai15840409230.
+654: [83] B. Palaniyappan, S. K. R, and V. T, “Dynamic pricing for load shifting: Reducing electric vehicle charging impacts on the grid through machine learning-based demand response,” Sustain. Cities Soc., vol. 103, p. 105256, Apr. 2024, doi: 10.1016/j.scs.2024.105256.
+655: [84] Mogili Ravali and Dr.N.CHANDRAMOULI, “REAL TIME DYNAMIC PRICING IN ONLINE RETAIL USING PREDICTIVE MACHINE LEARNING MODELS,” QP-AIDSE, p. 112, Jun. 2026, doi: 10.65713/qpv2i116.
+656: [85] R. Lu, S. H. Hong, and X. Zhang, “A Dynamic pricing demand response algorithm for smart grid: Reinforcement learning approach,” Appl. Energy, vol. 220, pp. 220–230, Jun. 2018, doi: 10.1016/j.apenergy.2018.03.072.
+657: [86] J. Sun, Z. Wang, Z. Qiao, and X. Li, “Dynamic Pricing Model for E-commerce Products Based on DDQN,” J. Compr. Bus. Adm. Res., vol. 1, no. 3, pp. 171–178, May 2024, doi: 10.47852/bonviewJCBAR42022770.
+658: [87] Y. Wang, B. Chen, and D. Simchi-Levi, “Multimodal Dynamic Pricing,” Manag. Sci., vol. 67, no. 10, pp. 6136–6152, Oct. 2021, doi: 10.1287/mnsc.2020.3819.
+659: [88] A. Ghaffari, M. Afsharian, and A. A. Taleizadeh, “A machine learning approach to dynamic pricing in multi-channel transportation supply chains,” Supply Chain Anal., vol. 11, p. 100151, Sep. 2025, doi: 10.1016/j.sca.2025.100151.
+660: [89] L. Z. Poh, T. Connie, T. S. Ong, and M. K. O. Goh, “Deep Reinforcement Learning-Based Dynamic Pricing for Parking Solutions,” Algorithms, vol. 16, no. 1, p. 32, Jan. 2023, doi: 10.3390/a16010032.
+661: [90] M. Basal, E. Saraç, and K. Özer, “Dynamic Pricing Strategies Using Artificial Intelligence Algorithm,” Open J. Appl. Sci., vol. 14, no. 08, pp. 1963–1978, 2024, doi: 10.4236/ojapps.2024.148128.
+662: [91] R. M. Yunianto and A. Muklason, “Forecast-based dynamic pricing optimization for railway ticketing using LSTM and NLIP: A case study in KAI,” Procedia Comput. Sci., vol. 284, pp. 1065–1074, 2026, doi: 10.1016/j.procs.2026.07.094.
+663: [92] Thi Thanh Nhan Nguyen, “Perceptions of AI-Driven Dynamic Pricing Strategies and Their Financial Impact on Vietnamese Tourism Companies,” J. Inf. Syst. Eng. Manag., vol. 10, no. 3s, pp. 145–163, Jan. 2025, doi: 10.52783/jisem.v10i3s.367.
+664: [93] D. B. Patel, “Reinforcement Learning in Dynamic Pricing Models for E-Commerce,” Es Econ. Entrep., vol. 1, no. 01, Aug. 2022, doi: 10.58812/esee.v1i01.431.
+665: [94] K. Ande and Dr. S. Solanki, “Machine Learning for Retail Pricing Optimization,” J. Quantum Sci. Technol., vol. 2, no. 2, Apr. 2025, doi: 10.63345/jqst.v2i2.273.
+666: [95] Y. Boutahri and A. Tilioua, “Economic model predictive control for energy-efficient residential heating under dynamic electricity pricing,” Results Eng., vol. 29, p. 109765, Mar. 2026, doi: 10.1016/j.rineng.2026.109765.
+667: [96] X. Wang and F. Tang, “Dynamic pricing and inventory control for fresh agricultural products under dual channel,” J. Manag. Sci. Eng., vol. 11, no. 1, pp. 37–73, Mar. 2026, doi: 10.1016/j.jmse.2025.11.002.
+668: [97] E. C-Sánchez and J. F. Gomez, “Enhancing hotel profitability: Dynamic pricing with a Sim-Learnheuristic approach,” Int. J. Hosp. Manag., vol. 133, p. 104472, Feb. 2026, doi: 10.1016/j.ijhm.2025.104472.
+669: [98] X. Zhong, Y. Zhou, Z. Yang, W. Yang, and Z. Lu, “Dynamic pricing for electric vehicle charging: An iterative two-step approach based on deep reinforcement learning,” Res. Transp. Bus. Manag., vol. 64, p. 101535, Jan. 2026, doi: 10.1016/j.rtbm.2025.101535.
+670: [99] F. Stamer, M. Henzi, and G. Lanza, “Application of dynamic pricing for variant production using reinforcement learning,” CIRP J. Manuf. Sci. Technol., vol. 60, pp. 248–259, Sep. 2025, doi: 10.1016/j.cirpj.2025.05.004.
+671: [100] C. Du, F. He, and X. Lin, “Dynamic pricing for air cargo revenue management,” Transp. Res. Part E Logist. Transp. Rev., vol. 197, p. 104088, May 2025, doi: 10.1016/j.tre.2025.104088.
+672: [101] W. Jiang, X. Huang, L. Gan, and I. Martek, “Dynamic pricing and green investment in the construction supply chain with incentive and consumer reference price,” Eng. Constr. Archit. Manag., vol. 33, no. 10, pp. 7875–7903, Jul. 2026, doi: 10.1108/ECAM-04-2024-0489.
+673: [102] N. M. E. Normasari et al., “Dynamic pricing strategy with Time-of-Use (TOU) scheme in electricity pricing for household consumers in Indonesia–A systematic literature review,” Energy Strategy Rev., vol. 60, p. 101802, Jul. 2025, doi: 10.1016/j.esr.2025.101802.
+674: [103] J.-D. Yao, W.-B. Hao, Z.-G. Meng, B. Xie, J.-H. Chen, and J.-Q. Wei, “Adaptive multi-agent reinforcement learning for dynamic pricing and distributed energy management in virtual power plant networks,” J. Electron. Sci. Technol., vol. 23, no. 1, p. 100290, Mar. 2025, doi: 10.1016/j.jnlest.2024.100290.
+675: [104] T. Yavuz and O. Kaya, “Deep reinforcement learning algorithms for dynamic pricing and inventory management of perishable products,” Appl. Soft Comput., vol. 163, p. 111864, Sep. 2024, doi: 10.1016/j.asoc.2024.111864.
+676: [105] E. P. Chew, C. Lee, R. Liu, K. Hong, and A. Zhang, “Optimal dynamic pricing and ordering decisions for perishable products,” Int. J. Prod. Econ., vol. 157, pp. 39–48, Nov. 2014, doi: 10.1016/j.ijpe.2013.12.022.
+677: [106] J. Sheng, S. Du, T. Nie, and Y. Zhu, “Dynamic pricing vs. pre-announced pricing in supply chain with consumer heterogeneity,” Electron. Commer. Res. Appl., vol. 62, p. 101311, Nov. 2023, doi: 10.1016/j.elerap.2023.101311.
+678: [107] J. Xue, J. Yao, and J. Wang, “A dynamic pricing scheme for secure offloading and resource allocation based on the internet of vehicles,” Ad Hoc Netw., vol. 161, p. 103545, Aug. 2024, doi: 10.1016/j.adhoc.2024.103545.
+679: [108] W. Song, H. Yang, D. Li, and Z. Yang, “Dynamic pricing and competition of container liner shipping services in a duopoly spot market,” Comput. Ind. Eng., vol. 185, p. 109613, Nov. 2023, doi: 10.1016/j.cie.2023.109613.
+680: [109] Y. Li, J. Wang, W. Wang, C. Liu, and Y. Li, “Dynamic pricing based electric vehicle charging station location strategy using reinforcement learning,” Energy, vol. 281, p. 128284, Oct. 2023, doi: 10.1016/j.energy.2023.128284.
+681: [110] M. Nouri-Harzvili and S.-M. Hosseini-Motlagh, “Dynamic discount pricing in online retail systems: Effects of post-discount dynamic forces,” Expert Syst. Appl., vol. 232, p. 120864, Dec. 2023, doi: 10.1016/j.eswa.2023.120864.
+682: [111] Y. Yang, W.-L. Chu, and C.-H. Wu, “Learning customer preferences and dynamic pricing for perishable products,” Comput. Ind. Eng., vol. 171, p. 108440, Sep. 2022, doi: 10.1016/j.cie.2022.108440.
+683: [112] X. Yuan, Z. Ma, and X. Zhang, “Dynamic pricing for the successive-generation products in the presence of strategic customers and limited trade-in duration,” Kybernetes, vol. 52, no. 11, pp. 5329–5352, Nov. 2023, doi: 10.1108/K-02-2022-0237.
+684: [113] M. H. Cedillo, H. Sun, J. Jiang, and Y. Cao, “Dynamic pricing and control for EV charging stations with solar generation,” Appl. Energy, vol. 326, p. 119920, Nov. 2022, doi: 10.1016/j.apenergy.2022.119920.
+685: [114] M. Li and S. Mizuno, “Dynamic pricing and inventory management of a dual-channel supply chain under different power structures,” Eur. J. Oper. Res., vol. 303, no. 1, pp. 273–285, Nov. 2022, doi: 10.1016/j.ejor.2022.02.049.
+686: [115] M. Scholz and R.-D. Kulko, “Dynamic pricing of perishable food as a sustainable business model,” Br. Food J., vol. 124, no. 5, pp. 1609–1621, Mar. 2022, doi: 10.1108/BFJ-03-2021-0294.
+687: [116] G. Abrate, R. Sainaghi, and A. G. Mauri, “Dynamic pricing in Airbnb: Individual versus professional hosts,” J. Bus. Res., vol. 141, pp. 191–199, Mar. 2022, doi: 10.1016/j.jbusres.2021.12.012.
+688: [117] C. Milioti, K. Kepaptsoglou, K. Kouretas, and E. Vlahogianni, “Driver Perceptions on Taxi-sharing and Dynamic Pricing in Taxi Services: Evidence from Athens, Greece.,” J. Public Transp., vol. 23, no. 2, Nov. 2021, doi: 10.5038/2375-0901.23.2.4.
+689: [118] S. Chen, G. Sun, Z. Wei, and D. Wang, “Dynamic pricing in electricity and natural gas distribution networks: An EPEC model,” Energy, vol. 207, p. 118138, Sep. 2020, doi: 10.1016/j.energy.2020.118138.
+690: [119] B. Dai and Y. Du, “Dynamic pricing of targeted coupons in competitive online auction platforms,” Omega, vol. 144, p. 103604, Oct. 2026, doi: 10.1016/j.omega.2026.103604.
+691: [120] J. H. Rios and J. R. Vera, “Dynamic pricing and inventory control for multiple products in a retail chain,” Comput. Ind. Eng., vol. 177, p. 109065, Mar. 2023, doi: 10.1016/j.cie.2023.109065.
+692: [121] Unknown, “Online Retail.” UCI Machine Learning Repository, 2015. doi: 10.24432/C5BW33.
+693: [122] S. Makridakis, E. Spiliotis, and V. Assimakopoulos, “M5 accuracy competition: Results, findings, and conclusions,” Int. J. Forecast., vol. 38, no. 4, pp. 1346–1364, Oct. 2022, doi: 10.1016/j.ijforecast.2021.11.013.
+694: [123] T. Chen and C. Guestrin, “XGBoost: A Scalable Tree Boosting System,” in Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, Aug. 2016, pp. 785–794. doi: 10.1145/2939672.2939785.
+695: [124] A. Vaswani et al., “Attention Is All You Need,” Aug. 02, 2023, arXiv: arXiv:1706.03762. doi: 10.48550/arXiv.1706.03762.
+696: [125] J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, “Proximal Policy Optimization Algorithms,” Aug. 28, 2017, arXiv: arXiv:1707.06347. doi: 10.48550/arXiv.1707.06347.
+697: [126] M. Theodosiou, “Forecasting monthly and quarterly time series using STL decomposition,” Int. J. Forecast., vol. 27, no. 4, pp. 1178–1195, Oct. 2011, doi: 10.1016/j.ijforecast.2010.11.002.
+698: [127] “TransformerEncoderLayer — PyTorch 2.9 documentation.” Accessed: Nov. 28, 2026. [Online]. Available: https://docs.pytorch.org/docs/2.9/generated/torch.nn.TransformerEncoderLayer.html
+699: [128] “Adam — PyTorch 2.9 documentation.” Accessed: Nov. 28, 2026. [Online]. Available: https://docs.pytorch.org/docs/stable/generated/torch.optim.Adam.html
+700: [129] Josef Perktold et al., statsmodels/statsmodels: Release 0.14.2. (Apr. 17, 2024). Zenodo. doi: 10.5281/ZENODO.593847.
+701: [130] Josef Perktold et al., statsmodels/statsmodels: Release 0.14.2. (Apr. 17, 2024). Zenodo. doi: 10.5281/ZENODO.593847.
+702: 
+703: 
+704: 

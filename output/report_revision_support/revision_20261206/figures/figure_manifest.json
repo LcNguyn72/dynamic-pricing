@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "figure": "lazada_output_activation_ablation",
+  "test_rows": 489,
+  "test_skus": 136,
+  "source_metrics": {
+    "path": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/experiments/artifacts/lazada_report_ablation_489/metrics_summary.csv",
+    "sha256": "164e60f4667ecf02a84b4a4a951d4e550d359967c66ccaba5f596bd22b3fced8"
+  },
+  "source_individual_seeds_sha256": "c5fe6bf136f8ab146a226ec882ef89bbdb0767d21c1d6fc110321e5b472cb9bf",
+  "individual_seed_mean_and_sample_std_verified": true,
+  "baseline": {
+    "mae": 0.28629856850715746,
+    "rmse": 0.8139881369630422
+  },
+  "error_bars": "sample standard deviation across 5 seeds; not confidence intervals",
+  "generator": {
+    "path": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/experiments/report_revision_charts.py",
+    "sha256": "92cf687e9e2fc4b7e351ecfda0e112f329c814ba88363460267ef0f2a319254f"
+  },
+  "files": {
+    "lazada_output_activation_ablation.png": {
+      "sha256": "c0c201d797ed36d2ae7b180a659d18b54d04b40e74ddec64f06c0f0be612096a",
+      "bytes": 184929
+    },
+    "lazada_output_activation_ablation.svg": {
+      "sha256": "ed629db5e26eb3c92167e27397274a3894a8620fec394e8074fcaa9571fec10d",
+      "bytes": 74499
+    },
+    "lazada_output_activation_ablation.pdf": {
+      "sha256": "331d84eddb555b300f37917c9723de28f0d9cd78f2bd2066f2f7022d0a7669d4",
+      "bytes": 112060
+    }
+  }
+}

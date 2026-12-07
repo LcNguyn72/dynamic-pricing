@@ -4,10 +4,10 @@ from hashlib import sha256
 import json
 import numpy as np
 import pandas as pd
-
 ROOT=Path(__file__).resolve().parents[2]
+
 DEFAULT_OUTPUT=ROOT/'experiments/artifacts/lazada_daily_v2'
-DEFAULT_SOURCE=ROOT/'crawler/data/daily_product_info.csv'
+DEFAULT_SOURCE=ROOT/'data/reproduction/training_archive/experiments/artifacts/lazada_daily_v2/input_daily.csv'
 
 
 def protocol():

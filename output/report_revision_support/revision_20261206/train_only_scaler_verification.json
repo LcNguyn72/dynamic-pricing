@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "series_total": 32456,
+  "note": "Recomputed from observed Train weeks only; M5 quantity retains original float32 reduction.",
+  "shards": [
+    {
+      "dataset": "m5",
+      "shard": "CA_1",
+      "series": 2941,
+      "passed": true,
+      "max_relative_difference": 1.7722952417834855e-13,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "m5",
+      "shard": "CA_2",
+      "series": 2655,
+      "passed": true,
+      "max_relative_difference": 1.7722952417834855e-13,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "m5",
+      "shard": "CA_3",
+      "series": 2933,
+      "passed": true,
+      "max_relative_difference": 1.7713922549645097e-13,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "m5",
+      "shard": "CA_4",
+      "series": 2906,
+      "passed": true,
+      "max_relative_difference": 1.7711958726387217e-13,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "m5",
+      "shard": "TX_1",
+      "series": 2952,
+      "passed": true,
+      "max_relative_difference": 1.2410323567070825e-13,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "m5",
+      "shard": "TX_2",
+      "series": 2943,
+      "passed": true,
+      "max_relative_difference": 1.2410323567070825e-13,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "m5",
+      "shard": "TX_3",
+      "series": 2923,
+      "passed": true,
+      "max_relative_difference": 1.7727861330249533e-13,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "m5",
+      "shard": "WI_1",
+      "series": 2941,
+      "passed": true,
+      "max_relative_difference": 9.189588204057942e-14,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "m5",
+      "shard": "WI_2",
+      "series": 2944,
+      "passed": true,
+      "max_relative_difference": 9.186484502034622e-14,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "m5",
+      "shard": "WI_3",
+      "series": 2931,
+      "passed": true,
+      "max_relative_difference": 1.2436792056815858e-13,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    },
+    {
+      "dataset": "uci",
+      "shard": "uci",
+      "series": 3387,
+      "passed": true,
+      "max_relative_difference": 6.769395037132105e-15,
+      "relative_tolerance": 2e-06,
+      "absolute_tolerance": 1e-07
+    }
+  ]
+}

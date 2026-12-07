@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "report_sha256_unchanged": "94ee799ec53db4ed8a01d4856270a2cf00b967e3311e6a964f668ebc12bffa81",
+  "docx_modified": false,
+  "change_records": 17,
+  "tags": {
+    "THÊM": 6,
+    "SỬA": 10,
+    "XÓA": 1
+  },
+  "all_change_evidence_paths_exist": true,
+  "unit_regression_tests_passed": 12,
+  "ablation": {
+    "passed": true,
+    "neural_runs": 20,
+    "historical_test_key_identity_verified": true,
+    "test_rows": 489,
+    "test_skus": 136,
+    "same_keys_labels_prices_splits": true,
+    "train_only_scalers_rebuilt_and_verified": true,
+    "reference_hashes_preserved": true,
+    "linear_seeds_per_architecture": [
+      42,
+      123,
+      456,
+      789,
+      1024
+    ],
+    "primary_softplus_cohort": "rerun_cpu",
+    "learning_rates_fixed_from_report": {
+      "lstm": 0.0003,
+      "transformer": 0.001
+    }
+  },
+  "m5_scope_audit_passed": true,
+  "train_only_scaler_audit_passed": true,
+  "new_dependencies_installed": false,
+  "scope": "Only five review comments and direct table cross-references; omit local hardware/environment discussion and unrelated abstract/conclusion edits",
+  "figure": {
+    "passed": true,
+    "png_svg_pdf_generated": true,
+    "means_and_sample_sd_checked_against_seeds": true,
+    "visually_reviewed": true,
+    "manifest": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/revision_20261206/figures/figure_manifest.json",
+    "visual_notes_removed": true
+  },
+  "word_export": {
+    "passed": true,
+    "pages": 17,
+    "tables": 2,
+    "embedded_images": 1,
+    "original_report_unchanged": true,
+    "path": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/thay_doi_bao_cao_20261206.docx"
+  },
+  "all_positions_have_parenthesized_anchors": true,
+  "ols_kept_in_section_6_7_1": true
+}

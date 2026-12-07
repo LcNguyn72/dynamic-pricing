@@ -1,0 +1,423 @@
+                        BẢN GHI THAY ĐỔI BÁO CÁO
+                Nội dung đề xuất theo nhận xét · Bản riêng để đối chiếu và áp dụng
+
+Tag: [THÊM] — R01
+
+Vị trí:
+Mục 6.7.2 (sau đoạn bắt đầu “Cột trái thể hiện MSE train/validation...” và kết thúc
+“không buộc epoch tốt nhất phải từ 10 trở đi.”; trước đoạn “Một giới hạn của bản mạng
+đang dùng là hàm Softplus...”). Chèn đoạn thiết kế và bảng “Đối chứng hàm kích hoạt
+đầu ra trên cùng tập Lazada theo ngày”.
+Hiện tại:
+Chưa có bảng đối chứng hàm kích hoạt đầu ra.
+Nội dung:
+Thực nghiệm kiểm tra ảnh hưởng của hàm kích hoạt đầu ra trên đúng 489 quan sát test
+của 136 SKU đã dùng trong đối sánh Lazada ngày. LSTM và Transformer được chạy với
+Softplus và đầu ra tuyến tính trên thang z-score của log(1 + lượng bán), mỗi cấu hình
+dùng năm seed 42, 123, 456, 789, 1024. Giữ nguyên đặc trưng, kiến trúc, scaler và cấu
+hình huấn luyện; learning rate là 0,0003 cho LSTM và 0,001 cho Transformer theo lựa
+chọn Validation ban đầu. Chỉ Train được dùng để fit scaler và cập nhật trọng số;
+Validation chọn epoch. Dự báo được hoàn nguyên về lượng bán và chặn dưới 0 theo quy
+tắc có sẵn. Các hàng Softplus và tuyến tính dưới đây đều thuộc lượt chạy đối chứng bổ
+sung, dùng cùng khóa đánh giá. Bảng này được trình bày riêng, giữ nguyên các số liệu
+của Bảng 6.15.
+Phương pháp               Đầu ra                    MAE                         RMSE
+Luôn dự báo 0                —                      0,286                        0,814
+LSTM                      Softplus             0,832 ± 0,311                1,692 ± 0,969
+LSTM                    Tuyến tính             0,484 ± 0,191                1,047 ± 0,441
+Transformer               Softplus             0,339 ± 0,025                0,669 ± 0,014
+Transformer             Tuyến tính             0,355 ± 0,036                0,782 ± 0,124
+
+MAE và RMSE có đơn vị sản phẩm/ngày. Các hàng mạng trình bày trung bình ± độ lệch
+chuẩn mẫu qua năm seed. Baseline luôn dự báo 0 là dự báo xác định; 81,80% nhãn test
+bằng 0.
+
+
+
+
+                                                1
+Tag: [THÊM] — R02
+
+Vị trí:
+Mục 6.7.2 (ngay sau bảng “Đối chứng hàm kích hoạt đầu ra trên cùng tập Lazada theo
+ngày” được thêm ở R01; trước đoạn thay thế ở R03). Chèn hình, chú thích và đoạn nhận
+xét bên dưới.
+Hiện tại:
+Chưa có hình so sánh hai hàm đầu ra với baseline luôn dự báo 0 trên cùng 489 mẫu.
+Nội dung:
+Chèn hình “Ảnh hưởng của hàm kích hoạt đầu ra đến MAE và RMSE trên Lazada”. Hình
+gồm hai ô: (a) MAE, (b) RMSE; mỗi ô có hai nhóm LSTM và Transformer, mỗi nhóm so
+sánh Softplus với tuyến tính. Đường nét đứt là baseline luôn dự báo 0.
+
+
+
+
+Đối chứng hàm kích hoạt đầu ra trên cùng 489 quan sát test của 136 SKU. Cột biểu diễn trung bình,
+ thanh sai số biểu diễn ±1 độ lệch chuẩn mẫu qua năm seed, không phải khoảng tin cậy. Baseline
+ luôn dự báo 0 có MAE 0,286 và RMSE 0,814. Đơn vị sản phẩm/ngày; sai số thấp hơn là tốt hơn.
+Đoạn nhận xét đặt sau hình:
+Đầu ra tuyến tính làm giảm cả MAE và RMSE của LSTM, nhưng không cải thiện
+Transformer so với Softplus. Các cấu hình tuyến tính vẫn có MAE cao hơn mốc dự báo
+0; Transformer tuyến tính có RMSE thấp hơn mốc này. Như vậy, tác động của việc bỏ
+Softplus phụ thuộc vào kiến trúc và chỉ số đánh giá.
+Đường dẫn từ gốc thư mục dynamic-pricing/:
+- PNG để chèn Word: output/report_revision_support/revision_20261206/figures/lazada_output_activation_ablation.png
+- SVG vector: output/report_revision_support/revision_20261206/figures/lazada_output_activation_ablation.svg
+- PDF vector: output/report_revision_support/revision_20261206/figures/lazada_output_activation_ablation.pdf
+- Số liệu vẽ: output/report_revision_support/revision_20261206/figures/lazada_output_activation_ablation_data.csv
+Code gen hình: experiments/report_revision_charts.py
+Lệnh gen: python -m experiments.report_revision_charts (dùng Python có Matplotlib).
+
+
+
+
+                                                            2
+Tag: [SỬA] — R03
+
+Vị trí:
+Mục 6.7.2 (thay toàn bộ đoạn bắt đầu “Một giới hạn của bản mạng đang dùng là hàm
+Softplus...” và kết thúc “cho riêng yếu tố này.”; sau khi chèn R01–R02, đoạn này nằm
+ngay sau hình ablation và đoạn nhận xét hình).
+Hiện tại:
+Một giới hạn của bản mạng đang dùng là hàm Softplus được đặt ở đầu ra trên thang log
+đã chuẩn hóa. Do đầu ra không âm, mô hình không biểu diễn được giá trị z-log âm, tức
+thấp hơn mức trung bình log của từng SKU trong train. Đây là ràng buộc cần khảo sát lại
+bằng đối chứng đầu ra tuyến tính; chưa có thực nghiệm loại bỏ ràng buộc để quy nguyên
+nhân chênh lệch kết quả cho riêng yếu tố này.
+Nội dung:
+Softplus ở đầu ra z-log chỉ cho phép giá trị không âm, nên mô hình không biểu diễn được
+nhãn chuẩn hóa thấp hơn 0, tương ứng mức log lượng bán thấp hơn trung bình của SKU
+trong Train. Đầu ra tuyến tính loại bỏ ràng buộc này. Với LSTM, đầu ra tuyến tính giảm
+MAE từ 0,832 xuống 0,484 và RMSE từ 1,692 xuống 1,047 so với Softplus. Với
+Transformer, đầu ra tuyến tính có MAE 0,355 và RMSE 0,782, cao hơn tương ứng 0,339
+và 0,669 của Softplus. Hai cấu hình tuyến tính đều chưa vượt tham chiếu luôn dự báo 0
+về MAE (0,286); Transformer tuyến tính có RMSE 0,782, thấp hơn RMSE 0,814 của
+tham chiếu 0. Do đó, bỏ Softplus sửa ràng buộc biểu diễn trên nhãn chuẩn hóa nhưng
+không bảo đảm cải thiện cả hai kiến trúc. Đối chứng này chưa đủ để khẳng định mạng đã
+học tốt toàn bộ phân phối thưa hoặc thắng tham chiếu 0 trên mọi chỉ số.
+
+
+
+
+                                           3
+Tag: [SỬA] — R04
+
+Vị trí:
+Bảng 6.14, hàng “Huấn luyện mạng nơ-ron” (trong ô mô tả có câu “Nhãn log lượng bán
+được chuẩn hóa theo từng SKU từ train. Mạng đầu ra 46→32→1 với Softplus.”; chỉ thay
+câu mô tả đầu ra, giữ phần batch, epoch, patience và gradient).
+Hiện tại:
+Nhãn log lượng bán được chuẩn hóa theo từng SKU từ train. Mạng đầu ra 46→32→1 với
+Softplus.
+Nội dung:
+Nhãn log lượng bán được chuẩn hóa theo từng SKU từ Train. Mạng đầu ra 46→32→1:
+lượt gốc tại Bảng 6.15 dùng Softplus; đối chứng bổ sung giữ nguyên kiến trúc và so sánh
+Softplus với đầu ra tuyến tính trên thang z-log.
+
+
+
+
+                                           4
+Tag: [SỬA] — R05
+
+Vị trí:
+Mục 2.5.1, trang 80 (thay đoạn đầu tiên ngay dưới tiêu đề “Nguồn ban đầu tổng hợp theo
+kỳ ba ngày”, bắt đầu “Nguồn Lazada ban đầu được bàn giao...”; trước Bảng 2.10).
+Hiện tại:
+Nguồn Lazada ban đầu được bàn giao dưới dạng panel theo kỳ ba ngày. Theo người cung
+cấp, lượng bán gốc là số sản phẩm bán từng ngày và giá tính bằng VNĐ. Phần này giữ
+nguyên kết quả kiểm tra panel và dự báo OLS đã được cung cấp. Nguồn ngày được bàn
+giao bổ sung có phạm vi thời gian khác và được mô tả ở mục tiếp theo; không coi hai bộ
+là cùng một tập kiểm thử.
+Nội dung:
+Nguồn Lazada ban đầu được bàn giao dưới dạng panel theo kỳ ba ngày. Theo người cung
+cấp, lượng bán gốc là số sản phẩm bán từng ngày và giá tính bằng VNĐ. Panel và 172 dự
+báo OLS bàn giao được dùng để mô tả dữ liệu và kiểm tra đầu ra tại Mục 6.7.1; các chỉ
+số của bộ dự báo bàn giao không dùng để xếp hạng các mô hình do nhóm huấn luyện.
+Nguồn ngày được bàn giao bổ sung có phạm vi thời gian khác và được mô tả ở mục tiếp
+theo; không coi hai bộ là cùng một tập kiểm thử.
+
+
+
+
+                                          5
+Tag: [SỬA] — R06
+
+Vị trí:
+Mục 6.7.1, trang 129 (thay đoạn đầu tiên ngay sau tiêu đề “Kiểm tra đầu ra OLS theo kỳ
+ba ngày”, bắt đầu “Đánh giá Lazada sử dụng 172 dự báo của 58 SKU...”; trước caption
+Bảng 6.13). Giữ nguyên tiêu đề mục.
+Hiện tại:
+Đánh giá Lazada sử dụng 172 dự báo của 58 SKU, tương ứng 40,85% số SKU trong
+panel. Thông tin nguồn ghi mô hình OLS riêng theo SKU với giá và xu hướng thời gian.
+Các dự báo được giữ nguyên từ tệp cung cấp; khóa, nhãn và ba chỉ số gốc đã được đối
+chiếu lại với panel. Đây là kiểm tra đầu ra của mô hình OLS được cung cấp, không phải
+đánh giá chuyển mô hình ARIMAX/PPO đã học trên M5 sang Lazada.
+Nội dung:
+Mục này kiểm tra 172 dự báo OLS được bàn giao của 58 SKU trên panel Lazada theo kỳ
+ba ngày. Các khóa, nhãn và chỉ số được đối chiếu lại với dữ liệu lưu trữ. Chưa xác minh
+được công thức hồi quy và quy trình fit của đúng bộ dự báo này, nên Bảng 6.13 được
+dùng như kiểm tra đầu ra bàn giao, không phải đối sánh hiệu năng các mô hình do nhóm
+huấn luyện. Đối sánh có quy trình huấn luyện và snapshot kiểm tra được trình bày trên dữ
+liệu ngày tại Mục 6.7.2.
+
+
+
+
+                                           6
+Tag: [XÓA] — R07
+
+Vị trí:
+Mục 6.7.1 (xóa hai đoạn ngay sau Bảng 6.13: đoạn bắt đầu “MAE/RMSE của bảng đo
+lượng bán mỗi kỳ ba ngày...” và đoạn bắt đầu “Nguồn Lazada cho thấy giá trị của việc
+kiểm tra dữ liệu...” ; dừng trước tiêu đề “Đối sánh các phương pháp dự báo theo ngày”).
+Giữ Bảng 6.13.
+Hiện tại:
+MAE/RMSE của bảng đo lượng bán mỗi kỳ ba ngày; MAE log là sai lệch tuyệt đối trung
+bình trên log(1 + lượng bán). OLS có RMSE 333,726 và MAE 31,081, cao hơn hai
+baseline. MAE trên thang log nhỏ hơn không loại bỏ ảnh hưởng kinh doanh của một dự
+báo sai rất lớn trên thang sản phẩm.
+Nguồn Lazada cho thấy giá trị của việc kiểm tra dữ liệu và baseline trước khi lựa chọn
+mô hình, đồng thời ghi nhận tính thưa và khung thời gian ngắn của dữ liệu thu thập. Bộ
+kết quả chưa hỗ trợ kết luận OLS tốt hơn baseline hoặc nền tảng đã tạo doanh thu thực
+trên Lazada.
+Nội dung:
+Bỏ hai đoạn diễn giải cũ ngay sau Bảng 6.13 để thay bằng đoạn kiểm tra đầu ra tại R08.
+Giữ nguyên vị trí và toàn bộ số liệu của Bảng 6.13 trong Mục 6.7.1.
+
+
+
+
+                                           7
+Tag: [THÊM] — R08
+
+Vị trí:
+Mục 6.7.1 (đổi caption ngay trên Bảng 6.13; chèn đoạn mới ngay dưới bảng, vào chỗ hai
+đoạn đã xóa tại R07, trước tiêu đề Mục 6.7.2 “Đối sánh các phương pháp dự báo theo
+ngày”).
+Hiện tại:
+Bảng 6.13 đang có tên “Chỉ số trên cùng tập dự báo Lazada theo kỳ ba ngày”; hai đoạn
+dưới bảng cần làm rõ vai trò kiểm tra đầu ra bàn giao.
+Nội dung:
+Đổi caption Bảng 6.13 thành “Kiểm tra đầu ra OLS được bàn giao và hai quy tắc tham
+chiếu trên cùng 172 quan sát”. Giữ nguyên bảng tại Mục 6.7.1 và thêm đoạn ngay dưới
+bảng:
+MAE và RMSE có đơn vị sản phẩm mỗi kỳ ba ngày; MAE log được tính trên log(1 +
+lượng bán). Các chỉ số MAE 31,081, RMSE 333,726 và R² −51,477 mô tả sai số của bộ
+đầu ra OLS được cung cấp. Một dự báo 4.347,485 so với nhãn 3 đóng góp khoảng
+98,53% tổng bình phương sai số OLS, cho thấy kết quả bị chi phối bởi một điểm sai số
+lớn. Hai quy tắc tham chiếu dùng kỳ Train cuối và trung bình ba kỳ Train cuối để kiểm
+tra mức sai lệch trên cùng nhãn. Các giá trị này không được dùng để khẳng định ưu thế
+của một kiến trúc hay quy nguyên nhân cho rò rỉ dữ liệu khi chưa xác minh được quy
+trình fit.
+
+  Kiểm tra đầu ra OLS được bàn giao và hai quy tắc tham chiếu trên cùng 172 quan sát
+
+Phương pháp                  MAE       RMSE      WAPE (%)         R²       MAE log
+OLS được cung cấp            31,081   333,726       512,06      -51,477      0,586
+Giữ kỳ train cuối            5,477     45,945       90,23        0,005       0,530
+Trung bình 3 kỳ train cuối   5,533     46,018       91,16        0,002       0,471
+
+
+
+
+                                          8
+Tag: [SỬA] — R09
+
+Vị trí:
+Mục 6.7.2 (trong đoạn đầu tiên bắt đầu “Bảy phương pháp được huấn luyện hoặc áp dụng
+lại...”, ngay trước Bảng 6.14; chỉ thay cụm “không so trực tiếp điểm số với Bảng 6.13
+theo kỳ ba ngày”).
+Hiện tại:
+không so trực tiếp điểm số với Bảng 6.13 theo kỳ ba ngày
+Nội dung:
+không so trực tiếp điểm số với phần kiểm tra đầu ra bàn giao theo kỳ ba ngày tại Bảng
+6.13, Mục 6.7.1
+
+
+
+
+                                           9
+Tag: [THÊM] — R10
+
+Vị trí:
+Phần “Đặc trưng đầu vào của Transformer và ARIMAX”, sau Bảng 3.6, trang 96 (chèn
+sau đoạn bắt đầu “Các nhóm lịch sử gồm 1 lượng bán + 1 giá...” và kết thúc “Không
+đồng nhất danh sách trường nguồn ở Chương 2 với các đầu vào thực sự này.”; trước đoạn
+bắt đầu “Sau nhúng tuyến tính 9→128 và cộng vị trí học được...”).
+Hiện tại:
+Bảng liệt kê đầu vào nhưng chưa phân biệt đủ phạm vi đối sánh cấu hình.
+Nội dung:
+Bảng này mô tả Transformer theo Song trên UCI/M5, không phải kiến trúc điều chỉnh
+cho Lazada ngày. Với UCI, các vị trí sự kiện, SNAP và khuyến mãi bằng 0; với M5, sự
+kiện và SNAP lấy từ lịch thực, chỉ cờ khuyến mãi giữ 0. Các vị trí hằng 0 không mang
+thêm thông tin quan sát. ARIMAX chỉ sử dụng lượng bán và giá, trong khi Transformer
+còn nhận thông tin lịch. Vì vậy, phép đối sánh phản ánh các cấu hình phương pháp đã
+công bố trên cùng khóa đánh giá, không phải phép cô lập riêng ảnh hưởng kiến trúc với
+bộ đặc trưng hoàn toàn giống nhau.
+
+
+
+
+                                          10
+Tag: [THÊM] — R11
+
+Vị trí:
+Mục 6.7.2 (chèn sau đoạn bắt đầu “Hai kênh lịch sử là log(1 + lượng bán) và log(giá)...”,
+kết thúc “không được gọi chung là một mô hình không đổi.”; trước đoạn “XGBoost,
+LSTM và Transformer được chạy với năm seed...”).
+Hiện tại:
+Chưa giải thích rõ khác biệt one-hot và embedding trong cùng đối sánh Lazada.
+Nội dung:
+Ba mô hình học máy dùng cùng thông tin quan sát: bảy ngày lịch sử lượng bán và giá,
+sáu đặc trưng hiện tại/lịch và định danh SKU. XGBoost biểu diễn 140 SKU đủ điều kiện
+Train bằng one-hot, nên có 14 + 6 + 140 = 160 chiều đầu vào; LSTM và Transformer học
+embedding SKU 8 chiều. Đây là hai cách biểu diễn cùng định danh theo cấu trúc mô
+hình, không phải bổ sung dữ liệu quan sát cho riêng một phương pháp. Kết quả cần được
+đọc như so sánh các cấu hình hoàn chỉnh; chưa tách riêng ảnh hưởng của kiểu mã hóa
+SKU. Lazada ngày không nhận các kênh sự kiện, SNAP hoặc khuyến mãi giả bằng 0.
+
+
+
+
+                                           11
+Tag: [SỬA] — R12
+
+Vị trí:
+Mục 3.2.2, trang 85 (thay đoạn bắt đầu “Trong khảo sát ban đầu, sau khi chọn cấu
+hình...” và kết thúc “Mỗi chính sách cập nhật lịch sử bằng kết quả do môi trường mô
+phỏng tạo ra.”; trước tiêu đề “Kiến trúc suy luận và phản hồi của hệ thống cuối”).
+Hiện tại:
+Trong khảo sát ban đầu, sau khi chọn cấu hình, các mô hình dự báo được ước lượng lại
+trên tập huấn luyện và xác thực rồi đánh giá trên cùng tập kiểm thử. Nhánh định giá dùng
+mô hình cầu riêng chỉ học từ tập huấn luyện và chọn thời điểm dừng bằng tập xác thực.
+Các chính sách được đánh giá trên 10 chuỗi M5 trong 20 tuần, tạo 200 quyết định mỗi lần
+chạy. Gaussian là môi trường mô phỏng chính; bản có thành phần trễ được dùng để kiểm
+tra độ nhạy. Mỗi chính sách cập nhật lịch sử bằng kết quả do môi trường mô phỏng tạo
+ra.
+Nội dung:
+Theo quy trình mã nguồn khảo sát ban đầu được lưu, tham số chuẩn hóa theo SKU được
+ước lượng từ Train và giữ cố định khi tạo đặc trưng cho Validation và Test. Validation
+dùng để chọn cấu hình và số epoch; sau đó chỉ trọng số mô hình dự báo được ước lượng
+lại trên Train + Validation trước khi đánh giá trên tập Test đã cố định, không tính lại
+scaler trên tập gộp. Đây là giao thức refit khác với lượt đối sánh mở rộng tại Mục 6.6, nơi
+cả scaler và trọng số chỉ được học từ Train, còn Validation chỉ dùng để lựa chọn. Việc
+refit trọng số sau lựa chọn không đồng nghĩa với sử dụng nhãn Test; kết quả của hai giao
+thức được trình bày riêng. Nhánh định giá dùng mô hình cầu chỉ học từ Train và chọn
+thời điểm dừng bằng Validation. Các chính sách khảo sát ban đầu được đánh giá trên 10
+chuỗi M5 trong 20 tuần, tạo 200 quyết định mỗi lần chạy; lịch sử sau hành động dùng
+lượng bán do mô phỏng tạo ra.
+
+
+
+
+                                            12
+Tag: [SỬA] — R13
+
+Vị trí:
+Mục 6.2.1, trang 116 (thay đoạn bắt đầu “LSTM + giá và Transformer + giá có một số dự
+báo cực lớn...” và kết thúc “nằm rất xa miền chuẩn hóa train.”; đoạn này đứng trước tiêu
+đề “Kết quả trên M5”).
+Hiện tại:
+LSTM + giá và Transformer + giá có một số dự báo cực lớn, khiến RMSE tăng đến thang
+10¹⁸ và 10¹⁴. Tài liệu chẩn đoán ghi nhận một SKU có giá test nằm rất xa miền chuẩn hóa
+train.
+Nội dung:
+LSTM + giá và Transformer + giá trong khảo sát ban đầu có một số dự báo cực lớn,
+khiến RMSE tăng đến thang 10¹⁸ và 10¹⁴. Kiểm tra trên các khóa Test UCI cố định cho
+thấy 2.221/18.542 giá tuần mục tiêu nằm ngoài khoảng giá Train theo SKU; độ lớn z-
+score giá lớn nhất xấp xỉ 643,42. Chẳng hạn, SKU 23140 có giá tuần 24/10/2011 là 8,29
+trong khi khoảng giá Train là 4,13–4,15. Nhánh mạng khảo sát ban đầu dự báo log(1 +
+lượng bán) và hoàn nguyên bằng hàm mũ, nên đầu ra log lớn có thể khuếch đại mạnh sai
+số. Các quan sát này cho thấy rủi ro ngoại suy giá và khuếch đại khi hoàn nguyên; chúng
+không tự chứng minh scaler đã sử dụng dữ liệu Test.
+
+
+
+
+                                           13
+Tag: [THÊM] — R14
+
+Vị trí:
+Mục 6.2.1 (chèn ngay sau đoạn chẩn đoán dự báo cực lớn vừa sửa tại R13; trước tiêu đề
+“Kết quả trên M5” và Bảng 6.2).
+Hiện tại:
+Chưa phân biệt xử lý giá khi chấm dự báo và khi chọn hành động định giá.
+Nội dung:
+Khi đánh giá dự báo có điều kiện, giá quan sát được giữ nguyên trên cùng khóa Test. Khi
+thử giá trong mô-đun định giá, miền hành động giới hạn theo mức hỗ trợ giá của Train.
+Các chỉ số hiện có không bao gồm một cấu hình clipping giá đầu vào mới; đối chứng đầu
+ra Lazada giữ nguyên giá để chỉ khảo sát tác động của Softplus và đầu ra tuyến tính.
+
+
+
+
+                                          14
+Tag: [SỬA] — R15
+
+Vị trí:
+Mục 6.6.1, Bảng 6.9, trang 124 (trong hàng “Phạm vi định giá”, thay ô đang ghi “Toàn bộ
+18.055 chuỗi có ARIMAX fit được, đủ biến thiên giá và 12 tuần lịch sử; 20 tuần test
+đầu”).
+Hiện tại:
+Toàn bộ 18.055 chuỗi có ARIMAX fit được, đủ biến thiên giá và 12 tuần lịch sử; 20 tuần
+test đầu
+Nội dung:
+18.055 chuỗi đủ điều kiện định giá trong 18.246 chuỗi ARIMAX fit đạt. Loại thêm 191
+chuỗi do không có điểm bắt đầu episode huấn luyện 20 tuần thỏa điều kiện 12 tuần lịch
+sử giá liên tiếp, hữu hạn và dương trước episode. Đánh giá trên 20 tuần test đầu.
+
+
+
+
+                                          15
+Tag: [SỬA] — R16
+
+Vị trí:
+Mục 6.6.1 (thay đoạn ngay sau Bảng 6.9, bắt đầu “Định giá chỉ đánh giá 18.055 chuỗi đủ
+điều kiện...” và kết thúc “một giá chưa từng quan sát.”; trước tiêu đề “Kết quả dự báo trên
+cùng tập kiểm thử”).
+Hiện tại:
+Định giá chỉ đánh giá 18.055 chuỗi đủ điều kiện ước lượng quan hệ giá–lượng bán, khác
+với 29.069 chuỗi trong đánh giá dự báo. Hai kiến trúc PPO được huấn luyện cho phạm vi
+đối sánh mới. Sau mỗi quyết định giá, môi trường mô phỏng tạo lượng bán để cập nhật
+lịch sử riêng của chính sách; nhãn kiểm thử thật không được gán làm lượng bán của một
+giá chưa từng quan sát.
+Nội dung:
+Đánh giá dự báo bao gồm 29.069 chuỗi M5, trong đó 18.246 chuỗi ARIMAX fit đạt.
+Bước chuẩn bị định giá tiếp tục kiểm tra khả năng khởi tạo episode huấn luyện 20 tuần
+với đủ 12 tuần lịch sử giá trước thời điểm bắt đầu. Có 191 chuỗi không có điểm bắt đầu
+hợp lệ theo điều kiện này, nên phạm vi định giá còn 18.055 chuỗi. Chênh lệch không xuất
+phát từ ARIMAX fit thất bại hay từ việc loại chuỗi theo sai số test. Hai kiến trúc PPO
+được huấn luyện trên phạm vi định giá này. Sau mỗi quyết định giá, môi trường mô
+phỏng tạo lượng bán để cập nhật lịch sử riêng của chính sách; nhãn kiểm thử thật không
+được gán làm lượng bán của một giá chưa từng quan sát.
+
+
+
+
+                                            16
+Tag: [SỬA] — R17
+
+Vị trí:
+Mục 6.6.2, trang 125 (thay đoạn ngay sau Bảng 6.10, bắt đầu “RMSE và MAE có đơn vị
+sản phẩm mỗi tuần...” và kết thúc “18.246/29.069 chuỗi có ARIMAX fit đạt trong lượt
+này.”).
+Hiện tại:
+RMSE và MAE có đơn vị sản phẩm mỗi tuần; WAPE là phần trăm. Transformer báo
+trung bình RMSE ± độ lệch chuẩn mẫu qua năm seed, còn MAE/WAPE là trung bình qua
+seed. ARIMAX + fallback dùng lượng bán tuần trước cho chuỗi không fit được;
+18.246/29.069 chuỗi có ARIMAX fit đạt trong lượt này.
+Nội dung:
+RMSE và MAE có đơn vị sản phẩm mỗi tuần; WAPE là phần trăm. Transformer báo
+trung bình RMSE ± độ lệch chuẩn mẫu qua năm seed, còn MAE/WAPE là trung bình qua
+seed. ARIMAX + fallback dùng lượng bán tuần trước cho chuỗi không fit được;
+18.246/29.069 chuỗi có ARIMAX fit đạt. Đây là số chuỗi có mô hình thống kê hợp lệ
+trong đánh giá dự báo; sau kiểm tra điều kiện khởi tạo episode định giá tại Mục 6.6.1,
+18.055 chuỗi được giữ cho đánh giá chính sách.
+
+
+
+
+                                          17
+

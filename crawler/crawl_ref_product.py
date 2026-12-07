@@ -3,12 +3,12 @@ import re
 
 from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright
+import tempfile
 
 from config import (
     BASE_URL,
     INPUT_FILE,
     REF_FILE,
-    PROFILE_DIR,
     MAX_PAGES,
     TOP_N,
     MIN_SOLD,
@@ -167,29 +167,29 @@ def main():
     # 2. Đọc và kiểm tra proxy
     # -----------------------------------------------------
 
-    proxies = get_vietnam_proxies()
+    # proxies = get_vietnam_proxies()
 
-    if not proxies:
-        print(
-            "[PROXY] Không có proxy hợp lệ. "
-            "Dừng chương trình."
-        )
-        return
+    # if not proxies:
+    #     print(
+    #         "[PROXY] Không có proxy hợp lệ. "
+    #         "Dừng chương trình."
+    #     )
+    #     return
 
-    proxy = select_working_proxy(
-        proxies
-    )
+    # proxy = select_working_proxy(
+    #     proxies
+    # )
 
-    if not proxy:
-        print(
-            "[PROXY] Không tìm thấy proxy kết nối được "
-            "trong số proxy đã thử."
-        )
-        return
+    # if not proxy:
+    #     print(
+    #         "[PROXY] Không tìm thấy proxy kết nối được "
+    #         "trong số proxy đã thử."
+    #     )
+    #     return
 
-    print(
-        f"[PROXY] Sử dụng: {proxy}"
-    )
+    # print(
+    #     f"[PROXY] Sử dụng: {proxy}"
+    # )
 
     # -----------------------------------------------------
     # 3. Khởi chạy trình duyệt qua proxy
@@ -201,9 +201,10 @@ def main():
         context = None
 
         try:
-            context = p.chromium.launch_persistent_context(
-                PROFILE_DIR,
-                channel="chrome",
+            context = p.firefox.launch_persistent_context(
+                user_data_dir=tempfile.mkdtemp(
+                        prefix="chrome_profile_"
+                    ),
                 headless=False,
                 locale="vi-VN",
                 timezone_id="Asia/Ho_Chi_Minh",
@@ -211,7 +212,7 @@ def main():
                     "width": 1366,
                     "height": 768,
                 },
-                proxy={"server": proxy},
+                # proxy={"server": proxy},
             )
 
             page = (

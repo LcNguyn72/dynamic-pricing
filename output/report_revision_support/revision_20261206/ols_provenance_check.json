@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "original_report": {
+    "rows": 172,
+    "skus": 58,
+    "mae": 31.08103566982843,
+    "rmse": 333.7256753267112,
+    "original_model_available": false,
+    "original_run_snapshot_available": false,
+    "training_protocol_for_these_predictions_verified": false,
+    "saved_audit": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/comparison_word/lazada_audit.json"
+  },
+  "restored_different_run": {
+    "path": "/media/tran-vi-hung/Share/dynamic-pricing/final_system/runtime/source_runs/lazada/20261127T081012978950Z-lazada",
+    "rows": 181,
+    "skus": 61,
+    "metrics": {
+      "source": "lazada",
+      "train_periods": 11,
+      "test_periods": 3,
+      "train_end": "2026-11-11",
+      "test_start": "2026-11-14",
+      "eligible_models": 61,
+      "test_rows": 181,
+      "test_skus": 61,
+      "test_mae_qty": 6.045868949051486,
+      "test_rmse_qty": 45.50412875166786,
+      "test_mae_log1p_qty": 0.46343705629069953,
+      "test_mae_qty_normalized": 2.861320193497652,
+      "test_rmse_qty_normalized": 12.714151032187532,
+      "test_mae_log1p_qty_normalized": 0.4457796880399646,
+      "lazada_spike_normalization": "per_sku_log1p_median_plus_3.5_scaled_MAD"
+    },
+    "file_hashes_match_manifest": {
+      "panel.csv": true,
+      "test_predictions.csv": true,
+      "metrics.json": true,
+      "model.json": true
+    },
+    "model_type": "per_sku_log1p_price_trend_ols"
+  },
+  "decision": "Keep original scores in Section 6.7.1 as a delivered-output diagnostic, separate from the trained-model comparison in Section 6.7.2; do not attribute the restored 181-row model protocol to the 172-row report."
+}

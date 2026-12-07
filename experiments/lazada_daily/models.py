@@ -89,18 +89,20 @@ def _save_torch(path,value):
 
 
 def neural_unit(rows,scalers,train_days,architecture,seed,lr,output,device='cuda',
-                protocol_neural=None,stop_after_epoch=None):
+                protocol_neural=None,stop_after_epoch=None,output_activation='softplus'):
     from experiments.forecast_torch import SequenceForecaster
     cfg=protocol()['neural'] if protocol_neural is None else protocol_neural
     output=Path(output);output.mkdir(parents=True,exist_ok=True);checkpoint=output/'last.pt'
     identity={'architecture':architecture,'seed':seed,'lr':lr,'settings':cfg,'rows':_row_digest(rows),'scalers':scalers,'device':str(device)}
+    # Preserve compatibility with historical Softplus checkpoints.
+    if output_activation != 'softplus':identity['output_activation']=output_activation
     torch.set_num_threads(2);torch.manual_seed(seed);random.seed(seed);np.random.seed(seed)
     if str(device).startswith('cuda'):
         torch.cuda.manual_seed_all(seed);torch.backends.cudnn.benchmark=False;torch.backends.cudnn.deterministic=True
     model=SequenceForecaster(architecture,7,2,6,hidden_dim=cfg['hidden_dim'],
         transformer_dim=cfg['transformer_dim'],transformer_layers=cfg['transformer_layers'],
         transformer_heads=cfg['transformer_heads'],dropout=cfg['dropout'],sku_count=len(scalers),
-        sku_embedding_dim=cfg['sku_embedding_dim']).to(device)
+        sku_embedding_dim=cfg['sku_embedding_dim'],output_activation=output_activation).to(device)
     optimizer=torch.optim.Adam(model.parameters(),lr=lr)
     a=_arrays(rows,scalers,train_days)
     tensors={k:torch.as_tensor(a[k],device=device) for k in ['history','auxiliary','sku','target']}

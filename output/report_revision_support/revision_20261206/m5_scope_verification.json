@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "arimax_fit": 18246,
+  "pricing_eligible": 18055,
+  "excluded": 191,
+  "exact_disjoint_partition": true,
+  "all_191_filter_failures_recomputed_from_weekly_panels": true,
+  "reason_counts": {
+    "no_train_episode_with_12_past_weeks": 191
+  },
+  "scope_and_runs_match_original_complete_hashes": true,
+  "archived_source_hashes_match": {
+    "experiments/comparison_v3/pricing_models.py": true,
+    "experiments/comparison_v3/data.py": true,
+    "experiments/comparison_v3/forecast.py": true,
+    "experiments/comparison_v3/forecast_full.py": true,
+    "experiments/song_forecast.py": true,
+    "experiments/forecast_torch.py": true,
+    "experiments/forecast_benchmark.py": true,
+    "experiments/data.py": true,
+    "experiments/m5.py": true,
+    "experiments/phase5_data.py": true,
+    "final_system/pipeline/uci_panel.py": true
+  },
+  "sources": {
+    "scope": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/pricing/scope.json",
+    "arimax": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/arimax",
+    "weekly": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/data/m5"
+  }
+}

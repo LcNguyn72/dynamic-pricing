@@ -1,0 +1,5 @@
+# Ubuntu CPU environment. The +cpu pin prevents installing CUDA dependencies.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1+cpu
+numpy==2.2.6
+pandas==2.3.3

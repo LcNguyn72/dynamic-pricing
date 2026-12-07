@@ -1,0 +1,19 @@
+{
+  "report": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/nhom02.docx",
+  "report_sha256": "94ee799ec53db4ed8a01d4856270a2cf00b967e3311e6a964f668ebc12bffa81",
+  "docx_modified": false,
+  "change_record": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/thay_doi_bao_cao_20261206.txt",
+  "change_count": 17,
+  "archive_read_only": "/media/tran-vi-hung/Share/dynamic-pricing",
+  "primary_ablation": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/experiments/artifacts/lazada_report_ablation_489",
+  "supplemental_693_not_used_for_main_revision": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/experiments/artifacts/lazada_activation_ablation",
+  "m5_verification": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/revision_20261206/m5_scope_verification.json",
+  "scaler_verification": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/revision_20261206/train_only_scaler_verification.json",
+  "feature_audit": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/revision_20261206/transformer_feature_channels.csv",
+  "ols_provenance": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/revision_20261206/ols_provenance_check.json",
+  "price_support": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/revision_20261206/uci_test_price_support.json",
+  "tests": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/revision_20261206/tests.txt",
+  "figure_manifest": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/revision_20261206/figures/figure_manifest.json",
+  "word_change_record": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/thay_doi_bao_cao_20261206.docx",
+  "word_export_verification": "/media/tran-vi-hung/Share/Linux/dynamic_pricing/dynamic-pricing/output/report_revision_support/revision_20261206/docx_export_verification.json"
+}

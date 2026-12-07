@@ -1,0 +1,187 @@
+{
+  "passed": true,
+  "sources": {
+    "initial_neural_scalers_and_refit": {
+      "path": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/source_snapshot/experiments/forecast_torch.py",
+      "sha256_verified": true,
+      "excerpts": [
+        {
+          "line": 303,
+          "text": "scalers = manifest[\"scalers\"]"
+        },
+        {
+          "line": 336,
+          "text": "tr_y = np.log1p(train[\"qty\"].to_numpy(dtype=np.float32))"
+        },
+        {
+          "line": 369,
+          "text": "fit_h = np.concatenate((tr_h, va_h), axis=0)"
+        },
+        {
+          "line": 371,
+          "text": "fit_y = np.concatenate((tr_y, va_y), axis=0)"
+        },
+        {
+          "line": 379,
+          "text": "test_pred = np.expm1(_predict_array(final_model, te_h, te_a, te_sku).numpy())"
+        }
+      ]
+    },
+    "initial_xgboost_refit": {
+      "path": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/source_snapshot/experiments/forecast_benchmark.py",
+      "sha256_verified": true,
+      "excerpts": [
+        {
+          "line": 356,
+          "text": "combined = pd.concat([train, val], ignore_index=True)"
+        },
+        {
+          "line": 357,
+          "text": "x_fit = _tabular_features(combined, skus, scalers, lookback, with_price, calendar_covariates)"
+        },
+        {
+          "line": 376,
+          "text": "\"fit_scope_for_test\": \"train+validation\" if not val.empty else \"train\","
+        }
+      ]
+    },
+    "initial_train_only_scaler_computation": {
+      "path": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/source_snapshot/experiments/data.py",
+      "sha256_verified": true,
+      "excerpts": [
+        {
+          "line": 138,
+          "text": "train_observed = weekly.loc[mask & weekly[\"split\"].eq(\"train\") & weekly[\"observed_sales\"]]"
+        },
+        {
+          "line": 141,
+          "text": "qty_mean = float(train_observed[\"qty\"].mean())"
+        },
+        {
+          "line": 219,
+          "text": "\"scaler_fit_policy\": \"Per-SKU population z-score from observed train weeks only; zero std replaced by 1\","
+        }
+      ]
+    },
+    "song_constant_channels_and_price": {
+      "path": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/source_snapshot/experiments/song_forecast.py",
+      "sha256_verified": true,
+      "excerpts": [
+        {
+          "line": 31,
+          "text": "\"event_days\", \"snap_days\", \"promotion_flag\","
+        },
+        {
+          "line": 35,
+          "text": "\"event_days\", \"snap_days\", \"promotion_flag\","
+        },
+        {
+          "line": 49,
+          "text": "return np.zeros(len(rows), dtype=np.float32)"
+        },
+        {
+          "line": 94,
+          "text": "history[:, position, 6] = _as_float(rows, f\"event_days_lag_{lag}\") / 7.0"
+        },
+        {
+          "line": 95,
+          "text": "history[:, position, 7] = _as_float(rows, f\"snap_days_lag_{lag}\") / 7.0"
+        },
+        {
+          "line": 96,
+          "text": "history[:, position, 8] = _as_float(rows, f\"promotion_flag_lag_{lag}\")"
+        },
+        {
+          "line": 102,
+          "text": "(prices - p_mean) / p_std,"
+        }
+      ]
+    },
+    "expanded_train_only_uci": {
+      "path": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/source_snapshot/experiments/comparison_v3/forecast.py",
+      "sha256_verified": true,
+      "excerpts": [
+        {
+          "line": 87,
+          "text": "h,c,y=_tensor_shard(output,dataset,shard,'train',device)"
+        },
+        {
+          "line": 114,
+          "text": "'checkpoint':str((dest/'best.pt').relative_to(output)),'fit_scope':'train_only',"
+        }
+      ]
+    },
+    "expanded_train_only_m5": {
+      "path": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/source_snapshot/experiments/comparison_v3/forecast_full.py",
+      "sha256_verified": true,
+      "excerpts": [
+        {
+          "line": 45,
+          "text": "h,c,y=_tensor_shard(output,dataset,shard,'train',device)"
+        },
+        {
+          "line": 71,
+          "text": "'fit_scope':'train_only','device':str(device),'mixed_precision_training':use_amp,'evaluation_precision':'float32'}"
+        }
+      ]
+    },
+    "m5_eligibility": {
+      "path": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/source_snapshot/experiments/comparison_v3/pricing_models.py",
+      "sha256_verified": true,
+      "excerpts": [
+        {
+          "line": 83,
+          "text": "starts=np.array([i for i in range(12,n_train-20+1) if np.isfinite(prices[i-12:i]).all() and (prices[i-12:i]>0).all()],dtype=int)"
+        },
+        {
+          "line": 86,
+          "text": "elif not len(starts):reason='no_train_episode_with_12_past_weeks'"
+        }
+      ]
+    },
+    "uci_training_sku_selection": {
+      "path": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/source_snapshot/final_system/pipeline/uci_panel.py",
+      "sha256_verified": true,
+      "excerpts": [
+        {
+          "line": 139,
+          "text": "train_observed = weekly.loc[mask & weekly[\"split\"].eq(\"train\") & weekly[\"observed_sales\"]]"
+        },
+        {
+          "line": 142,
+          "text": "qty_mean = float(train_observed[\"qty\"].mean())"
+        },
+        {
+          "line": 153,
+          "text": "\"n_observed_train\": int(len(train_observed)),"
+        }
+      ]
+    },
+    "m5_training_scalers_and_selection": {
+      "path": "/media/tran-vi-hung/Share/dynamic-pricing/experiments/artifacts/comparison_v3/source_snapshot/experiments/m5.py",
+      "sha256_verified": true,
+      "excerpts": [
+        {
+          "line": 302,
+          "text": "training_counts = weekly.loc["
+        },
+        {
+          "line": 318,
+          "text": "train = group.loc[group[\"split\"].eq(\"train\") & group[\"observed_sales\"]]"
+        },
+        {
+          "line": 319,
+          "text": "q_mean, q_std = float(train[\"qty\"].mean()), _positive_std(train[\"qty\"])"
+        }
+      ]
+    }
+  },
+  "interpretation": {
+    "initial_refit": "The archived implementation reuses train-fitted scalers; only weights are refit on Train+Validation.",
+    "not_a_test_leak_by_itself": "Refitting weights on Train+Validation after selection does not imply use of Test labels.",
+    "historical_run_limit": "Original initial-study checkpoints/predictions are absent; source review describes the saved implementation, not an exact replay of the huge-error runs.",
+    "expanded": "UCI and M5 update weights on Train batches only; separately verified scalers on all 32456 series.",
+    "price_clipping": "No price-input clipping was added to the activation ablation; raw historical target prices remain fixed.",
+    "feature_comparison": "Song UCI/M5 and the daily Lazada networks are different architectures and feature contracts."
+  }
+}

@@ -430,23 +430,23 @@ def main():
             captcha_detected = False
             previous_found_count = len(found_ids)
             try:
-                # proxy = get_working_proxy_forever()
+                proxy = get_working_proxy_forever()
 
-                # print(f"[PROXY] Sử dụng: {proxy}")
+                print(f"[PROXY] Sử dụng: {proxy}")
 
-                # context = create_browser_context(p, proxy)
-                context = p.firefox.launch_persistent_context(
-                    user_data_dir=tempfile.mkdtemp(
-                        prefix="chrome_profile_"
-                    ),
-                    headless=False,
-                    locale="vi-VN",
-                    timezone_id="Asia/Ho_Chi_Minh",
-                    viewport={
-                        "width": 1366,
-                        "height": 768,
-                    }
-                )
+                context = create_browser_context(p, proxy)
+                # context = p.firefox.launch_persistent_context(
+                #     user_data_dir=tempfile.mkdtemp(
+                #         prefix="chrome_profile_"
+                #     ),
+                #     headless=False,
+                #     locale="vi-VN",
+                #     timezone_id="Asia/Ho_Chi_Minh",
+                #     viewport={
+                #         "width": 1366,
+                #         "height": 768,
+                #     }
+                # )
 
                 page = (
                     context.pages[0]

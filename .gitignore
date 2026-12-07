@@ -33,7 +33,8 @@ Thumbs.db
 *.log
 
 # Dataset
-data/
+# data/
+/data/reproduction/
 
 # Generated models and processed data
 models_2y/

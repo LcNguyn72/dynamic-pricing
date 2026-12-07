@@ -1,5 +1,7 @@
 # Dynamic Pricing — cách chạy dự án
 
+Phần thực nghiệm bổ sung theo nhận xét: xem [README_REPRODUCTION.md](README_REPRODUCTION.md) để biết code cần nộp, bộ đầu vào và các lệnh chạy lại độc lập với đường dẫn máy train.
+
 ## Ứng dụng cửa hàng M5
 
 Giao diện **Quầy Giá** hiển thị 20 sản phẩm mẫu, mỗi sản phẩm có 10 dòng giá theo cửa hàng. Mở chi tiết để xem biểu đồ lịch sử hoặc chỉnh giá. Giá mới có hiệu lực khi lưu thành công vào SQL Server `DynamicPricingM5`. Trang **Dự đoán giá** dùng API mô hình M5 để tính một mức giá đề xuất bằng lưới giá và ARIMAX(1,0,0).

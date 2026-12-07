@@ -1,0 +1,61 @@
+BẢN ĐỀ XUẤT CŨ — KHÔNG ÁP DỤNG CHO BẢN SỬA CHÍNH.
+Đã khôi phục đúng snapshot 489 mẫu; dùng thay_doi_bao_cao_20261206.txt thay thế.
+Phần bên dưới được giữ làm lịch sử của lượt 693 mẫu.
+
+GHI NHẬN ĐỀ XUẤT THAY ĐỔI BÁO CÁO — PHẦN ABLATION LAZADA
+Trạng thái: đã có kết quả chạy bổ sung, chưa áp dụng vào nhom02.docx.
+Quy ước tag: THÊM / SỬA / XÓA. Lượt này chưa đề xuất XÓA.
+Đây chỉ là các thay đổi liên quan đến thí nghiệm đã chạy, chưa phải bản xử lý đủ mọi nhận xét.
+
+[THÊM]
+Vị trí: Mục 6.7.2, sau phần giới hạn kiến trúc Softplus, trước khi kết thúc mục; thêm một bảng đối chứng bổ sung riêng.
+Nội dung thêm:
+Đối chứng ghép cặp 20 lượt: 2 kiến trúc × 2 đầu ra × 5 seed (42, 123, 456, 789, 1024).
+Chỉ đổi đầu ra Softplus/tuyến tính trên thang z-log. Giữ cách hoàn nguyên và chặn lượng bán >= 0 như mã gốc.
+Giữ learning rate từ báo cáo: LSTM 0,0003; Transformer 0,001. Không tìm lại siêu tham số trên dữ liệu mới.
+Train 27 ngày (đến 07/11/2026), validation 6 ngày (08–13/11), test 6 ngày (14–19/11).
+Scaler, SKU đủ điều kiện và trọng số chỉ fit trên Train; chọn epoch bằng RMSE Validation, không fit lại Train+Validation.
+Không cắt giá đầu vào hay sửa ngoại lệ trong lượt này để giữ riêng yếu tố hàm đầu ra.
+Không chạy lại XGBoost, OLS, PPO hoặc toàn bộ UCI/M5.
+
+Dữ liệu hiện có: 693 quan sát test của 137 SKU; 81,39% nhãn bằng 0.
+KHÔNG khớp tập 489 quan sát/136 SKU ở Bảng 6.15. Bản dữ liệu Git HEAD cũng cho 693 quan sát.
+Không có khóa test và snapshot đầu vào gốc để xác minh/tái lập đúng tập cũ. Đây là thí nghiệm bổ sung trên snapshot hiện có.
+Điểm qty=600, SKU 13395944448, ngày 2026-11-14 chiếm 99.80% tổng bình phương sai số của baseline luôn dự báo 0.
+Không loại điểm này khỏi chỉ số chính. RMSE bị chi phối mạnh bởi một điểm cực lớn.
+
+Mô hình | Đầu ra | MAE (trung bình ± SD mẫu) | RMSE (trung bình ± SD mẫu)
+Luôn dự báo 0 | — | 1.207792 | 22.815497
+LSTM | softplus | 1.347452 ± 0.018219 | 22.552956 ± 0.105143
+LSTM | linear | 1.238455 ± 0.021411 | 22.706266 ± 0.060568
+TRANSFORMER | softplus | 1.256042 ± 0.033150 | 22.654208 ± 0.076597
+TRANSFORMER | linear | 1.244089 ± 0.016436 | 22.572836 ± 0.215750
+
+Đầu ra tuyến tính giảm MAE trung bình cho cả LSTM và Transformer so với Softplus.
+LSTM tuyến tính có RMSE trung bình cao hơn LSTM Softplus; Transformer tuyến tính có RMSE trung bình thấp hơn Transformer Softplus.
+Cả hai mạng tuyến tính vẫn có MAE cao hơn baseline 0, dù RMSE thấp hơn baseline 0.
+Do đó kết quả xác nhận ảnh hưởng của ràng buộc đầu ra, không chứng minh mạng vượt baseline 0 ở mọi chỉ số hoặc đã học tốt toàn bộ phân phối thưa.
+Các chênh lệch là mô tả trung bình 5 seed; chưa kiểm định ý nghĩa thống kê. Không thay trực tiếp số liệu Bảng 6.15 bằng kết quả này.
+
+[SỬA]
+Vị trí: Mục 6.7.2, đoạn bắt đầu bằng “Một giới hạn của bản mạng đang dùng là hàm Softplus...”, đặc biệt câu “chưa có thực nghiệm loại bỏ ràng buộc...”.
+Sau khi sửa:
+Mạng tạo kết quả tại Bảng 6.15 đặt Softplus ở đầu ra trên thang log đã chuẩn hóa. Vì đầu ra không âm, mạng không biểu diễn được z-log âm, tương ứng lượng bán thấp hơn mức trung bình log của SKU trong Train. Nhóm đã chạy một đối chứng bổ sung với đầu ra tuyến tính, giữ nguyên các yếu tố còn lại và dùng năm seed cho mỗi kiến trúc. Tuy nhiên, snapshot dữ liệu hiện có tạo ra 693 quan sát test của 137 SKU, khác tập 489 quan sát của 136 SKU tại Bảng 6.15. Vì vậy, kết quả đối chứng được trình bày riêng, không thay thế trực tiếp bảng cũ và không được dùng để khẳng định đã tái lập chính xác lượt chạy cũ. Trên mẫu bổ sung, đầu ra tuyến tính giảm MAE của cả hai kiến trúc so với Softplus, nhưng chưa vượt baseline luôn dự báo 0 về MAE; tác động lên RMSE khác nhau giữa hai kiến trúc.
+
+[THÊM]
+Vị trí: Chú thích ngay dưới bảng đối chứng bổ sung trong Mục 6.7.2.
+Nội dung thêm:
+MAE và RMSE có đơn vị sản phẩm/ngày. Giá trị mạng là trung bình ± độ lệch chuẩn mẫu của năm seed trên cùng 693 quan sát. Baseline 0 là dự báo xác định. Lượt này giữ learning rate từ báo cáo, không chọn lại trên tập dữ liệu mới. Một điểm bán 600 sản phẩm chiếm khoảng 99,8% tổng bình phương sai số của baseline 0, nên cần đọc RMSE cùng MAE và phân bố nhãn. Đây là phân tích thăm dò trên dữ liệu đã được khảo sát, không phải kiểm định trên tập kiểm thử mới độc lập.
+
+Bằng chứng:
+- experiments/artifacts/lazada_activation_ablation/metrics_summary.csv
+- experiments/artifacts/lazada_activation_ablation/data_check.json
+- experiments/artifacts/lazada_activation_ablation/verification.json
+- experiments/artifacts/lazada_activation_ablation/manifest.json
+- experiments/artifacts/lazada_activation_ablation/RESULTS.txt
+
+Các phần còn chờ bằng chứng riêng, chưa đề xuất nội dung thay thế chắc chắn:
+- Mục 2.5.1 và 6.7.1/Bảng 6.13: nguồn gốc huấn luyện OLS kỳ 3 ngày.
+- Bảng 3.6 và 6.14: kiểm tra mô tả kênh hằng 0 và biểu diễn SKU theo từng phiên bản.
+- Mục 3.2.2, 6.2.1 và 6.6: quy trình scaler/refit và nguyên nhân dự báo bùng nổ.
+- Mục 6.6.1–6.6.2/Bảng 6.9: nguyên nhân chính xác chênh 191 chuỗi ARIMAX.

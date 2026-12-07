@@ -1,5 +1,17 @@
 # Đối sánh dự báo Lazada theo ngày
 
+## Đối chứng bổ sung và đường dẫn dùng khi bàn giao
+
+Xem [hướng dẫn tái lập](../../README_REPRODUCTION.md). Đầu vào mặc định hiện nằm trong `data/reproduction/training_archive/experiments/artifacts/lazada_daily_v2/`, gồm bản CSV đóng băng từ máy train; không dùng CSV crawler đang cập nhật. Các đầu ra mới vẫn ghi ở `experiments/artifacts/`.
+
+Đối chứng chính cho bảng bổ sung 489 quan sát:
+
+```bash
+python -m pip install -r experiments/lazada_daily/requirements-ablation.txt
+python -m experiments.lazada_daily.report_ablation --prepare-only
+python -m experiments.lazada_daily.report_ablation
+```
+
 Thực nghiệm này dự báo lượng bán một ngày tiếp theo với giá của ngày mục tiêu được cung cấp. Nó dùng dữ liệu Lazada để huấn luyện lại mô hình; không chuyển nguyên trọng số UCI/M5 và không đánh giá doanh thu tối ưu giá.
 
 ## Chạy và chạy tiếp
@@ -7,7 +19,7 @@ Thực nghiệm này dự báo lượng bán một ngày tiếp theo với giá 
 Từ thư mục gốc dự án, dùng môi trường đã có PyTorch, XGBoost, statsmodels, pandas và Matplotlib:
 
 ```powershell
-& './tmp/comparison_venv/Scripts/python.exe' -m experiments.lazada_daily --device cuda
+python -m experiments.lazada_daily --device auto
 ```
 
 Đầu ra mặc định: `experiments/artifacts/lazada_daily_v2`.
@@ -19,9 +31,9 @@ Nguồn dữ liệu, cấu hình hoặc mã huấn luyện thay đổi sẽ bị
 Chỉ kiểm tra lại kết quả hoặc vẽ hình:
 
 ```powershell
-& './tmp/comparison_venv/Scripts/python.exe' -m experiments.lazada_daily --stage verify
-& './tmp/comparison_venv/Scripts/python.exe' -m experiments.lazada_daily --stage charts
-& './tmp/comparison_venv/Scripts/python.exe' -m unittest experiments.test_lazada_daily -v
+python -m experiments.lazada_daily --stage verify
+python -m experiments.lazada_daily --stage charts
+python -m unittest experiments.test_lazada_daily -v
 ```
 
 ## Giao thức

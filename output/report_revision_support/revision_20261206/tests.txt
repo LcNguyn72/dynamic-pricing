@@ -1,0 +1,11 @@
+..........[lstm] seed=42 lr=0.001 epoch=1 val_RMSE=1.56270 best=1
+[lstm] seed=42 lr=0.001 epoch=1 val_RMSE=1.56270 best=1
+[lstm] resumed seed=42 lr=0.001 epoch=1 complete=False
+.[lstm] seed=42 lr=0.0 epoch=1 val_RMSE=1.56765 best=1
+[lstm] seed=42 lr=0.0 epoch=1 val_RMSE=1.56765 best=1
+[lstm] resumed seed=42 lr=0.0 epoch=2 complete=True
+.
+----------------------------------------------------------------------
+Ran 12 tests in 6.553s
+
+OK
