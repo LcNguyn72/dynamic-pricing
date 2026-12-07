@@ -1,0 +1,31 @@
+{
+  "protocol_sha256": "d7c24f0b939194065bbf1b4fe428af5d0869383ffee25cb53cd52ded10eb6bec",
+  "extension_sha256": "bdfcbc9fb3024f1ec27a2147816bbd6c79e7863c0e9a66d079a78fb9c9626dd6",
+  "python": "3.13.13",
+  "packages": {
+    "torch": "2.9.1",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "matplotlib": "3.11.2",
+    "stable-baselines3": "2.9.2",
+    "gymnasium": "1.4.0",
+    "threadpoolctl": "3.8.0",
+    "pydantic": "2.14.4"
+  },
+  "training_program_sha256": "87aef150f0b95d70940dc76932c633cb34398f76b1585d3a5b4658238540518a",
+  "keys": [
+    "FOODS_1_061@CA_3",
+    "FOODS_1_173@WI_3",
+    "FOODS_2_347@TX_3",
+    "FOODS_3_042@TX_2",
+    "FOODS_3_099@CA_4",
+    "FOODS_3_234@TX_1",
+    "FOODS_3_555@CA_2",
+    "FOODS_3_659@CA_1",
+    "HOBBIES_1_341@WI_1",
+    "HOBBIES_1_341@WI_2"
+  ],
+  "steps_per_branch_seed": 200192,
+  "total_training_interactions": 1201152,
+  "evaluation": "paired validation only; rewards simulated, no reuse of external or historical test labels"
+}

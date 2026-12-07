@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "pilot.pkl": "d3cd23a248358c392645d7f1e61a3d16f4d63a6b75c510d5f052cea9317d1bd7",
+    "song.pt": "fe6e73590d798e479506ec12c323176c2c8c4953a24c2b2f7c84882a39063fe1"
+  },
+  "checkpoints_per_branch_seed": [
+    2048,
+    8192,
+    16384,
+    32768,
+    65536,
+    100096,
+    200192
+  ],
+  "seed_values": [
+    42,
+    123,
+    456
+  ],
+  "checkpoint_count": 42,
+  "protected_ten_episodes_checked": 840,
+  "max_absolute_revenue_difference_ten": 0.0,
+  "policy_validation_decisions": 168000,
+  "full_run_training_interactions": 1201152,
+  "validation_weeks": 20,
+  "series": 100,
+  "scoring": "disjoint validation weeks on the same training-selected series; one fixed grid per seed, simulator and SKU",
+  "python": "3.13.13",
+  "packages": {
+    "torch": "2.9.1",
+    "stable-baselines3": "2.9.2",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "gymnasium": "1.4.0"
+  }
+}

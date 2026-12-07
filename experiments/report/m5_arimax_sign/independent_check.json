@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "distinct_skus": 22,
+  "skus": [
+    "FOODS_1_001@CA_1",
+    "FOODS_1_001@CA_2",
+    "FOODS_1_001@CA_3",
+    "FOODS_1_001@CA_4",
+    "FOODS_1_001@TX_1",
+    "FOODS_1_001@TX_2",
+    "FOODS_1_001@TX_3",
+    "FOODS_1_001@WI_1",
+    "FOODS_1_001@WI_2",
+    "FOODS_1_001@WI_3",
+    "FOODS_1_002@CA_2",
+    "FOODS_1_002@CA_4",
+    "FOODS_1_002@TX_2",
+    "FOODS_1_002@WI_1",
+    "FOODS_1_002@WI_2",
+    "FOODS_1_004@TX_1",
+    "FOODS_1_005@CA_1",
+    "FOODS_1_005@CA_3",
+    "FOODS_1_005@TX_3",
+    "FOODS_1_005@WI_3",
+    "FOODS_1_087@TX_1",
+    "FOODS_2_263@CA_2"
+  ],
+  "decisions_verified": 1760,
+  "max_absolute_qty_difference": 7.105427357601002e-15,
+  "checks": "scalar price grid and original non-vectorized kernel; both simulators, both policies"
+}

@@ -1,0 +1,27 @@
+{
+  "input_sha256": "e9e2090016a7b27207f30eec88f078dd89f2c31cbda8828cbe32c19aad9203e8",
+  "runner_sha256": "b862672077c2959c5ee4636a070f172b274f65c9b54c4ed0df360422aeace568",
+  "model_sha256": "e3892cfbafc534a8279b68bb62d028bd6645e8cf0da15e35b5800ccf74ea9471",
+  "python": "3.13.13",
+  "torch": "2.9.1+cpu",
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "device": "cpu",
+  "seeds": [
+    42,
+    123,
+    456,
+    789,
+    1024
+  ],
+  "epochs": 80,
+  "batch": 256,
+  "lr": {
+    "lstm": 0.0003,
+    "transformer": 0.001
+  },
+  "head": "Softplus on train-standardized per-SKU log1p units",
+  "scale": "population SD, use 1 when SD <= 1e-8",
+  "validation_archive": "Each NPZ is [epoch starting at 1, row in window_keys filtered to validation].",
+  "epoch_selection": "All 80 epochs; RMSE or (median AE, MAE), earliest epoch on ties."
+}

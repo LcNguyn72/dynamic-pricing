@@ -1,0 +1,10 @@
+{
+  "additional_checkpoints": [
+    65536,
+    100096,
+    200192
+  ],
+  "reason": "Teacher's requested fair-budget experiment suggests 200000-500000 interactions. Fixed before Song policy training. 200192 is the smallest multiple of 256 at least 200000. Additional checks are descriptive; no selection using forecast or pricing test outcomes.",
+  "protocol": "Use identical PPO settings, cohort, simulator and validation representatives at every checkpoint. No early stopping and no checkpoint selection.",
+  "evidence_scope": "observed changes in validation revenue and seed spread; convergence is not guaranteed by a step threshold"
+}

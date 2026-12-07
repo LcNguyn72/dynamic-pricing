@@ -1,0 +1,14 @@
+{
+  "branch": "arimax",
+  "seed": 42,
+  "steps": 2048,
+  "train_series_seen": 63,
+  "training_seconds": 2.6670678000000407,
+  "files": {
+    "policy.zip": "b93f9baa15ea9b5ca7be6f25ccbc5b4ffb45f0258c20900d59e1abe556165f7a"
+  },
+  "inputs": {
+    "pilot.pkl": "d3cd23a248358c392645d7f1e61a3d16f4d63a6b75c510d5f052cea9317d1bd7",
+    "song.pt": "fe6e73590d798e479506ec12c323176c2c8c4953a24c2b2f7c84882a39063fe1"
+  }
+}
